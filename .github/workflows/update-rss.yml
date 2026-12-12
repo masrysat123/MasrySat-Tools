@@ -79,14 +79,25 @@ jobs:
               print(f"Updated README.md with {len(lines)} threads.")
           else:
               print("No changes detected in README.md.")
+          import html
+          H_S = "<!-- MASRYSAT_HTML_START -->"
+          H_E = "<!-- MASRYSAT_HTML_END -->"
+          h_items = [f'<li><a href="{html.escape((i.findtext("link") or "").strip(), quote=True)}">{html.escape((i.findtext("title") or "").strip())}</a></li>' for i in items if (i.findtext("title") or "").strip() and (i.findtext("link") or "").strip()]
+          h_blk = f'{H_S}\n<ul class="threads">' + "".join(h_items) + f'</ul>\n{H_E}'
+          with open("docs/index.html", "r", encoding="utf-8") as f: h_c = f.read()
+          h_p = re.compile(re.escape(H_S) + r".*?" + re.escape(H_E), re.DOTALL)
+          if not h_p.search(h_c): raise ValueError("HTML markers not found")
+          u_h = h_p.sub(lambda _: h_blk, h_c, count=1)
+          if u_h != h_c:
+              with open("docs/index.html", "w", encoding="utf-8") as f: f.write(u_h)
           EOF
 
       - name: Commit and push if changed
         run: |
-          if [ -n "$(git status --porcelain README.md)" ]; then
+          if [ -n "$(git status --porcelain README.md docs/index.html)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add README.md
+            git add README.md docs/index.html
             git commit -m "chore: update latest MasrySat forum threads in README.md"
             git push
           else
