@@ -40,6 +40,14 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [اليكم فلاشة REMAX 888MP6_AVL1506T_DSZ_V1.1](https://masrysat.com/threads/3974/) — `2026-12-12`
+- [احدث ملف قنوات عربي متحركJoker X maxبتاريخ 11/11/2026](https://masrysat.com/threads/61421/) — `2026-12-12`
+- [Gaintec sat s500 SP-M1-MINI1506C-AV2018 V1.3 20160618](https://masrysat.com/threads/2261/) — `2026-12-12`
+- [ASTRA 7000G GX6605S_HDMIBOX_V1.7_20180125](https://masrysat.com/threads/768/) — `2026-12-12`
+- [احدث ملف قنوات عربى ستاربــورت ‎8100‎ بلـص ‎1‎بتاريخ2026/11/18](https://masrysat.com/threads/61530/) — `2026-12-12`
+- [ملف قنوات: Astra 10300 Ace HD mini عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61849/) — `2026-12-12`
+- [ملف قنوات: Astra 10300 Ace HD mini عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61848/) — `2026-12-12`
+- [أحـدث ملف قنوات Astra 10300 MAX HD عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61847/) — `2026-12-12`
 - [أحدث ملف قنوات Astra 10300 MAX HD عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61846/) — `2026-12-12`
 - [أحدث ملف قنوات Astra 7000 Z HD MAX عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61845/) — `2026-12-12`
 - [أحدث ملف قنوات Astra 7000 Z HD MAX عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61844/) — `2026-12-12`
@@ -47,14 +55,6 @@
 - [ملفات قنوات (ASTRA 9000 ace hd mini) عربى-إنجليزى 2026/12/12](https://masrysat.com/threads/61841/) — `2026-12-12`
 - [من مواقف الأنبياء..من مواقف الأنبياء](https://masrysat.com/threads/61840/) — `2026-12-12`
 - [يا عِبادي، كُلُّكُم ضالٌّ إلَّا مَن هَدَيتُه، فاستَهدوني أهدِكُ](https://masrysat.com/threads/61839/) — `2026-12-12`
-- [أرضيتم بالحياة الدنيا من الآخرة](https://masrysat.com/threads/61838/) — `2026-12-12`
-- [وإن يمسسك الله بضر فلا كاشف له إلا هو](https://masrysat.com/threads/61837/) — `2026-12-12`
-- [رفع الدرجات وَالدَّرَجَةُ هِيَ الْمَنْزِلَةُ وَالْمَكَانَةُ](https://masrysat.com/threads/61836/) — `2026-12-12`
-- [media star 9191q-AO-S07G-M5M-V1.2-وحل رساله السيريال](https://masrysat.com/threads/32091/) — `2026-12-12`
-- [ملف قنواتastra 8000 ace hd mini عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61852/) — `2026-12-12`
-- [ملف قنواتastra 8000 mini gold عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61853/) — `2026-12-12`
-- [ملف قنوات: astra 7000 hd mini gold عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61854/) — `2026-12-12`
-- [فلاشة   NOVA N400           MP1-AVL1506T-DSZ-V6.2](https://masrysat.com/threads/49790/) — `2026-12-12`
 <!-- MASRYSAT_RSS_END -->
 
 ---
