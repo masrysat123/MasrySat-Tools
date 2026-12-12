@@ -1,1 +1,94 @@
+name: Update MasrySat RSS
 
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Update README with latest forum threads
+        run: |
+          python3 - << 'EOF'
+          import re
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          from email.utils import parsedate_to_datetime
+
+          RSS_URL = "https://masrysat.com/forums/-/index.rss"
+          START_MARKER = "<!-- MASRYSAT_RSS_START -->"
+          END_MARKER = "<!-- MASRYSAT_RSS_END -->"
+
+          req = urllib.request.Request(
+              RSS_URL,
+              headers={
+                  "User-Agent": "Mozilla/5.0 (compatible; MasrySat-Tools-RSS-Updater/1.0; +https://github.com/masrysat123/MasrySat-Tools)"
+              },
+          )
+          with urllib.request.urlopen(req, timeout=30) as response:
+              xml_data = response.read()
+
+          root = ET.fromstring(xml_data)
+          items = root.findall("./channel/item")[:15]
+
+          lines = []
+          for item in items:
+              title = (item.findtext("title") or "").strip().replace("[", "\\[").replace("]", "\\]")
+              link = (item.findtext("link") or "").strip()
+              pub_date_raw = (item.findtext("pubDate") or "").strip()
+              date_str = pub_date_raw
+              if pub_date_raw:
+                  try:
+                      dt = parsedate_to_datetime(pub_date_raw)
+                      date_str = dt.strftime("%Y-%m-%d")
+                  except Exception:
+                      date_str = pub_date_raw
+              if title and link:
+                  lines.append(f"- [{title}]({link}) — `{date_str}`")
+
+          new_block = f"{START_MARKER}\n" + "\n".join(lines) + f"\n{END_MARKER}"
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          pattern = re.compile(
+              re.escape(START_MARKER) + r".*?" + re.escape(END_MARKER),
+              re.DOTALL,
+          )
+          if not pattern.search(content):
+              raise ValueError("RSS markers not found in README.md")
+
+          updated_content = pattern.sub(lambda _: new_block, content, count=1)
+
+          if updated_content != content:
+              with open("README.md", "w", encoding="utf-8") as f:
+                  f.write(updated_content)
+              print(f"Updated README.md with {len(lines)} threads.")
+          else:
+              print("No changes detected in README.md.")
+          EOF
+
+      - name: Commit and push if changed
+        run: |
+          if [ -n "$(git status --porcelain README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore: update latest MasrySat forum threads in README.md"
+            git push
+          else
+            echo "No changes to commit."
+          fi
