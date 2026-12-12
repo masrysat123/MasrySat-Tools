@@ -37,6 +37,13 @@
 
 ---
 
+## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
+
+<!-- MASRYSAT_RSS_START -->
+<!-- MASRYSAT_RSS_END -->
+
+---
+
 ## 🔗 الروابط الرسمية | Official Links
 
 - **الموقع الرسمي (Official Website):** [https://masrysat.com/](https://masrysat.com/)
