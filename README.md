@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [اليكم فلاشة REMAX 888MP6_AVL1506T_DSZ_V1.1](https://masrysat.com/threads/3974/) — `2026-12-12`
-- [احدث ملف قنوات عربي متحركJoker X maxبتاريخ 11/11/2026](https://masrysat.com/threads/61421/) — `2026-12-12`
-- [Gaintec sat s500 SP-M1-MINI1506C-AV2018 V1.3 20160618](https://masrysat.com/threads/2261/) — `2026-12-12`
-- [ASTRA 7000G GX6605S_HDMIBOX_V1.7_20180125](https://masrysat.com/threads/768/) — `2026-12-12`
-- [احدث ملف قنوات عربى ستاربــورت ‎8100‎ بلـص ‎1‎بتاريخ2026/11/18](https://masrysat.com/threads/61530/) — `2026-12-12`
-- [ملف قنوات: Astra 10300 Ace HD mini عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61849/) — `2026-12-12`
-- [ملف قنوات: Astra 10300 Ace HD mini عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61848/) — `2026-12-12`
-- [أحـدث ملف قنوات Astra 10300 MAX HD عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61847/) — `2026-12-12`
-- [أحدث ملف قنوات Astra 10300 MAX HD عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61846/) — `2026-12-12`
-- [أحدث ملف قنوات Astra 7000 Z HD MAX عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61845/) — `2026-12-12`
-- [أحدث ملف قنوات Astra 7000 Z HD MAX عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61844/) — `2026-12-12`
-- [ملفات قنوات Astra 7000 Ace HD MINI عربى-إنجليزى 2026/12/12](https://masrysat.com/threads/61842/) — `2026-12-12`
-- [ملفات قنوات (ASTRA 9000 ace hd mini) عربى-إنجليزى 2026/12/12](https://masrysat.com/threads/61841/) — `2026-12-12`
-- [من مواقف الأنبياء..من مواقف الأنبياء](https://masrysat.com/threads/61840/) — `2026-12-12`
-- [يا عِبادي، كُلُّكُم ضالٌّ إلَّا مَن هَدَيتُه، فاستَهدوني أهدِكُ](https://masrysat.com/threads/61839/) — `2026-12-12`
+- [فلاشه -7STARS 999 SUPER PLUS-MP1-AVL1506T-DSZ-V6.4](https://masrysat.com/threads/50084/) — `2026-12-13`
+- [فلاشة STAR SAT SR-2090HD GS3901CF 20141124المنى القديم](https://masrysat.com/threads/4362/) — `2026-12-13`
+- [Wink Star Mega HD MINI MP1_5GAVL2507L-DSZ_V1.0](https://masrysat.com/threads/61855/) — `2026-12-13`
+- [حل مشكله ايرو 1 لمعالجات 2507 واى فاى داخلى البطاقة الذكية لتشغيل  الشبكات أوف لاين](https://masrysat.com/threads/49400/) — `2026-12-13`
+- [فلاشة NEW LIFE 222 -MP2AVL1506HV(MAX)_LYL_V2.0](https://masrysat.com/threads/60619/) — `2026-12-13`
+- [wink star mega MP1_5GAVL2507L-DSZ_V1.0](https://masrysat.com/threads/61835/) — `2026-12-13`
+- [رفع الدرجات بنوافل الصلوات](https://masrysat.com/threads/61856/) — `2026-12-13`
+- [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2026-12-13`
+- [ملف قنوات عربىDRAKE 825 MINI HDمعالجALI HD بتاريخ2026/10/9](https://masrysat.com/threads/60982/) — `2026-12-13`
+- [فلاشه GALAXY X1 MP2-AVL-1506TV-DSZ-V2.0](https://masrysat.com/threads/12709/) — `2026-12-13`
+- [تحويل جهاز  GX  6605H  FOREVER SE  TO PROSAT_JE-90_V114 🔥](https://masrysat.com/threads/61165/) — `2026-12-13`
+- [احــدث ملــف قنــوات عربى لــ redbox 5050 ALI3510D الاســــــود بتاريخ 2026/1/6](https://masrysat.com/threads/57070/) — `2026-12-13`
+- [+freesat sr 4090 gold-hsp06t1s13-a 20190419](https://masrysat.com/threads/50615/) — `2026-12-13`
+- [فلاشة FREESAT SR 4090 GOLD-HSP06T1S13-A](https://masrysat.com/threads/48695/) — `2026-12-13`
+- [أحدث ملف قنوات أجنبى STARGOLD SG-640HD PRO للعام الجديد 2025 بتاريخ اللحظة](https://masrysat.com/threads/50840/) — `2026-12-13`
 <!-- MASRYSAT_RSS_END -->
 
 ---
