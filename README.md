@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [فلاشه -7STARS 999 SUPER PLUS-MP1-AVL1506T-DSZ-V6.4](https://masrysat.com/threads/50084/) — `2026-12-13`
-- [فلاشة STAR SAT SR-2090HD GS3901CF 20141124المنى القديم](https://masrysat.com/threads/4362/) — `2026-12-13`
-- [Wink Star Mega HD MINI MP1_5GAVL2507L-DSZ_V1.0](https://masrysat.com/threads/61855/) — `2026-12-13`
-- [حل مشكله ايرو 1 لمعالجات 2507 واى فاى داخلى البطاقة الذكية لتشغيل  الشبكات أوف لاين](https://masrysat.com/threads/49400/) — `2026-12-13`
-- [فلاشة NEW LIFE 222 -MP2AVL1506HV(MAX)_LYL_V2.0](https://masrysat.com/threads/60619/) — `2026-12-13`
-- [wink star mega MP1_5GAVL2507L-DSZ_V1.0](https://masrysat.com/threads/61835/) — `2026-12-13`
-- [رفع الدرجات بنوافل الصلوات](https://masrysat.com/threads/61856/) — `2026-12-13`
-- [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2026-12-13`
-- [ملف قنوات عربىDRAKE 825 MINI HDمعالجALI HD بتاريخ2026/10/9](https://masrysat.com/threads/60982/) — `2026-12-13`
-- [فلاشه GALAXY X1 MP2-AVL-1506TV-DSZ-V2.0](https://masrysat.com/threads/12709/) — `2026-12-13`
-- [تحويل جهاز  GX  6605H  FOREVER SE  TO PROSAT_JE-90_V114 🔥](https://masrysat.com/threads/61165/) — `2026-12-13`
-- [احــدث ملــف قنــوات عربى لــ redbox 5050 ALI3510D الاســــــود بتاريخ 2026/1/6](https://masrysat.com/threads/57070/) — `2026-12-13`
-- [+freesat sr 4090 gold-hsp06t1s13-a 20190419](https://masrysat.com/threads/50615/) — `2026-12-13`
-- [فلاشة FREESAT SR 4090 GOLD-HSP06T1S13-A](https://masrysat.com/threads/48695/) — `2026-12-13`
-- [أحدث ملف قنوات أجنبى STARGOLD SG-640HD PRO للعام الجديد 2025 بتاريخ اللحظة](https://masrysat.com/threads/50840/) — `2026-12-13`
+- [فلاشة ROYAL 8000 PRO بلوتوث الابيض](https://masrysat.com/threads/4041/) — `2026-12-14`
+- [فلاشـــــه ROYAL 8000 PRO MP2_AVL 1506TV_DSZ_V1.5الابيـــض معالج صن بلص 4 ميجا](https://masrysat.com/threads/31056/) — `2026-12-14`
+- [سوفت رويال الجديد royal 8000 pro plus بلوتوث](https://masrysat.com/threads/11845/) — `2026-12-14`
+- [Technobox Smart HD  m31-cs8001s-r-v2](https://masrysat.com/threads/57460/) — `2026-12-14`
+- [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2026-12-14`
+- [جديد تحديث MG-STAR_ 12 - 14 - 2026](https://masrysat.com/threads/61867/) — `2026-12-14`
+- [( منقول للامانة ) احدث سوفتات سيناتور بتعديل اوف لاين كيو لكسر الشبكات مجانا](https://masrysat.com/threads/61863/) — `2026-12-14`
+- [POWER SKY PS_11000 HD](https://masrysat.com/threads/61865/) — `2026-12-14`
+- [سوفت رسمي إم جي ستار MG_STAR_X1_PRO معالج 2507L 2026/12/13](https://masrysat.com/threads/61862/) — `2026-12-14`
+- [فَمَا لَهُمْ عَنِ التَّذْكِرَةِ مُعْرِضِينَ](https://masrysat.com/threads/61857/) — `2026-12-14`
+- [التوفيق بين قول الله: (إذا جاء أجلهم لا يستأخرون) وبين قول النبي: وينسأ له في أثره](https://masrysat.com/threads/61858/) — `2026-12-14`
+- [رفع الدرجات بنوافل الصلوات](https://masrysat.com/threads/61856/) — `2026-12-14`
+- [Wink Star Mega HD MINI MP1_5GAVL2507L-DSZ_V1.0](https://masrysat.com/threads/61855/) — `2026-12-14`
+- [فلاشه truman 666777888 super](https://masrysat.com/threads/5828/) — `2026-12-14`
+- [ترومان 888معالج سي والاشباه](https://masrysat.com/threads/5840/) — `2026-12-14`
 <!-- MASRYSAT_RSS_END -->
 
 ---
