@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [فلاشة ROYAL 8000 PRO بلوتوث الابيض](https://masrysat.com/threads/4041/) — `2026-12-14`
-- [فلاشـــــه ROYAL 8000 PRO MP2_AVL 1506TV_DSZ_V1.5الابيـــض معالج صن بلص 4 ميجا](https://masrysat.com/threads/31056/) — `2026-12-14`
-- [سوفت رويال الجديد royal 8000 pro plus بلوتوث](https://masrysat.com/threads/11845/) — `2026-12-14`
-- [Technobox Smart HD  m31-cs8001s-r-v2](https://masrysat.com/threads/57460/) — `2026-12-14`
-- [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2026-12-14`
-- [جديد تحديث MG-STAR_ 12 - 14 - 2026](https://masrysat.com/threads/61867/) — `2026-12-14`
-- [( منقول للامانة ) احدث سوفتات سيناتور بتعديل اوف لاين كيو لكسر الشبكات مجانا](https://masrysat.com/threads/61863/) — `2026-12-14`
-- [POWER SKY PS_11000 HD](https://masrysat.com/threads/61865/) — `2026-12-14`
-- [سوفت رسمي إم جي ستار MG_STAR_X1_PRO معالج 2507L 2026/12/13](https://masrysat.com/threads/61862/) — `2026-12-14`
-- [فَمَا لَهُمْ عَنِ التَّذْكِرَةِ مُعْرِضِينَ](https://masrysat.com/threads/61857/) — `2026-12-14`
-- [التوفيق بين قول الله: (إذا جاء أجلهم لا يستأخرون) وبين قول النبي: وينسأ له في أثره](https://masrysat.com/threads/61858/) — `2026-12-14`
-- [رفع الدرجات بنوافل الصلوات](https://masrysat.com/threads/61856/) — `2026-12-14`
-- [Wink Star Mega HD MINI MP1_5GAVL2507L-DSZ_V1.0](https://masrysat.com/threads/61855/) — `2026-12-14`
-- [فلاشه truman 666777888 super](https://masrysat.com/threads/5828/) — `2026-12-14`
-- [ترومان 888معالج سي والاشباه](https://masrysat.com/threads/5840/) — `2026-12-14`
+- [فلاشه وان شوت s6 plus MP1_AVL1506T_DSZ_V6.1](https://masrysat.com/threads/3337/) — `2026-12-15`
+- [فلاشهfresh-mp2-avl1506hv(max)-lyl-v2.0 2021-11](https://masrysat.com/threads/60624/) — `2026-12-15`
+- [معنى (وقطعن أيديهن) ..معنى (وقطعن أيديهن)](https://masrysat.com/threads/61878/) — `2026-12-15`
+- [معنى: فلا تقعد بعد الذكرى مع القوم الظالمين](https://masrysat.com/threads/61877/) — `2026-12-15`
+- [ملف قنوات عربي DRAKE 1000 HD MINI بتاريخ 4 / 4 / 2026 م](https://masrysat.com/threads/58326/) — `2026-12-15`
+- [تفسير قوله تعالى (..واصطبر لعبادته..)](https://masrysat.com/threads/61876/) — `2026-12-15`
+- [أدب اللسان في سورة الحُجرات](https://masrysat.com/threads/61875/) — `2026-12-15`
+- [اتق الله حيثما كنت ..اتق الله حيثما كنت](https://masrysat.com/threads/61874/) — `2026-12-15`
+- [صِفَاتُ اللِّبَاسِ الْمَكْرُوهَةِ فِي الصَّلَاةِ](https://masrysat.com/threads/61873/) — `2026-12-15`
+- [ملف قنوات لرسيفر stargold sg-550hd galaxy](https://masrysat.com/threads/57471/) — `2026-12-15`
+- [فلاشة Stargold sg-550hd galaxy-S-HN4904-V4.0](https://masrysat.com/threads/52531/) — `2026-12-15`
+- [أحدث 32 ملف قنوات بنـسبة 95% للأجهزة الصينى معالج Ali بتاريخ2026/12/4](https://masrysat.com/threads/61729/) — `2026-12-15`
+- [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2026-12-15`
+- [أقدم لكم فلاشة Dream Sat 2020 plus(HSP06T1S16-A)](https://masrysat.com/threads/49741/) — `2026-12-15`
+- [فلاشة  ROYAL 5000 Ultra HD MINI     MP2_AVL1506TV_DSZ_V2.2](https://masrysat.com/threads/54691/) — `2026-12-15`
 <!-- MASRYSAT_RSS_END -->
 
 ---
