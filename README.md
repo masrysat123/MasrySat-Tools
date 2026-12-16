@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [ملف قنوات عربى بلص داكى1506-1507-G-T-F-C-HV-TV-2507-2517 بتاريخ 2026/8/4](https://masrysat.com/threads/60094/) — `2026-12-16`
-- [احــدث ملــف قنــوات عربى لــ redbox 5050 ALI3510D الاســــــود بتاريخ 2026/1/6](https://masrysat.com/threads/57070/) — `2026-12-16`
-- [فلاشة STRONG Ali 999 HD MINI    MB3502TX_V1.3](https://masrysat.com/threads/58965/) — `2026-12-16`
-- [ملفات أجهزة SUNPLUS المختلفة معرب يونية 6 / 6 / 2026 م](https://masrysat.com/threads/59237/) — `2026-12-16`
-- [تحويل جميع الاجهزه الكومبو 8 ميجا 2507L الي جهازالفهد x4](https://masrysat.com/threads/6493/) — `2026-12-16`
-- [فلاشة ريسيفر TROMAX-TX 3000-HSP06TISO-A 20170519V6-اسود اللون](https://masrysat.com/threads/6498/) — `2026-12-16`
-- [TIGER AG 888 Q3 MINI MP1_AVL1506T_DSZ_V1.1.PCB](https://masrysat.com/threads/6650/) — `2026-12-16`
-- [سوفت تحويل لاجهزة 1506tv-1506hv معالج RDA5815_64](https://masrysat.com/threads/55678/) — `2026-12-15`
-- [فلاشة ريسيفر King star vivo رقم البوردة MP2-AVL2507-DSZ-V5.4](https://masrysat.com/threads/51838/) — `2026-12-15`
-- [فلاشة WE CAN 9900-MP2_AVL2507_DSZ_V5.4](https://masrysat.com/threads/12364/) — `2026-12-15`
-- [تحويل صن بلص داكي 1506hv لتشغيل G-share Plus V4](https://masrysat.com/threads/52108/) — `2026-12-15`
-- [أحدث ملف قنوات عربى متحرك للمعالجSun plus 2507-DK-1507-1506G-1506T-1506 1-10-2026](https://masrysat.com/threads/60856/) — `2026-12-15`
-- [تحديث جديد( 2517 ) STARNET VOLVO-FORCE 5G](https://masrysat.com/threads/61062/) — `2026-12-15`
-- [قناة 7Besha Aflam على القمر Eutelsat 8WB @ 8°W](https://masrysat.com/threads/61888/) — `2026-12-15`
-- [ظهرت قناة Arab-i على القمر Eutelsat 7WA @ 7°W](https://masrysat.com/threads/61889/) — `2026-12-15`
+- [KING STAR 888 H1 HSP07L1S0-A-V1](https://masrysat.com/threads/2819/) — `2026-12-16`
+- [اليكم ملف قنوات عربى JAC 666 MINIمعالج Ali HD بتاريخ 2026/4/5](https://masrysat.com/threads/58187/) — `2026-12-16`
+- [تحويل المعالج GX 6605H FOREVER SE TO  JOYSAT  JM-7_V155_12112026 🔥](https://masrysat.com/threads/61452/) — `2026-12-16`
+- [فلاشة truman x5hd ali3510a-s15006](https://masrysat.com/threads/5861/) — `2026-12-16`
+- [فلاشه eagle turbo 1+ hd mini-hsp06h1s0-c](https://masrysat.com/threads/48446/) — `2026-12-16`
+- [CAMEX 999H HD GX6605_S03_V1.3_20150921](https://masrysat.com/threads/1192/) — `2026-12-16`
+- [SSTRONG 4620 MINI HD _ MB9601A-V2.1](https://masrysat.com/threads/4492/) — `2026-12-16`
+- [أحدث ملف قنوات(عربي_وانجليزى)StarsatSR-5300CUSuper معالج بيتاوابيلسون بتاريخ 2026/12/7](https://masrysat.com/threads/61770/) — `2026-12-16`
+- [فلاشة Superlife SL-6601-OST-GX6605-RDA5815M-V02](https://masrysat.com/threads/43860/) — `2026-12-16`
+- [STRONG HD 999 ao-s06t-mu501-v1.6](https://masrysat.com/threads/4499/) — `2026-12-16`
+- [MEDIA STAR 222 MINI MB9601A-V2.1](https://masrysat.com/threads/2969/) — `2026-12-16`
+- [فلاشة  RAVAL_HD_MINI    YXT_1506_5815M_MINI2_V1.3](https://masrysat.com/threads/53834/) — `2026-12-16`
+- [فلاشه رسيفر smart sat x3-yxt_1506_5815m_mini2_v1.3](https://masrysat.com/threads/54915/) — `2026-12-16`
+- [فلاشه رسيفر هيرو mx025-05s-20210429](https://masrysat.com/threads/47566/) — `2026-12-16`
+- [فلاشه SENATOR S3030 SN101DA](https://masrysat.com/threads/4954/) — `2026-12-16`
 <!-- MASRYSAT_RSS_END -->
 
 ---
