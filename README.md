@@ -40,6 +40,12 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [كَانُوا لَا يَتَنَاهَوْنَ عَن مُّنكَرٍ فَعَلُوهُ لَبِئْسَ مَا كَانُوا يَفْعَلُونَ](https://masrysat.com/threads/61907/) — `2026-12-17`
+- [﴿وَلَا تَبْخَسُوا النَّاسَ أَشْيَاءَهُمْ وَلَا تَعْثَوْا فِي الْأَرْضِ مُفْسِدِينَ﴾](https://masrysat.com/threads/61906/) — `2026-12-17`
+- [اداب قرآنية 1..اداب قرآنية 1..](https://masrysat.com/threads/61905/) — `2026-12-17`
+- [فلاشة CEMAX 2024-MP1_AVL1506T_DSZ_V6.4](https://masrysat.com/threads/10557/) — `2026-12-17`
+- [فلاشة zsat zs-8090-MB3502A-V2.4 2020-03-19](https://masrysat.com/threads/52423/) — `2026-12-17`
+- [أحدث ملف قنوات عربي وإنجليزي كيومكس USB V2 V8 V9 11/12/2026](https://masrysat.com/threads/61828/) — `2026-12-17`
 - [أحدث ملف قنوات عربي وانجليزى كيوماكس V1 داخل مربع 16-12-2026](https://masrysat.com/threads/61901/) — `2026-12-16`
 - [أحدث ملف قنوات عربي وانجليزي ستار بورت 8300 17-12-2026](https://masrysat.com/threads/61902/) — `2026-12-16`
 - [ملف قنوات ترومان 250 وبريفكس 6600 وستار بورت 8300 والاشباة](https://masrysat.com/threads/61903/) — `2026-12-16`
@@ -49,12 +55,6 @@
 - [سوفت جديد Local KU ستار سات 5080 اكستريم بالفلاشة](https://masrysat.com/threads/61775/) — `2026-12-16`
 - [أحـدث سـوفـــت ستاركوم يدعم FN-30_FN-20_V2 ) -LocalKU)](https://masrysat.com/threads/60986/) — `2026-12-16`
 - [فلاشة senator 9900 gold-MP1-AVL2517-Senator-WJX_V1.2](https://masrysat.com/threads/14121/) — `2026-12-16`
-- [ملف قنوات متحرك صن بلص داكي 1506-1507-2507 بتاريخ 2026/12/10](https://masrysat.com/threads/61818/) — `2026-12-16`
-- [فلاشه HYPER X1 mp1su1506c-wjx-v1.1](https://masrysat.com/threads/2492/) — `2026-12-16`
-- [ملف قنوات معرب أجهزة داكي DK يونية 6 / 6 / 2026 م](https://masrysat.com/threads/59236/) — `2026-12-16`
-- [ملف قنوات عربى متحركSKYLINE 222i MINI HDبتاريخ2026/10/3](https://masrysat.com/threads/60897/) — `2026-12-16`
-- [تحويل المعالج GX 6605H FOREVER SE TO GX-FOREVER_V1_V1.59 🔥](https://masrysat.com/threads/61233/) — `2026-12-16`
-- [Spider t888 ultra plus (hsp06g1s1-a)](https://masrysat.com/threads/5202/) — `2026-12-16`
 <!-- MASRYSAT_RSS_END -->
 
 ---
