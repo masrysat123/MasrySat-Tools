@@ -40,21 +40,22 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [كَانُوا لَا يَتَنَاهَوْنَ عَن مُّنكَرٍ فَعَلُوهُ لَبِئْسَ مَا كَانُوا يَفْعَلُونَ](https://masrysat.com/threads/61907/) — `2026-12-17`
-- [﴿وَلَا تَبْخَسُوا النَّاسَ أَشْيَاءَهُمْ وَلَا تَعْثَوْا فِي الْأَرْضِ مُفْسِدِينَ﴾](https://masrysat.com/threads/61906/) — `2026-12-17`
-- [اداب قرآنية 1..اداب قرآنية 1..](https://masrysat.com/threads/61905/) — `2026-12-17`
-- [فلاشة CEMAX 2024-MP1_AVL1506T_DSZ_V6.4](https://masrysat.com/threads/10557/) — `2026-12-17`
-- [فلاشة zsat zs-8090-MB3502A-V2.4 2020-03-19](https://masrysat.com/threads/52423/) — `2026-12-17`
-- [أحدث ملف قنوات عربي وإنجليزي كيومكس USB V2 V8 V9 11/12/2026](https://masrysat.com/threads/61828/) — `2026-12-17`
-- [أحدث ملف قنوات عربي وانجليزى كيوماكس V1 داخل مربع 16-12-2026](https://masrysat.com/threads/61901/) — `2026-12-16`
-- [أحدث ملف قنوات عربي وانجليزي ستار بورت 8300 17-12-2026](https://masrysat.com/threads/61902/) — `2026-12-16`
-- [ملف قنوات ترومان 250 وبريفكس 6600 وستار بورت 8300 والاشباة](https://masrysat.com/threads/61903/) — `2026-12-16`
-- [ملف قنوات ترومان 250 وبريفكس 6600 نايل سات بتاريخ 2026/12/17](https://masrysat.com/threads/61904/) — `2026-12-16`
-- [احدث ملف قنوات عـربـي وإنجليزيAstra 10300 G HD Miniبتاريـخ 1-12-2026](https://masrysat.com/threads/61705/) — `2026-12-16`
-- [سوفت لأجهزة Startrack_SRT لأضـافـــه Local KU بتاريخ اليوم05_11_2026](https://masrysat.com/threads/61337/) — `2026-12-16`
-- [سوفت جديد Local KU ستار سات 5080 اكستريم بالفلاشة](https://masrysat.com/threads/61775/) — `2026-12-16`
-- [أحـدث سـوفـــت ستاركوم يدعم FN-30_FN-20_V2 ) -LocalKU)](https://masrysat.com/threads/60986/) — `2026-12-16`
-- [فلاشة senator 9900 gold-MP1-AVL2517-Senator-WJX_V1.2](https://masrysat.com/threads/14121/) — `2026-12-16`
+- [فلاشة  XMAN 666 HD MINI        MX025_05S_20210429](https://masrysat.com/threads/55177/) — `2026-12-17`
+- [تحويل اكثر من رائع لمعالج صن بلص 2517d حصري فقط مصري سات](https://masrysat.com/threads/56798/) — `2026-12-17`
+- [ملف قنوات عربي لما يقارب من 60 جهاز من أجهزة معالج GX 6605S بتاريخ 2026/11/15](https://masrysat.com/threads/61445/) — `2026-12-17`
+- [فلاشــةRELAX 7000 Bluetooth-MP1-1506TV-DSZ-V3.2](https://masrysat.com/threads/16234/) — `2026-12-17`
+- [تحديث جديد بالجملة لـ أجهزة  GEANT HD V3.24
+بتــــــــاريخ 17/08/2025](https://masrysat.com/threads/54653/) — `2026-12-17`
+- [TEC SAT X-999 _ MP1SU1506C-WJY-V1.0](https://masrysat.com/threads/6857/) — `2026-12-17`
+- [فلاشه شاشةTORNADO 43EL7100E](https://masrysat.com/threads/51258/) — `2026-12-17`
+- [(اليكم مجموعة فلاشات لاجهزة الستاركوم لن تسئل بعد اليوم)](https://masrysat.com/threads/51188/) — `2026-12-17`
+- [تايجر eti بلتوث غير موجوده في اي مكان hsp06h1s2-d v1](https://masrysat.com/threads/48928/) — `2026-12-17`
+- [فلاشة TIGER AG X6 HD MINI     HSP06H1S2-D   V1](https://masrysat.com/threads/57213/) — `2026-12-17`
+- [star net max x5 -MB9601l-v3.1](https://masrysat.com/threads/41340/) — `2026-12-17`
+- [أحدث ملف قنوات عربى متحركastra 10700 mini hdبتاريخ2026/10/2](https://masrysat.com/threads/60877/) — `2026-12-17`
+- [Satillimite 7575HV MULTI STREAM-HSP06H1S0-D V1](https://masrysat.com/threads/16089/) — `2026-12-17`
+- [(اليكم مجموعة فلاشات لاجهزة digiclass hd لن تسئل بعد اليوم)](https://masrysat.com/threads/49028/) — `2026-12-17`
+- [ملف قنوات ترومان 250 وبريفكس 6600 نايل سات بتاريخ 2026/12/17](https://masrysat.com/threads/61904/) — `2026-12-17`
 <!-- MASRYSAT_RSS_END -->
 
 ---
