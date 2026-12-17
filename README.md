@@ -40,21 +40,22 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [(برنامج تجزئة MultSW  حسب شريحة wifi )GX6605S MultSW extractor Firmware](https://masrysat.com/threads/59521/) — `2026-12-17`
-- [اريد برنامج تعديل ملف القنوات جها. ستار سات SR-3500HD CA](https://masrysat.com/threads/61913/) — `2026-12-17`
-- [تحويل المعالج GX 6605H FOREVER SE TO  JOYSAT  JM-7_V155_12112026 🔥](https://masrysat.com/threads/61452/) — `2026-12-17`
-- [حل مشكلة ضعف بطارية الليثيوم فى صب البلتوث](https://masrysat.com/threads/61696/) — `2026-12-17`
-- [فلاشة Timer-999-MP-AVL-1506HV-(MAX)-LYL-V2.0-4Mb](https://masrysat.com/threads/47356/) — `2026-12-17`
-- [تعديل وتطوير كشاف ليد (2.4V) للعمل ببطارية ليثيوم (3.7V) باستخدام منظم الجهد LM317](https://masrysat.com/threads/61637/) — `2026-12-17`
-- [شكرا جدا على المجهود الرائع في عالم الدش](https://masrysat.com/threads/61912/) — `2026-12-17`
-- [اليكم فلاشه BLUE STAR 9090Q3-AO-S06T-M5M-V1.6 فقط وحصرى على مصرى](https://masrysat.com/threads/15796/) — `2026-12-17`
-- [فلاشه fujistar mini HD-222 MB3505H-V3.3 2024-03-25](https://masrysat.com/threads/60409/) — `2026-12-17`
-- [tiger q5-mp1-1506tv-dsz-v3.0](https://masrysat.com/threads/9451/) — `2026-12-17`
-- [لودر صن بلص شامل - قسم المعالج 2569-SUNPLUS-1506tv-2507](https://masrysat.com/threads/15262/) — `2026-12-17`
-- [ملف QMAX MST-999 GOLD و H2 XRD PLUS عربي انجليزي 17-12-2026](https://masrysat.com/threads/61911/) — `2026-12-17`
-- [أحدث ملف قنوات عربى متحرك للمعالجSun plus 2507-DK-1507-1506G-1506T-1506 1-10-2026](https://masrysat.com/threads/60856/) — `2026-12-17`
-- [فلاشه ROYAL 8000 PRO PLUSMP1_AVL1506TV_DSZ_V2.6](https://masrysat.com/threads/3829/) — `2026-12-17`
-- [اقدم لكم مكتبة تحويلات لاجهزة معالج صن بلص 1506T- 4M](https://masrysat.com/threads/4900/) — `2026-12-17`
+- [Royal 8000 pro plus mp1-1506tv-dsz-v2.3معالج tv](https://masrysat.com/threads/3851/) — `2026-12-17`
+- [احدث سوفتوير للمعالج جي اكس بشكل جديد وiptv مجاني hero h5 من عاطف الطيب](https://masrysat.com/threads/8575/) — `2026-12-17`
+- [فلاشه IG BLACK-MP1-1506TV-DSZ-V2.6 2020-10-13](https://masrysat.com/threads/51502/) — `2026-12-17`
+- [فلاشه truman tm-44-hsp06h1s0-d 20201216v3](https://masrysat.com/threads/46948/) — `2026-12-17`
+- [جهاز اوسكار بدون رقم لمبه حمرا](https://masrysat.com/threads/59925/) — `2026-12-17`
+- [جديد  GX 6605S funcam TO BIGO SAT FORMULA 1 2025/03/14](https://masrysat.com/threads/52093/) — `2026-12-17`
+- [GX6605S TO RED TIGER T555 IRON V2_V3.67_14092024.](https://masrysat.com/threads/49313/) — `2026-12-17`
+- [سوفت تحويل للاجهزة معالج  1507G - 1506G 8M sunplus
+واي فاي خارجــــي داكـــــــي](https://masrysat.com/threads/55702/) — `2026-12-17`
+- [النحالنحو المتسبب فى تفسير كلام الله بالغلط](https://masrysat.com/threads/61914/) — `2026-12-17`
+- [حل عطل تقطيع وعدم ثبات الإشارة في رسيفر توبفيلد 6400](https://masrysat.com/threads/61915/) — `2026-12-17`
+- [ملف دامب ريسيفر Vision Lite مخصص للمبرمجة](https://masrysat.com/threads/61916/) — `2026-12-17`
+- [أحدث ملف قنوات Astra 7000 Z HD MAX عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61844/) — `2026-12-17`
+- [فلاشة 7Stars 2090 PLUS RUSSIA-MP1-AVL1506T-DSZ-V6.4](https://masrysat.com/threads/60814/) — `2026-12-17`
+- [ملف قنوات ستار سات 5050 هايبر بتاريخ 16/6/2026](https://masrysat.com/threads/59561/) — `2026-12-17`
+- [فــلاشـة 7stars 2090 _mp1_avl1506f_dsz_v1.3.pcb](https://masrysat.com/threads/5256/) — `2026-12-17`
 <!-- MASRYSAT_RSS_END -->
 
 ---
