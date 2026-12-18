@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [فلاشة nhe n1 mini+-HCS80011S5-A-V2](https://masrysat.com/threads/55072/) — `2026-12-18`
-- [احدث ملف قنوات عـربـي وإنجليزيAstra 7000 G HD Miniبتاريـخ 1-12-2026](https://masrysat.com/threads/61707/) — `2026-12-18`
-- [DVB-T2 MEGOGO MODEL:M8 KY-7T00+MXL301-FT7168-V1.0](https://masrysat.com/threads/61917/) — `2026-12-18`
-- [تحديث جديد لكيوماكس H1Mini / H2Mini /H3 Mini / H8 mini / H9 Mini / H10 Mini بتاريخ 28-02-2025](https://masrysat.com/threads/51962/) — `2026-12-18`
-- [Truman hd 9090b m3602-hm02-v1.0-101203](https://masrysat.com/threads/5867/) — `2026-12-18`
-- [اقدم لكم فلاشة لحل مشاكل السوفت الخطا فى اجهزة Truman-TM-9090_option hd](https://masrysat.com/threads/6684/) — `2026-12-18`
-- [اقدم لكم فلاشة لحل مشاكل السوفت الخطا فى اجهزة Truman-TM 9090 B OPTION](https://masrysat.com/threads/6683/) — `2026-12-18`
-- [فلاشة ASTRA 10100U-mb3502kx-v1.2](https://masrysat.com/threads/12669/) — `2026-12-18`
-- [احدث سوفتوير بالشكل الجديد  Qmax H2 mini V348 ( الإصدار القديم) Server فنكام](https://masrysat.com/threads/58588/) — `2026-12-18`
-- [أحـــدث سـوفـــت رسـمـــي أجـهـــزة كـيــومـاكـــس Qmax MST-999-H2-MINI  الإصـــدار الـقـــديــــم  V3.50](https://masrysat.com/threads/58610/) — `2026-12-18`
-- [تحويل صن بلص داكي 1506g 8m الي سيناتور ٨٨٨](https://masrysat.com/threads/14169/) — `2026-12-18`
-- [لودر صن بلص شامل - قسم المعالج 2569-SUNPLUS-1506tv-2507](https://masrysat.com/threads/15262/) — `2026-12-18`
-- [فلاش titanium tn55 - منتدى الريسيفرات العام: سلام عليكم](https://masrysat.com/threads/61537/) — `2026-12-18`
-- [أحدث ملف قنوات هيوماكس C1 نايل سات مع سهيل سات لشهر أكتوبر 2026](https://masrysat.com/threads/61132/) — `2026-12-17`
-- [احدث ملف قنوات عربـــي+ فلاشه  PRIFIX 7300 HD بتاريخ 2023/1/1](https://masrysat.com/threads/15394/) — `2026-12-17`
+- [فلاشة senator 111 blutooth+wifi رقم البوردة mp1-avl1506t-dsz-v3.2](https://masrysat.com/threads/50792/) — `2026-12-18`
+- [ملف QMAX MST-999 GOLD و H2 XRD PLUS عربي انجليزي 17-12-2026](https://masrysat.com/threads/61911/) — `2026-12-18`
+- [فلاشة zsat zs-8060 - مكتبة فلاشات الريسيفرات](https://masrysat.com/threads/16163/) — `2026-12-18`
+- [أبرز_مباريات_اليوم الجمعة 18 دجنبر 2026 📆 على قنوات مفتوحة و الشرينج 📺 توقيت غرينتش GMT](https://masrysat.com/threads/61925/) — `2026-12-18`
+- [ملف قنوات عربى بلص داكى1506-1507-G-T-F-C-HV-TV-2507-2517 بتاريخ 2026/8/4](https://masrysat.com/threads/60094/) — `2026-12-18`
+- [فيدات مباريات يوم الجمعة الموافق 18/12/2026](https://masrysat.com/threads/61924/) — `2026-12-18`
+- [ملف قنوات عربي ONE SHOT G111 HD MINI يونية 2026/6/6 م](https://masrysat.com/threads/59300/) — `2026-12-18`
+- [ملف قنوات معرب أجهزة داكي DK يونية 6 / 6 / 2026 م](https://masrysat.com/threads/59236/) — `2026-12-18`
+- [موعد مباراتي منتخب مصر فى تصفيات أمم أفريقيا أمام أنجولا وجنوب السودان](https://masrysat.com/threads/61910/) — `2026-12-18`
+- [رحيل داريل ويلارد عن قيادة منتخب مصر للناشئين مواليد 2011](https://masrysat.com/threads/61909/) — `2026-12-18`
+- [سوفتات ناشير v2 لاجهزة الصن بلص 4 =8 ميجا واى فاى داخلى =و خارجى](https://masrysat.com/threads/44658/) — `2026-12-18`
+- [مركز المنتخبات الوطنية يستضيف معسكر منتخب مصر في مارس](https://masrysat.com/threads/61908/) — `2026-12-18`
+- [كَانُوا لَا يَتَنَاهَوْنَ عَن مُّنكَرٍ فَعَلُوهُ لَبِئْسَ مَا كَانُوا يَفْعَلُونَ](https://masrysat.com/threads/61907/) — `2026-12-18`
+- [﴿وَلَا تَبْخَسُوا النَّاسَ أَشْيَاءَهُمْ وَلَا تَعْثَوْا فِي الْأَرْضِ مُفْسِدِينَ﴾](https://masrysat.com/threads/61906/) — `2026-12-18`
+- [ملف قنوات ترومان 250 وبريفكس 6600 نايل سات بتاريخ 2026/12/17](https://masrysat.com/threads/61904/) — `2026-12-18`
 <!-- MASRYSAT_RSS_END -->
 
 ---
