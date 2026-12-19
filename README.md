@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [اليكم فلاشه جهاز balance 8800 pro max](https://masrysat.com/threads/13025/) — `2026-12-19`
-- [STAR GOLD SG-640 Pro HD MINI](https://masrysat.com/threads/17525/) — `2026-12-19`
-- [MICROMAX MM-2070 MINI HD GX6605-S15083](https://masrysat.com/threads/3036/) — `2026-12-19`
-- [فلاشة  تحويل AO-S06H-M5M-V5.0 و حل مشكلة No Burning Machine Code](https://masrysat.com/threads/57484/) — `2026-12-19`
-- [ملف قنوات عربي سبيدر StarSat SR-200HD Extreme 4K-10-12-2026](https://masrysat.com/threads/61804/) — `2026-12-19`
-- [جديد CINEMASHI BOLLY علي القمر Belintersat 1 (ChinaSat 15) @ 51.5° E](https://masrysat.com/threads/61942/) — `2026-12-19`
-- [فلاشة HIGH STAR GW-7-OST-SP1506-P46E01](https://masrysat.com/threads/51201/) — `2026-12-19`
-- [فلاشة STARGOLD SG-640HD PRO  HCS80011S1-A-V4](https://masrysat.com/threads/59060/) — `2026-12-19`
-- [stargold sg-640hd min](https://masrysat.com/threads/52536/) — `2026-12-19`
-- [أحدث سوفت معالج صن بلس2507و2517مع بروتوكولLOCAL KU](https://masrysat.com/threads/61001/) — `2026-12-19`
-- [أحدث ملف قنوات هيوماكس C1 نايل سات مع سهيل سات لشهر أكتوبر 2026](https://masrysat.com/threads/61132/) — `2026-12-19`
-- [GHOST 555 MP2-AVL1506TV-DSZ-V2.2](https://masrysat.com/threads/49327/) — `2026-12-19`
-- [قال لقمان لابنه منبها له](https://masrysat.com/threads/61941/) — `2026-12-19`
-- [STARGOLD_SG-6999HD_MINI_V1.11.20592_13012026](https://masrysat.com/threads/58972/) — `2026-12-19`
-- [أبرز_مباريات_اليوم السبت 19 دجنبر 2026 على قنوات مفتوحة و الشرينج 📺 توقيت ⏰ غرينتش](https://masrysat.com/threads/61940/) — `2026-12-19`
+- [أحدث ملف قنوات عربي‎SENATOR COMBO‎بتاريخ 2026/11/20](https://masrysat.com/threads/61558/) — `2026-12-19`
+- [فلاشه SMART SAT MX011-5815M-20190218](https://masrysat.com/threads/4796/) — `2026-12-19`
+- [فلاشه ريسفر HERO H4 MINIالابيض](https://masrysat.com/threads/2553/) — `2026-12-19`
+- [ملف قنوات(انجليزي إسلامي)لجهاز Nate 2024 mini الأحمرمعالج gx بتاريخ25-10-2026](https://masrysat.com/threads/61142/) — `2026-12-19`
+- [SONIC 999 plus H265: SONIC 999 plus H265](https://masrysat.com/threads/14569/) — `2026-12-19`
+- [CAMRY 6000zpvr eh-gs2201ah](https://masrysat.com/threads/47630/) — `2026-12-19`
+- [فلاشه senator a20-sn0960e-a 20200707](https://masrysat.com/threads/16243/) — `2026-12-19`
+- [فلاشة SENATOR S4040 V2-SN101XX 20230412](https://masrysat.com/threads/60571/) — `2026-12-19`
+- [تحويل جميل ورائع لأجهزة الصن بلص الداكي 4ميجا tوf الى شكل الأندرويد](https://masrysat.com/threads/893/) — `2026-12-19`
+- [افضل تحويل لكل اجهزة صن بلص داكى 1506Tو1506F التحويل يدعم خاصية اى كاست لتشغيل الموبيل على التلفزيون او الشاشة بواصتة الرسيفر التحويل بلفلاشة](https://masrysat.com/threads/554/) — `2026-12-19`
+- [تحديثات جديدة GTMedia V8 Finder Pro 2  بتاريخ اليوم	2025-02-10](https://masrysat.com/threads/51661/) — `2026-12-19`
+- [اقدم لكم مكتبة تحويلات لاجهزة معالج صن بلص 1506T- 4M](https://masrysat.com/threads/4900/) — `2026-12-19`
+- [سوفت تحويل لاجهزة 1506tv-1506hv لاجهزة 4 ميجــــــــا  واي فاي خارجــــــي التحــــــويل إلى  LEVEL  بتاريخ 16 / 11 / 2025](https://masrysat.com/threads/56189/) — `2026-12-19`
+- [سوفت وير لفلاشه 64 جيجا VID = 048D PID = 1234](https://masrysat.com/threads/61616/) — `2026-12-19`
+- [ملف قنوات عربىHYPER_X7 صن بلص بتاريخ6/8/2026](https://masrysat.com/threads/60118/) — `2026-12-19`
 <!-- MASRYSAT_RSS_END -->
 
 ---
