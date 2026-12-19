@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [أحدث ملف قنوات عربي‎SENATOR COMBO‎بتاريخ 2026/11/20](https://masrysat.com/threads/61558/) — `2026-12-19`
-- [فلاشه SMART SAT MX011-5815M-20190218](https://masrysat.com/threads/4796/) — `2026-12-19`
-- [فلاشه ريسفر HERO H4 MINIالابيض](https://masrysat.com/threads/2553/) — `2026-12-19`
-- [ملف قنوات(انجليزي إسلامي)لجهاز Nate 2024 mini الأحمرمعالج gx بتاريخ25-10-2026](https://masrysat.com/threads/61142/) — `2026-12-19`
-- [SONIC 999 plus H265: SONIC 999 plus H265](https://masrysat.com/threads/14569/) — `2026-12-19`
-- [CAMRY 6000zpvr eh-gs2201ah](https://masrysat.com/threads/47630/) — `2026-12-19`
-- [فلاشه senator a20-sn0960e-a 20200707](https://masrysat.com/threads/16243/) — `2026-12-19`
-- [فلاشة SENATOR S4040 V2-SN101XX 20230412](https://masrysat.com/threads/60571/) — `2026-12-19`
-- [تحويل جميل ورائع لأجهزة الصن بلص الداكي 4ميجا tوf الى شكل الأندرويد](https://masrysat.com/threads/893/) — `2026-12-19`
-- [افضل تحويل لكل اجهزة صن بلص داكى 1506Tو1506F التحويل يدعم خاصية اى كاست لتشغيل الموبيل على التلفزيون او الشاشة بواصتة الرسيفر التحويل بلفلاشة](https://masrysat.com/threads/554/) — `2026-12-19`
-- [تحديثات جديدة GTMedia V8 Finder Pro 2  بتاريخ اليوم	2025-02-10](https://masrysat.com/threads/51661/) — `2026-12-19`
-- [اقدم لكم مكتبة تحويلات لاجهزة معالج صن بلص 1506T- 4M](https://masrysat.com/threads/4900/) — `2026-12-19`
-- [سوفت تحويل لاجهزة 1506tv-1506hv لاجهزة 4 ميجــــــــا  واي فاي خارجــــــي التحــــــويل إلى  LEVEL  بتاريخ 16 / 11 / 2025](https://masrysat.com/threads/56189/) — `2026-12-19`
-- [سوفت وير لفلاشه 64 جيجا VID = 048D PID = 1234](https://masrysat.com/threads/61616/) — `2026-12-19`
-- [ملف قنوات عربىHYPER_X7 صن بلص بتاريخ6/8/2026](https://masrysat.com/threads/60118/) — `2026-12-19`
+- [ملف مضغوط سوفت وقنوات رسيفر دانسات dsr G6 hd fta](https://masrysat.com/threads/50993/) — `2026-12-19`
+- [فلاشة TURBO 888-MP1-AVL1506T-DSZ-V5.0](https://masrysat.com/threads/46652/) — `2026-12-19`
+- [فلاشه بريفكس 8000H1 v1.5_20171016الاسود في ذهبي](https://masrysat.com/threads/3407/) — `2026-12-19`
+- [فلاشه sharp star h4-mp2-avl1506hvm3031(max)-lyl-v1.0](https://masrysat.com/threads/11357/) — `2026-12-19`
+- [لودر تعديل القنوات الرسيفرات معالج ALI 2661/2662 4k](https://masrysat.com/threads/45283/) — `2026-12-19`
+- [حصريا ملف قنــــــــــوات عربى للسوفتات الحديثة من 211 لأعلى (كيوماكس وسالك )](https://masrysat.com/threads/60287/) — `2026-12-19`
+- [(أحدث إصدار ASProgrammer Tools V2.1.0.13 للمهتمين باستخدام عتاد CH341A)](https://masrysat.com/threads/61944/) — `2026-12-19`
+- [أحدث ملف قنوات ترومان الكبير عربي إنجليزي ALI HD باللودرد2026/12](https://masrysat.com/threads/61776/) — `2026-12-19`
+- [فلاشه TRUMAN tm-555 plus mini -k-minim19-gx6605-rda5815m-v14d 2019 08 20](https://masrysat.com/threads/11038/) — `2026-12-19`
+- [فلاشه HYPER X1 mp1su1506c-wjx-v1.1](https://masrysat.com/threads/2492/) — `2026-12-19`
+- [He@d-v4HD-TS200 – V1.4](https://masrysat.com/threads/49826/) — `2026-12-19`
+- [فلاشه new gold 999 hd mini-mp6-avl1506t-dsz-v1.1](https://masrysat.com/threads/55901/) — `2026-12-19`
+- [احدث ملف قنوات عربى SENATOR_ 9900 بتاريخ 2026/8/3](https://masrysat.com/threads/60095/) — `2026-12-19`
+- [ملفات قنوات بي أوت كيو 4K أندرويد متحرك عربي إنجليزي 2026/12](https://masrysat.com/threads/61879/) — `2026-12-19`
+- [فلاشة i nate mini 111 plus-dz03-2ahgs7694v-0e488191](https://masrysat.com/threads/16675/) — `2026-12-19`
 <!-- MASRYSAT_RSS_END -->
 
 ---
