@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [ملف قنوات: Astra 10300 Ace HD mini عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61849/) — `2026-12-19`
-- [فلاشةJAC-TP.V56.PB816](https://masrysat.com/threads/51683/) — `2026-12-19`
-- [HIGH STAR GW-7 MINI HD  OST-SP1506-P46B](https://masrysat.com/threads/2601/) — `2026-12-19`
-- [فلاشةSNAP SAT بوردةMP2_AVL1506HV(MAX)_LYL_V2.0](https://masrysat.com/threads/60682/) — `2026-12-19`
-- [فلاشة ASTRA 10100U-mb3502kx-v1.2](https://masrysat.com/threads/12669/) — `2026-12-18`
-- [ملف قنوات عربي متحركStarSat SR-T14 EXTREMEبتاريخ2026/11/1](https://masrysat.com/threads/61331/) — `2026-12-18`
-- [SKY hd_GX6605S-M60-A-19-9-3 الاسود بدون رقم](https://masrysat.com/threads/4852/) — `2026-12-18`
-- [فلاشة NOVA N200 HD MINI-MP1_AVL1506T_DSZ_V6.1](https://masrysat.com/threads/55033/) — `2026-12-18`
-- [أحدث ملف قنوات عربى ✅ HYPER X8 PRO COMBO(صـن بـلاص 8 ميجـا) بتاريخ 11-11-2024](https://masrysat.com/threads/50123/) — `2026-12-18`
-- [اليكم فلاشةGOLDMAN HD,7500Senator plus-SN0960D_S](https://masrysat.com/threads/61937/) — `2026-12-18`
-- [أحدث ملف قنوات عربى HYPER X8 PRO COMBO (صـن بـلاص 8 ميجـا) بتاريخ 12/9/2025](https://masrysat.com/threads/55049/) — `2026-12-18`
-- [الييكم فلاشة Goldman HD-7500 Senator Plus SN0960D-S 20180704](https://masrysat.com/threads/61938/) — `2026-12-18`
-- [فلاشة 7Stars 999 SUPER PLUS  MP2_AVL1506HV(MAX)_LYL_V2.0](https://masrysat.com/threads/59016/) — `2026-12-18`
-- [فلاشةKING STAR 9900 ULTRA-MP1-2517DA-K1-WJX-1.0](https://masrysat.com/threads/60382/) — `2026-12-18`
-- [احدث ملف قنوات عربى متحرك لاجهزة(كومبو 8 ميجا)بتاريخ2026/10/6](https://masrysat.com/threads/60933/) — `2026-12-18`
+- [اليكم فلاشه جهاز balance 8800 pro max](https://masrysat.com/threads/13025/) — `2026-12-19`
+- [STAR GOLD SG-640 Pro HD MINI](https://masrysat.com/threads/17525/) — `2026-12-19`
+- [MICROMAX MM-2070 MINI HD GX6605-S15083](https://masrysat.com/threads/3036/) — `2026-12-19`
+- [فلاشة  تحويل AO-S06H-M5M-V5.0 و حل مشكلة No Burning Machine Code](https://masrysat.com/threads/57484/) — `2026-12-19`
+- [ملف قنوات عربي سبيدر StarSat SR-200HD Extreme 4K-10-12-2026](https://masrysat.com/threads/61804/) — `2026-12-19`
+- [جديد CINEMASHI BOLLY علي القمر Belintersat 1 (ChinaSat 15) @ 51.5° E](https://masrysat.com/threads/61942/) — `2026-12-19`
+- [فلاشة HIGH STAR GW-7-OST-SP1506-P46E01](https://masrysat.com/threads/51201/) — `2026-12-19`
+- [فلاشة STARGOLD SG-640HD PRO  HCS80011S1-A-V4](https://masrysat.com/threads/59060/) — `2026-12-19`
+- [stargold sg-640hd min](https://masrysat.com/threads/52536/) — `2026-12-19`
+- [أحدث سوفت معالج صن بلس2507و2517مع بروتوكولLOCAL KU](https://masrysat.com/threads/61001/) — `2026-12-19`
+- [أحدث ملف قنوات هيوماكس C1 نايل سات مع سهيل سات لشهر أكتوبر 2026](https://masrysat.com/threads/61132/) — `2026-12-19`
+- [GHOST 555 MP2-AVL1506TV-DSZ-V2.2](https://masrysat.com/threads/49327/) — `2026-12-19`
+- [قال لقمان لابنه منبها له](https://masrysat.com/threads/61941/) — `2026-12-19`
+- [STARGOLD_SG-6999HD_MINI_V1.11.20592_13012026](https://masrysat.com/threads/58972/) — `2026-12-19`
+- [أبرز_مباريات_اليوم السبت 19 دجنبر 2026 على قنوات مفتوحة و الشرينج 📺 توقيت ⏰ غرينتش](https://masrysat.com/threads/61940/) — `2026-12-19`
 <!-- MASRYSAT_RSS_END -->
 
 ---
