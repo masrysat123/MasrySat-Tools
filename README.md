@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [أحدث ملف قنوات عربي‎SENATOR COMBO‎بتاريخ 2026/11/20](https://masrysat.com/threads/61558/) — `2026-12-20`
-- [أحدث ملف قنوات هيوماكس C1 نايل سات مع سهيل سات لشهر أكتوبر 2026](https://masrysat.com/threads/61132/) — `2026-12-20`
-- [إطلاق TOGGO Junior في 2 فيفري](https://masrysat.com/threads/61943/) — `2026-12-20`
-- [(أحدث إصدار ASProgrammer Tools V2.1.0.13 للمهتمين باستخدام عتاد CH341A)](https://masrysat.com/threads/61944/) — `2026-12-20`
-- [فلاشة   SKY LINE Mini HD-222i      SHE1506_Q16(DDRII)-V2.3](https://masrysat.com/threads/54980/) — `2026-12-20`
-- [احدث ملف قنوات عربى JAC 666 MINIمعالج Ali HD بتاريخ 2026/10/9](https://masrysat.com/threads/60971/) — `2026-12-20`
-- [sonic 999 plus MINI HSP07L-1MO-A-V1 البث الارضي](https://masrysat.com/threads/4948/) — `2026-12-20`
-- [حصرى للفلاشة النادرة  جدا WESTAR B500 HD MINI  MP2_AVL2507_DSZ_V1.1](https://masrysat.com/threads/51588/) — `2026-12-20`
-- [فلاشه super max x8-Q7C-2507-CR-V1.1 بث رقمى](https://masrysat.com/threads/16838/) — `2026-12-20`
-- [فلاشه  SKY LIN HD 888i hd mini  معـــالج - مونتاج](https://masrysat.com/threads/4916/) — `2026-12-20`
-- [فلاشه GALAXY X1 MP2-AVL-1506TV-DSZ-V2.0](https://masrysat.com/threads/12709/) — `2026-12-20`
-- [super-x sx-5050-K-GX6605S-RDA5815M-MINI-TO-SXSL-SED-V1.28](https://masrysat.com/threads/9919/) — `2026-12-20`
-- [تحويل رويال 8000 برو لتشغيل ريموت البلوتوث الداكي عليه](https://masrysat.com/threads/10329/) — `2026-12-19`
-- [فلاشة ONE SHOT G111 HD MINI     GX6605S-RDA5815M-MINI-8#-VER2.1](https://masrysat.com/threads/56797/) — `2026-12-19`
-- [احدث ملف قنوات معالج مونتاج 5-2026 انجليزى معدل astra 10100ace hd mini](https://masrysat.com/threads/58982/) — `2026-12-19`
+- [avatar a4 Yxt-1506-5815m-mini2-v1.2](https://masrysat.com/threads/48617/) — `2026-12-20`
+- [فلاشهX_SONATA111 رقم البوردةYXT_1506_5815M _MINI2_V1.3](https://masrysat.com/threads/52941/) — `2026-12-20`
+- [ملف قنوات عربي لـ استرونج 4620xii & 4620Xiii & 4622xv بالفلاشة واللودربتاريخ 2026-11-15](https://masrysat.com/threads/61458/) — `2026-12-20`
+- [فلاشه GAZAL2021 -MP2-AVL1506TV-DSZ-V1.5](https://masrysat.com/threads/49222/) — `2026-12-20`
+- [فلاشة  Star Link 999       ALi3329-S15125  Virsion : A2](https://masrysat.com/threads/55023/) — `2026-12-20`
+- [فلاشه Super gold 6666 v2-MP1-1506TV-DSZ-V3.1](https://masrysat.com/threads/56171/) — `2026-12-20`
+- [اريد برنامج تعديل ملف القنوات جها. ستار سات SR-3500HD CA](https://masrysat.com/threads/61913/) — `2026-12-20`
+- [SMART SAT 888 MINI HD OST-SP1506-P46E01](https://masrysat.com/threads/4812/) — `2026-12-20`
+- [فلاشة sky line hd-222she1506-q16{ddrii}-v2.3](https://masrysat.com/threads/5615/) — `2026-12-20`
+- [STARSAT SR-8800HD MINI GS9201BG](https://masrysat.com/threads/4305/) — `2026-12-20`
+- [فلاشة PHILIPS SAT. رقم بورده MX13-5-1506HV-20210120](https://masrysat.com/threads/59827/) — `2026-12-20`
+- [اصْبِرُوا وَصَابِرُوا وَرَابِطُوا وَاتَّقُوا اللَّهَ](https://masrysat.com/threads/61945/) — `2026-12-20`
+- [مَنْ ذَا الَّذِي يُقْرِضُ اللَّهَ قَرْضًا حَسَنًا](https://masrysat.com/threads/61946/) — `2026-12-20`
+- [دروس وعِبَر مِن قصة أصحاب الجنة](https://masrysat.com/threads/61947/) — `2026-12-20`
+- [مرحلة جديدة من السباق، وفرصة جديدة للاستثمار فى الدين .](https://masrysat.com/threads/61948/) — `2026-12-20`
 <!-- MASRYSAT_RSS_END -->
 
 ---
