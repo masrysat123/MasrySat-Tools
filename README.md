@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [ملف قنوات ستار سات 5050 هايبر بتاريخ 16/6/2026](https://masrysat.com/threads/59561/) — `2026-12-20`
-- [(أحدث إصدار ASProgrammer Tools V2.1.0.13 للمهتمين باستخدام عتاد CH341A)](https://masrysat.com/threads/61944/) — `2026-12-20`
-- [اليكم فلاشة GALAXY 4000HD 4G HD-HSP06T1S0-A](https://masrysat.com/threads/13296/) — `2026-12-20`
+- [ELECTROSTAR 999-MP1_AVL1506T_DSZ_V1.1](https://masrysat.com/threads/48490/) — `2026-12-20`
+- [فلاشة اصلية لجهاز بانوراما](https://masrysat.com/threads/61954/) — `2026-12-20`
+- [اليكم DRAKE990-MP1 AVL-1506T-DSZ-V1.1 PCB](https://masrysat.com/threads/12742/) — `2026-12-20`
+- [فلاشه tiger v5 plus رقم البوردة hsp06h1s2-a 20210104](https://masrysat.com/threads/51708/) — `2026-12-20`
+- [مباراة اليوم الأهلي VS الرجاء البيضاوي - كأس الكونفيدرالية الإفريقية](https://masrysat.com/threads/61950/) — `2026-12-20`
+- [احدث ملف قنوات عربي وانجليزي لرسيفر كيومكس ميني و V1 و V2 بدون مربع 2026/11/10](https://masrysat.com/threads/61385/) — `2026-12-20`
+- [فلاشة Balance Z3-HSP07L1S2-C20201231](https://masrysat.com/threads/10327/) — `2026-12-20`
+- [فلاشة  Electrostar 777 hd mini     MP1_AVL1506T_DSZ_V5.5](https://masrysat.com/threads/56145/) — `2026-12-20`
+- [فلاشة Royal 8000 Ultra MP1-AVL1506T-DSZ-V5.3](https://masrysat.com/threads/51381/) — `2026-12-20`
+- [فلاشة Matrix A2 رقم البوردة MB3502UX_V2.0](https://masrysat.com/threads/56101/) — `2026-12-20`
+- [أحدث ملف قنوات ترومان الكبير عربي إنجليزي ALI HD باللودرد2026/12](https://masrysat.com/threads/61776/) — `2026-12-20`
+- [فلاشة  OMEGA CLASSIC14_HD_MINI       SP-260-MINI1506C-AV2018  V1.2](https://masrysat.com/threads/54462/) — `2026-12-20`
 - [أحدث ملفات قنوات عربي متحرك HERSHmAN 9999 بتاريخ 2026/11/20](https://masrysat.com/threads/61556/) — `2026-12-20`
-- [تحميل فلاشة 7Stars RUSSIA 2080 PLUS](https://masrysat.com/threads/47225/) — `2026-12-20`
-- [تحويل  Qmax MST-999 H2 XRD GX6605S يدعم جى شير بلص v2 وايبى HAHA](https://masrysat.com/threads/46613/) — `2026-12-20`
 - [ملف QMAX MST-999 GOLD و H2 XRD PLUS عربي انجليزي 17-12-2026](https://masrysat.com/threads/61911/) — `2026-12-20`
-- [STARSAT SR-8800HD MINI GS9201BG](https://masrysat.com/threads/4305/) — `2026-12-20`
-- [ملف قنوات عربي معالج نوفاتيكCOMIX 777 HDلشهر نوفمبر](https://masrysat.com/threads/61464/) — `2026-12-20`
-- [فلاشة PHILIPS SAT. رقم بورده MX13-5-1506HV-20210120](https://masrysat.com/threads/59827/) — `2026-12-20`
-- [ملف قنوات newmax nm-774 mini hd بتاريخ 13/5/2026](https://masrysat.com/threads/59012/) — `2026-12-20`
-- [أحدث ملف قنوات هيوماكس C1 نايل سات مع سهيل سات لشهر أكتوبر 2026](https://masrysat.com/threads/61132/) — `2026-12-20`
-- [سوفتات استرا 9500 مجهز 2 كامه هرد 200وهرد  700 داخل فلدر واحد](https://masrysat.com/threads/253/) — `2026-12-20`
-- [فلاشةICOM C5-MPI_AVL1506T_DSZ_V6.2](https://masrysat.com/threads/16680/) — `2026-12-20`
-- [فلاشه oscar x4 رقم البوردة yxt-1506-5815m-mini2-v1.2](https://masrysat.com/threads/53780/) — `2026-12-20`
+- [رسيفر truman tm ispace](https://masrysat.com/threads/49276/) — `2026-12-20`
 <!-- MASRYSAT_RSS_END -->
 
 ---
