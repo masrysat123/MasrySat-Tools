@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [ملف مضغوط سوفت وقنوات رسيفر دانسات dsr G6 hd fta](https://masrysat.com/threads/50993/) — `2026-12-19`
-- [فلاشة TURBO 888-MP1-AVL1506T-DSZ-V5.0](https://masrysat.com/threads/46652/) — `2026-12-19`
-- [فلاشه بريفكس 8000H1 v1.5_20171016الاسود في ذهبي](https://masrysat.com/threads/3407/) — `2026-12-19`
-- [فلاشه sharp star h4-mp2-avl1506hvm3031(max)-lyl-v1.0](https://masrysat.com/threads/11357/) — `2026-12-19`
-- [لودر تعديل القنوات الرسيفرات معالج ALI 2661/2662 4k](https://masrysat.com/threads/45283/) — `2026-12-19`
-- [حصريا ملف قنــــــــــوات عربى للسوفتات الحديثة من 211 لأعلى (كيوماكس وسالك )](https://masrysat.com/threads/60287/) — `2026-12-19`
-- [(أحدث إصدار ASProgrammer Tools V2.1.0.13 للمهتمين باستخدام عتاد CH341A)](https://masrysat.com/threads/61944/) — `2026-12-19`
-- [أحدث ملف قنوات ترومان الكبير عربي إنجليزي ALI HD باللودرد2026/12](https://masrysat.com/threads/61776/) — `2026-12-19`
-- [فلاشه TRUMAN tm-555 plus mini -k-minim19-gx6605-rda5815m-v14d 2019 08 20](https://masrysat.com/threads/11038/) — `2026-12-19`
-- [فلاشه HYPER X1 mp1su1506c-wjx-v1.1](https://masrysat.com/threads/2492/) — `2026-12-19`
-- [He@d-v4HD-TS200 – V1.4](https://masrysat.com/threads/49826/) — `2026-12-19`
-- [فلاشه new gold 999 hd mini-mp6-avl1506t-dsz-v1.1](https://masrysat.com/threads/55901/) — `2026-12-19`
-- [احدث ملف قنوات عربى SENATOR_ 9900 بتاريخ 2026/8/3](https://masrysat.com/threads/60095/) — `2026-12-19`
-- [ملفات قنوات بي أوت كيو 4K أندرويد متحرك عربي إنجليزي 2026/12](https://masrysat.com/threads/61879/) — `2026-12-19`
-- [فلاشة i nate mini 111 plus-dz03-2ahgs7694v-0e488191](https://masrysat.com/threads/16675/) — `2026-12-19`
+- [أحدث ملف قنوات عربي‎SENATOR COMBO‎بتاريخ 2026/11/20](https://masrysat.com/threads/61558/) — `2026-12-20`
+- [أحدث ملف قنوات هيوماكس C1 نايل سات مع سهيل سات لشهر أكتوبر 2026](https://masrysat.com/threads/61132/) — `2026-12-20`
+- [إطلاق TOGGO Junior في 2 فيفري](https://masrysat.com/threads/61943/) — `2026-12-20`
+- [(أحدث إصدار ASProgrammer Tools V2.1.0.13 للمهتمين باستخدام عتاد CH341A)](https://masrysat.com/threads/61944/) — `2026-12-20`
+- [فلاشة   SKY LINE Mini HD-222i      SHE1506_Q16(DDRII)-V2.3](https://masrysat.com/threads/54980/) — `2026-12-20`
+- [احدث ملف قنوات عربى JAC 666 MINIمعالج Ali HD بتاريخ 2026/10/9](https://masrysat.com/threads/60971/) — `2026-12-20`
+- [sonic 999 plus MINI HSP07L-1MO-A-V1 البث الارضي](https://masrysat.com/threads/4948/) — `2026-12-20`
+- [حصرى للفلاشة النادرة  جدا WESTAR B500 HD MINI  MP2_AVL2507_DSZ_V1.1](https://masrysat.com/threads/51588/) — `2026-12-20`
+- [فلاشه super max x8-Q7C-2507-CR-V1.1 بث رقمى](https://masrysat.com/threads/16838/) — `2026-12-20`
+- [فلاشه  SKY LIN HD 888i hd mini  معـــالج - مونتاج](https://masrysat.com/threads/4916/) — `2026-12-20`
+- [فلاشه GALAXY X1 MP2-AVL-1506TV-DSZ-V2.0](https://masrysat.com/threads/12709/) — `2026-12-20`
+- [super-x sx-5050-K-GX6605S-RDA5815M-MINI-TO-SXSL-SED-V1.28](https://masrysat.com/threads/9919/) — `2026-12-20`
+- [تحويل رويال 8000 برو لتشغيل ريموت البلوتوث الداكي عليه](https://masrysat.com/threads/10329/) — `2026-12-19`
+- [فلاشة ONE SHOT G111 HD MINI     GX6605S-RDA5815M-MINI-8#-VER2.1](https://masrysat.com/threads/56797/) — `2026-12-19`
+- [احدث ملف قنوات معالج مونتاج 5-2026 انجليزى معدل astra 10100ace hd mini](https://masrysat.com/threads/58982/) — `2026-12-19`
 <!-- MASRYSAT_RSS_END -->
 
 ---
