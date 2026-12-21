@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [فلاشة REDBOX RX-5050ALI3510C-S17027(170504)](https://masrysat.com/threads/3953/) — `2026-12-21`
-- [فلاشه super max x8-Q7C-2507-CR-V1.1 بث رقمى](https://masrysat.com/threads/16838/) — `2026-12-21`
-- [سوفت تايجر x2 يدعم البطاقه الذكيه2026](https://masrysat.com/threads/60988/) — `2026-12-21`
-- [فلاشـــة truman tm hd1 plus hsp06c0s1-bالكبير](https://masrysat.com/threads/5877/) — `2026-12-20`
-- [الييكم فلاشة Goldman HD-7500 Senator Plus SN0960D-S 20180704](https://masrysat.com/threads/61938/) — `2026-12-20`
-- [اليكم فلاشةGOLDMAN HD,7500Senator plus-SN0960D_S](https://masrysat.com/threads/61937/) — `2026-12-20`
-- [ملف قنوات عربي إسلامي سبيدر SPIDER Forever 20 4K-10-12-2026](https://masrysat.com/threads/61803/) — `2026-12-20`
-- [فلاشة SKY XPRESS HD _TS200 V1.4](https://masrysat.com/threads/4868/) — `2026-12-20`
-- [فلاشه  SKY LIN HD 888i hd mini  معـــالج - مونتاج](https://masrysat.com/threads/4916/) — `2026-12-20`
-- [إطلاق TOGGO Junior في 2 فيفري](https://masrysat.com/threads/61943/) — `2026-12-20`
-- [اليكم فلاشه future-2000-hd](https://masrysat.com/threads/1967/) — `2026-12-20`
-- [اصْبِرُوا وَصَابِرُوا وَرَابِطُوا وَاتَّقُوا اللَّهَ](https://masrysat.com/threads/61945/) — `2026-12-20`
-- [فلاشةJAC 32JB310 P50-D68TV8.0](https://masrysat.com/threads/61949/) — `2026-12-20`
-- [مَنْ ذَا الَّذِي يُقْرِضُ اللَّهَ قَرْضًا حَسَنًا](https://masrysat.com/threads/61946/) — `2026-12-20`
-- [دروس وعِبَر مِن قصة أصحاب الجنة](https://masrysat.com/threads/61947/) — `2026-12-20`
+- [JAMAK SHARP SAT 999S MP1-AVL1506T-DSZ-V5.0](https://masrysat.com/threads/2765/) — `2026-12-21`
+- [احدث ملف قنوات عـربـي وإنجليزيAstra 10300 G HD Miniبتاريـخ 1-12-2026](https://masrysat.com/threads/61705/) — `2026-12-21`
+- [فلاشة XPLUS -MP2-AVL2507-DSZ-V1.1 اللبنى 8ميجا](https://masrysat.com/threads/52942/) — `2026-12-21`
+- [فلاشــة RAVAL 666 MINI HD 4M-MP2-AVL1506HV(MAX)-LYL-V1.0](https://masrysat.com/threads/16840/) — `2026-12-21`
+- [احدث ملف قنـــوات عربى Senator B200 بتاريخ 2025/5/5](https://masrysat.com/threads/52792/) — `2026-12-21`
+- [برنامج التعديل على الأجهزة الحاملة للمعالجات GX6605-S](https://masrysat.com/threads/2028/) — `2026-12-21`
+- [احدث ملف قنوات عربي Truman TM 150 X ULTRA بتاريخ 2026/11/10](https://masrysat.com/threads/61399/) — `2026-12-21`
+- [فلاشة JOKER BOOM PRO MAX-HSP17L1MO_B_V0](https://masrysat.com/threads/52013/) — `2026-12-21`
+- [أحدث سوفت رقم 301 vلجوكر بووم برو ماكس joker boom pro max بتاريخ 12-5-2023](https://masrysat.com/threads/21870/) — `2026-12-21`
+- [ملف قنوات انجليزى ترومان 190xbلشهر يوليو 2026](https://masrysat.com/threads/59951/) — `2026-12-21`
+- [ملف قنوات ترومان 250 وبريفكس 6600 نايل سات بتاريخ 2026/12/17](https://masrysat.com/threads/61904/) — `2026-12-21`
+- [JAC SAT NGR-888 HD معالج GX6605](https://masrysat.com/threads/2731/) — `2026-12-21`
+- [ملف قنوات عربي إنجليزي ترومان 150-160-الساعة-150X 15-12-2026](https://masrysat.com/threads/61890/) — `2026-12-21`
+- [تحويل جديد GX 6605S funcam TO PREMIUMHD_X22700_V3.73_24052025 ترقية سرفر الفانكام Funkam . 147](https://masrysat.com/threads/53449/) — `2026-12-21`
+- [تحويل جهاز  GX  6605H  FOREVER SE TO ONE FOREVER V1.75 🔥](https://masrysat.com/threads/61150/) — `2026-12-21`
 <!-- MASRYSAT_RSS_END -->
 
 ---
