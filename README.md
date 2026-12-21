@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [ELECTROSTAR 999-MP1_AVL1506T_DSZ_V1.1](https://masrysat.com/threads/48490/) — `2026-12-20`
-- [فلاشة اصلية لجهاز بانوراما](https://masrysat.com/threads/61954/) — `2026-12-20`
-- [اليكم DRAKE990-MP1 AVL-1506T-DSZ-V1.1 PCB](https://masrysat.com/threads/12742/) — `2026-12-20`
-- [فلاشه tiger v5 plus رقم البوردة hsp06h1s2-a 20210104](https://masrysat.com/threads/51708/) — `2026-12-20`
-- [مباراة اليوم الأهلي VS الرجاء البيضاوي - كأس الكونفيدرالية الإفريقية](https://masrysat.com/threads/61950/) — `2026-12-20`
-- [احدث ملف قنوات عربي وانجليزي لرسيفر كيومكس ميني و V1 و V2 بدون مربع 2026/11/10](https://masrysat.com/threads/61385/) — `2026-12-20`
-- [فلاشة Balance Z3-HSP07L1S2-C20201231](https://masrysat.com/threads/10327/) — `2026-12-20`
-- [فلاشة  Electrostar 777 hd mini     MP1_AVL1506T_DSZ_V5.5](https://masrysat.com/threads/56145/) — `2026-12-20`
-- [فلاشة Royal 8000 Ultra MP1-AVL1506T-DSZ-V5.3](https://masrysat.com/threads/51381/) — `2026-12-20`
-- [فلاشة Matrix A2 رقم البوردة MB3502UX_V2.0](https://masrysat.com/threads/56101/) — `2026-12-20`
-- [أحدث ملف قنوات ترومان الكبير عربي إنجليزي ALI HD باللودرد2026/12](https://masrysat.com/threads/61776/) — `2026-12-20`
-- [فلاشة  OMEGA CLASSIC14_HD_MINI       SP-260-MINI1506C-AV2018  V1.2](https://masrysat.com/threads/54462/) — `2026-12-20`
-- [أحدث ملفات قنوات عربي متحرك HERSHmAN 9999 بتاريخ 2026/11/20](https://masrysat.com/threads/61556/) — `2026-12-20`
-- [ملف QMAX MST-999 GOLD و H2 XRD PLUS عربي انجليزي 17-12-2026](https://masrysat.com/threads/61911/) — `2026-12-20`
-- [رسيفر truman tm ispace](https://masrysat.com/threads/49276/) — `2026-12-20`
+- [فلاشة REDBOX RX-5050ALI3510C-S17027(170504)](https://masrysat.com/threads/3953/) — `2026-12-21`
+- [فلاشه super max x8-Q7C-2507-CR-V1.1 بث رقمى](https://masrysat.com/threads/16838/) — `2026-12-21`
+- [سوفت تايجر x2 يدعم البطاقه الذكيه2026](https://masrysat.com/threads/60988/) — `2026-12-21`
+- [فلاشـــة truman tm hd1 plus hsp06c0s1-bالكبير](https://masrysat.com/threads/5877/) — `2026-12-20`
+- [الييكم فلاشة Goldman HD-7500 Senator Plus SN0960D-S 20180704](https://masrysat.com/threads/61938/) — `2026-12-20`
+- [اليكم فلاشةGOLDMAN HD,7500Senator plus-SN0960D_S](https://masrysat.com/threads/61937/) — `2026-12-20`
+- [ملف قنوات عربي إسلامي سبيدر SPIDER Forever 20 4K-10-12-2026](https://masrysat.com/threads/61803/) — `2026-12-20`
+- [فلاشة SKY XPRESS HD _TS200 V1.4](https://masrysat.com/threads/4868/) — `2026-12-20`
+- [فلاشه  SKY LIN HD 888i hd mini  معـــالج - مونتاج](https://masrysat.com/threads/4916/) — `2026-12-20`
+- [إطلاق TOGGO Junior في 2 فيفري](https://masrysat.com/threads/61943/) — `2026-12-20`
+- [اليكم فلاشه future-2000-hd](https://masrysat.com/threads/1967/) — `2026-12-20`
+- [اصْبِرُوا وَصَابِرُوا وَرَابِطُوا وَاتَّقُوا اللَّهَ](https://masrysat.com/threads/61945/) — `2026-12-20`
+- [فلاشةJAC 32JB310 P50-D68TV8.0](https://masrysat.com/threads/61949/) — `2026-12-20`
+- [مَنْ ذَا الَّذِي يُقْرِضُ اللَّهَ قَرْضًا حَسَنًا](https://masrysat.com/threads/61946/) — `2026-12-20`
+- [دروس وعِبَر مِن قصة أصحاب الجنة](https://masrysat.com/threads/61947/) — `2026-12-20`
 <!-- MASRYSAT_RSS_END -->
 
 ---
