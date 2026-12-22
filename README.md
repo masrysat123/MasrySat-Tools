@@ -40,21 +40,22 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [JAMAK SHARP SAT 999S MP1-AVL1506T-DSZ-V5.0](https://masrysat.com/threads/2765/) — `2026-12-21`
-- [احدث ملف قنوات عـربـي وإنجليزيAstra 10300 G HD Miniبتاريـخ 1-12-2026](https://masrysat.com/threads/61705/) — `2026-12-21`
-- [فلاشة XPLUS -MP2-AVL2507-DSZ-V1.1 اللبنى 8ميجا](https://masrysat.com/threads/52942/) — `2026-12-21`
-- [فلاشــة RAVAL 666 MINI HD 4M-MP2-AVL1506HV(MAX)-LYL-V1.0](https://masrysat.com/threads/16840/) — `2026-12-21`
-- [احدث ملف قنـــوات عربى Senator B200 بتاريخ 2025/5/5](https://masrysat.com/threads/52792/) — `2026-12-21`
-- [برنامج التعديل على الأجهزة الحاملة للمعالجات GX6605-S](https://masrysat.com/threads/2028/) — `2026-12-21`
-- [احدث ملف قنوات عربي Truman TM 150 X ULTRA بتاريخ 2026/11/10](https://masrysat.com/threads/61399/) — `2026-12-21`
-- [فلاشة JOKER BOOM PRO MAX-HSP17L1MO_B_V0](https://masrysat.com/threads/52013/) — `2026-12-21`
-- [أحدث سوفت رقم 301 vلجوكر بووم برو ماكس joker boom pro max بتاريخ 12-5-2023](https://masrysat.com/threads/21870/) — `2026-12-21`
-- [ملف قنوات انجليزى ترومان 190xbلشهر يوليو 2026](https://masrysat.com/threads/59951/) — `2026-12-21`
-- [ملف قنوات ترومان 250 وبريفكس 6600 نايل سات بتاريخ 2026/12/17](https://masrysat.com/threads/61904/) — `2026-12-21`
-- [JAC SAT NGR-888 HD معالج GX6605](https://masrysat.com/threads/2731/) — `2026-12-21`
-- [ملف قنوات عربي إنجليزي ترومان 150-160-الساعة-150X 15-12-2026](https://masrysat.com/threads/61890/) — `2026-12-21`
-- [تحويل جديد GX 6605S funcam TO PREMIUMHD_X22700_V3.73_24052025 ترقية سرفر الفانكام Funkam . 147](https://masrysat.com/threads/53449/) — `2026-12-21`
-- [تحويل جهاز  GX  6605H  FOREVER SE TO ONE FOREVER V1.75 🔥](https://masrysat.com/threads/61150/) — `2026-12-21`
+- [أحدث ملف قنوات عربي إنجليزي Astra 9000s وأشباهه 22-12-2026](https://masrysat.com/threads/61968/) — `2026-12-22`
+- [أحدث ملف قنوات عربي إنجليزي Astra 8900s وأشباهه 22-12-2026](https://masrysat.com/threads/61967/) — `2026-12-21`
+- [تجميعة كبيرة لملفات DUMP TIGER](https://masrysat.com/threads/17069/) — `2026-12-21`
+- [عربي/إنجليزي ودامب ASTRA 10000S HD MINI وأشباهه 22-12-2026](https://masrysat.com/threads/61966/) — `2026-12-21`
+- [قناة ZAD TV على القمر Eutelsat 7WA @ 7°W](https://masrysat.com/threads/61965/) — `2026-12-21`
+- [Dump JOYSAT JM-7 HD MINI Bord-SN101BE 20230907](https://masrysat.com/threads/61963/) — `2026-12-21`
+- [ملفات قنوات (ASTRA 9000 ace hd mini) عربى-إنجليزى 2026/12/12](https://masrysat.com/threads/61841/) — `2026-12-21`
+- [حصرياً أحدث ملف قنوات عربي لجهاز KPT-268HD بتاريخ 2026/11/22](https://masrysat.com/threads/61583/) — `2026-12-21`
+- [تحويل لكل اجهزة الصن بلص الشعبي فلاشه 4+8 ميجا SPHE1506G &SPHE1506C يصلح لكل اجهزة الصن بلص الشعبي](https://masrysat.com/threads/15866/) — `2026-12-21`
+- [سوفت تحويل للاجهزة معالج  1507G - 1506G 8M sunplus
+واي فاي خارجــــي داكـــــــي](https://masrysat.com/threads/55702/) — `2026-12-21`
+- [احدث تحويل لكل اجهزة المعالج 1507G القديمة 8 ميجا](https://masrysat.com/threads/39191/) — `2026-12-21`
+- [اليكم برنامج Edit Combo Channels لادارة وتعديل ملفات الكومبو](https://masrysat.com/threads/55254/) — `2026-12-21`
+- [✨ اليكم تحويل كومبو 8ميجا واي فاي خارجي بتشفير VeriGuard✨](https://masrysat.com/threads/51132/) — `2026-12-21`
+- [حل مشكال توقف أجهزه السالك  -خاصة جهاز اتش 2 ميني الجديد 2 مدخل usb الاصدار الأول بتاع سوفت المصنع  أو شاشه سوداء بعد اعطاء الجهاز ملف قنوات خطأ](https://masrysat.com/threads/8702/) — `2026-12-21`
+- [فلاشة next egy 9000 hd combo رقم البوردة q7c-2507-cr-v1-1 2019-06-28](https://masrysat.com/threads/51376/) — `2026-12-21`
 <!-- MASRYSAT_RSS_END -->
 
 ---
