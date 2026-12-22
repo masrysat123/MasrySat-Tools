@@ -40,22 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [أحدث ملف قنوات عربي إنجليزي Astra 8900s وأشباهه 22-12-2026](https://masrysat.com/threads/61967/) — `2026-12-22`
+- [حصرى ولا تجدها فى اى منتدى تحويل AZASAT_ONE_1506FV4M الى CRISTOR KG 300 1506TV 4M PHONIX بتاريخ 08-08-2021](https://masrysat.com/threads/4730/) — `2026-12-22`
+- [فلاشة رسيفرSUMO-MP6_AVL1506T_DSZ_V1.1](https://masrysat.com/threads/61976/) — `2026-12-22`
+- [عربي/إنجليزي ودامب ASTRA 10000S HD MINI وأشباهه 22-12-2026](https://masrysat.com/threads/61966/) — `2026-12-22`
+- [master tech 999-HSP06T1S0_A20170519V6](https://masrysat.com/threads/61975/) — `2026-12-22`
+- [تحويل أجهزة qmax -جيون و ستارسات مينى إلى جهاز JoySat SJ-1010HD V2.09 معالج gx6605s](https://masrysat.com/threads/25524/) — `2026-12-22`
+- [موعد فتح باب الميركاتو الشتوي لأندية الدوري المصري](https://masrysat.com/threads/61376/) — `2026-12-22`
+- [مفاضلة بين محمود بسيونى ومعروف وناجى لإدارة مباراة الزمالك وبيراميدز](https://masrysat.com/threads/61784/) — `2026-12-22`
+- [فلاشة TIGER AG X6 HD MINI     HSP06H1S2-D   V1](https://masrysat.com/threads/57213/) — `2026-12-22`
+- [وقفات مع قوله تعالى: (واعلموا أن الله يحول بين المرء وقلبه)](https://masrysat.com/threads/61971/) — `2026-12-22`
+- [VGuard VG-8C1A-LRU Dump](https://masrysat.com/threads/61974/) — `2026-12-22`
 - [أحدث ملف قنوات عربي إنجليزي Astra 9000s وأشباهه 22-12-2026](https://masrysat.com/threads/61968/) — `2026-12-22`
-- [أحدث ملف قنوات عربي إنجليزي Astra 8900s وأشباهه 22-12-2026](https://masrysat.com/threads/61967/) — `2026-12-21`
-- [تجميعة كبيرة لملفات DUMP TIGER](https://masrysat.com/threads/17069/) — `2026-12-21`
-- [عربي/إنجليزي ودامب ASTRA 10000S HD MINI وأشباهه 22-12-2026](https://masrysat.com/threads/61966/) — `2026-12-21`
-- [قناة ZAD TV على القمر Eutelsat 7WA @ 7°W](https://masrysat.com/threads/61965/) — `2026-12-21`
-- [Dump JOYSAT JM-7 HD MINI Bord-SN101BE 20230907](https://masrysat.com/threads/61963/) — `2026-12-21`
-- [ملفات قنوات (ASTRA 9000 ace hd mini) عربى-إنجليزى 2026/12/12](https://masrysat.com/threads/61841/) — `2026-12-21`
-- [حصرياً أحدث ملف قنوات عربي لجهاز KPT-268HD بتاريخ 2026/11/22](https://masrysat.com/threads/61583/) — `2026-12-21`
-- [تحويل لكل اجهزة الصن بلص الشعبي فلاشه 4+8 ميجا SPHE1506G &SPHE1506C يصلح لكل اجهزة الصن بلص الشعبي](https://masrysat.com/threads/15866/) — `2026-12-21`
-- [سوفت تحويل للاجهزة معالج  1507G - 1506G 8M sunplus
-واي فاي خارجــــي داكـــــــي](https://masrysat.com/threads/55702/) — `2026-12-21`
-- [احدث تحويل لكل اجهزة المعالج 1507G القديمة 8 ميجا](https://masrysat.com/threads/39191/) — `2026-12-21`
-- [اليكم برنامج Edit Combo Channels لادارة وتعديل ملفات الكومبو](https://masrysat.com/threads/55254/) — `2026-12-21`
-- [✨ اليكم تحويل كومبو 8ميجا واي فاي خارجي بتشفير VeriGuard✨](https://masrysat.com/threads/51132/) — `2026-12-21`
-- [حل مشكال توقف أجهزه السالك  -خاصة جهاز اتش 2 ميني الجديد 2 مدخل usb الاصدار الأول بتاع سوفت المصنع  أو شاشه سوداء بعد اعطاء الجهاز ملف قنوات خطأ](https://masrysat.com/threads/8702/) — `2026-12-21`
-- [فلاشة next egy 9000 hd combo رقم البوردة q7c-2507-cr-v1-1 2019-06-28](https://masrysat.com/threads/51376/) — `2026-12-21`
+- [الدوري المصري.. هل تكرار التعادل السلبي في الشوط الأول يكشف أسلوب الفريق؟](https://masrysat.com/threads/61956/) — `2026-12-22`
+- [ملف قنوات Daly Star 777 Ace HD MINI عربي إنجليزي 22-12-2026](https://masrysat.com/threads/61970/) — `2026-12-22`
+- [DS-80258_P REV1.2 dump](https://masrysat.com/threads/61972/) — `2026-12-22`
 <!-- MASRYSAT_RSS_END -->
 
 ---
