@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ](https://masrysat.com/threads/61987/) — `2026-12-23`
-- [(اخر اصدار 23-12-2026 *V13.28 * للمبرمجه XGECU T56 T48 TL866II Plus )](https://masrysat.com/threads/61988/) — `2026-12-23`
-- [اسباب مواء القطط المستمر](https://masrysat.com/threads/61989/) — `2026-12-23`
-- [معلومات عن القرد القزم](https://masrysat.com/threads/61990/) — `2026-12-23`
-- [طائر الرهو في السعودية](https://masrysat.com/threads/61991/) — `2026-12-23`
-- [أحدث ملف قنوات متحرك انجليزي داكي 1506-1507-2507 بتاريخ2026/12/23](https://masrysat.com/threads/61992/) — `2026-12-23`
-- [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2026-12-23`
-- [STRONG hd mini 2DZ03-2AHGS22](https://masrysat.com/threads/4480/) — `2026-12-23`
-- [Star com vo3 hd mini 2usp dz03-2ahgs22](https://masrysat.com/threads/5766/) — `2026-12-23`
-- [فلاشه fta maximal-OVT-OVT7100-SHLE4-V1.01](https://masrysat.com/threads/49042/) — `2026-12-23`
-- [ملفات قنوات (ASTRA 9000 ace hd mini) عربى-إنجليزى 2026/12/12](https://masrysat.com/threads/61841/) — `2026-12-23`
-- [فلاشة TRUMAN TM-6K معالج 1506HV 4MB واي فاي خارجى](https://masrysat.com/threads/53954/) — `2026-12-23`
-- [(الىكم برنامج لاصلاح الفلاشات المعطوبة Dump Repair Ultimate )](https://masrysat.com/threads/59653/) — `2026-12-23`
-- [ملف قنوات Daly Star 777 Ace HD MINI عربي إنجليزي 22-12-2026](https://masrysat.com/threads/61970/) — `2026-12-23`
-- [HYPER V2 HD 1 USB-MM1-AVL1506T-USBD-ZZQ_V1.0 الاســـــــود](https://masrysat.com/threads/51142/) — `2026-12-23`
+- [ملف قنوات عربى وانجليزى أجهزة الفانيلا Vanilla_Combo_8M بتاريخ 2026/12/24](https://masrysat.com/threads/61997/) — `2026-12-23`
+- [SENATOR 1507G 8M V14.01.13 NEW SOFTWARE](https://masrysat.com/threads/10521/) — `2026-12-23`
+- [سوفت ROYAL 8000 GOLD لجميع اجهزة 1506G-1507G فلاشات 8M](https://masrysat.com/threads/9852/) — `2026-12-23`
+- [ملف قنوات عربى وانجليزى أجهزة الفانيلا Vanilla_Combo_4M بتاريخ 2026/12/24](https://masrysat.com/threads/61996/) — `2026-12-23`
+- [أحدث ملف قنوات عربي وإنجليزي فانيلا 90% معالج (1506C-1512) ريموت LM و GOTO بتاريخ 2026/12/24](https://masrysat.com/threads/61994/) — `2026-12-23`
+- [ملف قنوات عربى وانجليزى الفانيلا HSP_V1 محدث بتاريخ 2026/12/24](https://masrysat.com/threads/61995/) — `2026-12-23`
+- [فلاشه FUTURE F5 YXT_1506T_MINI2 V1.0](https://masrysat.com/threads/1959/) — `2026-12-23`
+- [فلاشة Scope S 2030 HD MINI blutooth_wifi-MP1_1506TV_DSZ_V2.6](https://masrysat.com/threads/61193/) — `2026-12-23`
+- [فلاشه IG BLACK-MP1-1506TV-DSZ-V2.6 2020-10-13](https://masrysat.com/threads/51502/) — `2026-12-23`
+- [فلاشه GALAXY 2021 HD-MP1_06TV&3031_DSZ_V1.0](https://masrysat.com/threads/10788/) — `2026-12-23`
+- [فلاشة New Gold 999: New Gold 999](https://masrysat.com/threads/45086/) — `2026-12-23`
+- [فلاشة STAR GOLD-SG-550 HD MINI-S-HN4904-V2.0 2016/4/20](https://masrysat.com/threads/52532/) — `2026-12-23`
+- [أحـدث سوفـــت كــيــومـاكـس SALIK H7 يدعــم سـيـرفــر G SHARE PRO لـلـشـبـكـات الهوائية](https://masrysat.com/threads/60662/) — `2026-12-23`
+- [فلاشة Stargold sg-550hd galaxy-S-HN4904-V4.0](https://masrysat.com/threads/52531/) — `2026-12-23`
+- [تحويل STARGOLD_SG-550HD GALAXY  معالج ALI HD بوردة رقم S-HN4904-V3.0](https://masrysat.com/threads/54220/) — `2026-12-23`
 <!-- MASRYSAT_RSS_END -->
 
 ---
