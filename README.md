@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [تحويل أجهزة qmax -جيون و ستارسات مينى إلى جهاز JoySat SJ-1010HD V2.09 معالج gx6605s](https://masrysat.com/threads/25524/) — `2026-12-22`
-- [فلاشة بلاك ستار ريموت بلوتوث BLACK STAR B3-HSP06H1S2-D](https://masrysat.com/threads/47596/) — `2026-12-22`
-- [SPY SP-XVR2808-N Dump](https://masrysat.com/threads/61981/) — `2026-12-22`
-- [ملف قنوات صن بلص داكي عربي وإنجليزي 22/12/2026 ل](https://masrysat.com/threads/61982/) — `2026-12-22`
-- [علاج الهموم (3) .علاج الهموم (3)](https://masrysat.com/threads/61964/) — `2026-12-22`
-- [حديث: قضى بالشفعة في كل مال لم يقسم](https://masrysat.com/threads/61962/) — `2026-12-22`
-- [شرح حديث أم سلمة: يستعمل عليكم أمراء فتعرفون وتنكرون](https://masrysat.com/threads/61961/) — `2026-12-22`
-- [حديث: كان إذا خطب احمرت عيناه وعلا صوته](https://masrysat.com/threads/61960/) — `2026-12-22`
-- [Dump JOYSAT JM-7 HD MINI Bord-SN101BE 20230907](https://masrysat.com/threads/61963/) — `2026-12-22`
-- [قناة ZAD TV على القمر Eutelsat 7WA @ 7°W](https://masrysat.com/threads/61965/) — `2026-12-22`
-- [OPENBOX 222 MINI HD SHE-1506-G16-DDRII-V2.3](https://masrysat.com/threads/3282/) — `2026-12-22`
-- [أحدث ملف قنوات عربي إنجليزي Astra 7000s 777 وأشباهه 22-12-2026](https://masrysat.com/threads/61969/) — `2026-12-22`
-- [مفاضلة بين محمود بسيونى ومعروف وناجى لإدارة مباراة الزمالك وبيراميدز](https://masrysat.com/threads/61784/) — `2026-12-22`
-- [ملف قنوات Daly Star 777 Ace HD MINI عربي إنجليزي 22-12-2026](https://masrysat.com/threads/61970/) — `2026-12-22`
-- [أحدث ملف قنوات عربي إنجليزي Astra 9000s وأشباهه 22-12-2026](https://masrysat.com/threads/61968/) — `2026-12-22`
+- [طلائع الجيش يواجه وادي دجلة فى افتتاح مباريات الجولة العاشرة بالدوري](https://masrysat.com/threads/61785/) — `2026-12-23`
+- [المقاولون العرب يعقد جمعيته العمومية لمناقشة ميزانية 2025](https://masrysat.com/threads/61783/) — `2026-12-23`
+- [فلاشه CEMEX 2025-MP1-1506TV-DSZ-V3.2](https://masrysat.com/threads/9734/) — `2026-12-23`
+- [ملف قنوات Daly Star 777 Ace HD MINI عربي إنجليزي 22-12-2026](https://masrysat.com/threads/61970/) — `2026-12-23`
+- [أحدث ملف قنوات عربي إنجليزي Astra 7000s 777 وأشباهه 22-12-2026](https://masrysat.com/threads/61969/) — `2026-12-23`
+- [حديث: كان إذا خطب احمرت عيناه وعلا صوته](https://masrysat.com/threads/61960/) — `2026-12-23`
+- [شرح حديث أم سلمة: يستعمل عليكم أمراء فتعرفون وتنكرون](https://masrysat.com/threads/61961/) — `2026-12-23`
+- [حديث: قضى بالشفعة في كل مال لم يقسم](https://masrysat.com/threads/61962/) — `2026-12-23`
+- [علاج الهموم (3) .علاج الهموم (3)](https://masrysat.com/threads/61964/) — `2026-12-23`
+- [افضل 7 تحويلات لجهاز Géant_GN-RS8-MiniHD-Plus لشهر ديسمبر 2026](https://masrysat.com/threads/61984/) — `2026-12-23`
+- [ملف قنوات صن بلص داكي عربي وإنجليزي 22/12/2026 ل](https://masrysat.com/threads/61982/) — `2026-12-23`
+- [SPY SP-XVR2808-N Dump](https://masrysat.com/threads/61981/) — `2026-12-23`
+- [ETECH 6060 HD DKUS110(GPRS+232+E)V1.2](https://masrysat.com/threads/1840/) — `2026-12-23`
+- [سوفت وير ديزل سات 1000x بلاص 2 معالج 1506 hv](https://masrysat.com/threads/53783/) — `2026-12-23`
+- [فلاشة  World sat 999 x HD MINI     MB3505U_V2.2](https://masrysat.com/threads/56772/) — `2026-12-23`
 <!-- MASRYSAT_RSS_END -->
 
 ---
