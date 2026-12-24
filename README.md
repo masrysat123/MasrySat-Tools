@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [لو كانت الدنيا تعدل عند الله جناح بعوضة ما سقى كافراً منها شربة ماء](https://masrysat.com/threads/62012/) — `2026-12-24`
-- [فلاشة   SHARP STAR HD MINI       SHARP  ZY24010020](https://masrysat.com/threads/55393/) — `2026-12-24`
-- [سؤال النبي والطلب منه بعد وفاته](https://masrysat.com/threads/62011/) — `2026-12-24`
-- [تحريم سماع الغيبه .تحريم سماع الغيبه](https://masrysat.com/threads/62010/) — `2026-12-24`
-- [دروس وعِبَر من قصة قارون](https://masrysat.com/threads/62009/) — `2026-12-24`
-- [وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ الْقِيَامَةِ](https://masrysat.com/threads/62008/) — `2026-12-24`
-- [أَتَأْمُرُونَ النَّاسَ بِالْبِرِّ وَتَنْسَوْنَ أَنْفُسَكُمْ](https://masrysat.com/threads/62007/) — `2026-12-24`
-- [Trimax TR-2012 HD PLUS](https://masrysat.com/threads/62000/) — `2026-12-24`
-- [ELECTRONICS EL 2103 HD](https://masrysat.com/threads/62001/) — `2026-12-24`
-- [N-Sat N550 DVBTT2 Pro](https://masrysat.com/threads/62002/) — `2026-12-24`
-- [Neosat 440 T2 NEW Main - HT1063-78336-01(B)](https://masrysat.com/threads/62003/) — `2026-12-24`
-- [HOBBIT MINI + MSA7T00-R836-T2-120 A3](https://masrysat.com/threads/62004/) — `2026-12-24`
+- [فلاشةQmax_H1_H1_mini_V3.07](https://masrysat.com/threads/16830/) — `2026-12-24`
+- [برنامج لتعديل أجهزة الجي اكس (GX HD) في السوفت وير لتغيير اللوجو والريموت كنترول  وتعديل السوفت](https://masrysat.com/threads/58275/) — `2026-12-24`
+- [الصدقة على النفس كل يوم](https://masrysat.com/threads/62023/) — `2026-12-24`
+- [فلاشة  World sat 999 x HD MINI     MB3505U_V2.2](https://masrysat.com/threads/56772/) — `2026-12-24`
+- [Dream 2012 MBSP1506CM01-DSZ-V1.2.PCB](https://masrysat.com/threads/1609/) — `2026-12-24`
+- [تحويل جهاز  HERSHmAN-HD-1000-Senator-Plus_ الىMST-999-H2-MINI  اخر تحديث 3.55 🔥](https://masrysat.com/threads/61351/) — `2026-12-24`
 - [Avit S2-3900 MTS HD - S2-3900-V140-2.1](https://masrysat.com/threads/62005/) — `2026-12-24`
-- [EUROSKY ES-3021 HD - DT-7T01 V1.2](https://masrysat.com/threads/62006/) — `2026-12-24`
+- [HOBBIT MINI + MSA7T00-R836-T2-120 A3](https://masrysat.com/threads/62004/) — `2026-12-24`
+- [Neosat 440 T2 NEW Main - HT1063-78336-01(B)](https://masrysat.com/threads/62003/) — `2026-12-24`
+- [N-Sat N550 DVBTT2 Pro](https://masrysat.com/threads/62002/) — `2026-12-24`
+- [ELECTRONICS EL 2103 HD](https://masrysat.com/threads/62001/) — `2026-12-24`
+- [Trimax TR-2012 HD PLUS](https://masrysat.com/threads/62000/) — `2026-12-24`
 - [Turbooo 222-mp1_smd06hv_dsz_v1.2A 2024-08-12](https://masrysat.com/threads/61985/) — `2026-12-24`
+- [سوفت وير Jeferson x-003](https://masrysat.com/threads/62019/) — `2026-12-24`
+- [سوفت وير+ Jeferson x-003](https://masrysat.com/threads/62021/) — `2026-12-24`
 <!-- MASRYSAT_RSS_END -->
 
 ---
