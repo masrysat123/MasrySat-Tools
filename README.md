@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [فلاشة REMAX 666 HD MINI -KEMIX 999 HD MINI](https://masrysat.com/threads/13751/) — `2026-12-25`
-- [اليكم فلاشة REMAX 888MP6_AVL1506T_DSZ_V1.1](https://masrysat.com/threads/3974/) — `2026-12-25`
-- [احدث ملف قنوات عربى وانجليزى داكى(كومبو 4ميجا)بتاريخ2026/12/24](https://masrysat.com/threads/61999/) — `2026-12-25`
-- [أحدث ملف قنوات متحرك انجليزي داكي 1506-1507-2507 بتاريخ2026/12/23](https://masrysat.com/threads/61992/) — `2026-12-25`
-- [فلاشه VEGO-MP1_AVL1506T_DSZ_V5.0](https://masrysat.com/threads/4535/) — `2026-12-25`
-- [beausat 3000 jab: S29AL016M90TF1R2 2](https://masrysat.com/threads/47581/) — `2026-12-25`
-- [Galaxy 999hd mini 2usb 2 ALI3510D-S17046(171023)](https://masrysat.com/threads/2188/) — `2026-12-25`
-- [برنامج لتعديل أجهزة الجي اكس (GX HD) في السوفت وير لتغيير اللوجو والريموت كنترول  وتعديل السوفت](https://masrysat.com/threads/58275/) — `2026-12-25`
-- [فلاشه new strong 4600 plusALI3510D-S17046](https://masrysat.com/threads/3205/) — `2026-12-25`
-- [ملف قنوات prifix 7400h-8000h1 camex999-777h قديم 24/12/2026](https://masrysat.com/threads/62026/) — `2026-12-25`
-- [ملف قنوات prifix 7400h-8000h1 camex999-777h قديم 24/12/2026](https://masrysat.com/threads/62027/) — `2026-12-25`
-- [فلاشه رسيفر paremo HD الاحمر بدون فرجن](https://masrysat.com/threads/62025/) — `2026-12-25`
-- [سوفت اضافه بروتوكول LOCAL KU لسيناتور 9900 جولد](https://masrysat.com/threads/60665/) — `2026-12-25`
-- [لاول مرة بالمنتديات فلاشه كيوماكس H10](https://masrysat.com/threads/42969/) — `2026-12-25`
-- [أحدث سوفت لسيناتور 9900 جولد LUK // V2](https://masrysat.com/threads/61128/) — `2026-12-25`
+- [سوفتات سيناتور Gxللاجهزة "a50" a40"a30"a20"a10" Plus وقبول ملفات السالك الحديثة](https://masrysat.com/threads/50583/) — `2026-12-25`
+- [احدث ملف قنوات عربى هيرشيمان 8800 بتاريخ 2025/5/6](https://masrysat.com/threads/52824/) — `2026-12-25`
+- [فلاشة galaxy 2020 hd mp1-avl1506t-dsz-v1.10الابيض](https://masrysat.com/threads/2159/) — `2026-12-25`
+- [فلاشة TOP LINE 999 MINI HD MP1_AVL1506T_DSZ_V1.10](https://masrysat.com/threads/6787/) — `2026-12-25`
+- [ملفات قنوات عربي وإنجليزي GX6101D/S YX1498 – 25/12/2026](https://masrysat.com/threads/62029/) — `2026-12-25`
+- [ملف قنوات: astra 7000 hd mini gold عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61854/) — `2026-12-25`
+- [فـلاشـة رسيفر Qmax MST-999 H2 رقـم البورده GS760BA 20200803](https://masrysat.com/threads/55937/) — `2026-12-25`
+- [فلاشة star nen classico Q1 x200-MB3502A_v2.0](https://masrysat.com/threads/58649/) — `2026-12-25`
+- [فلاشةQMAX HD h2mini SN0960E](https://masrysat.com/threads/3664/) — `2026-12-25`
+- [مطلوب فلاشة الكوستار 999](https://masrysat.com/threads/62028/) — `2026-12-25`
+- [فلاشـــة truman tm hd1 plus hsp06c0s1-bالكبير](https://masrysat.com/threads/5877/) — `2026-12-25`
+- [ملف قنــوات عربي( super X 5050) و(ترومان+ 5050 mini hd TM )معالج GX HDبتاريخ2026/11/15](https://masrysat.com/threads/61446/) — `2026-12-25`
+- [فلاشه rotana 999x     mb3502ux-v3.1 2023-11-10](https://masrysat.com/threads/46201/) — `2026-12-25`
+- [ملف قنوات معرب أجهزة VANELLA يونية 6 / 6 / 2026 م](https://masrysat.com/threads/59235/) — `2026-12-25`
+- [تحويل المعالج GX 6605H FOREVER SE TO GX-FOREVER_V1_V1.59 🔥](https://masrysat.com/threads/61233/) — `2026-12-25`
 <!-- MASRYSAT_RSS_END -->
 
 ---
