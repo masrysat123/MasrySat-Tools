@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [السبت 26-12-2026 | نايل سات 7°W](https://masrysat.com/threads/62055/) — `2026-12-26`
-- [أحدث ملف قنوات نايل سات عربي لريسفر drake hd دريك 850 كلاسيك التركي  بتاريخ  5-5-2026](https://masrysat.com/threads/58901/) — `2026-12-26`
-- [أحدث ملفات قنوات عربى وانجليزى معالج مونتاج (HSB133) بتاريخ 2026/12/5](https://masrysat.com/threads/61744/) — `2026-12-26`
-- [اليكم فلاشه starsat sr-2100 HD HYPER](https://masrysat.com/threads/4198/) — `2026-12-26`
-- [سوفت تايجر x2 يدعم البطاقه الذكيه2026](https://masrysat.com/threads/60988/) — `2026-12-26`
-- [تحويل المعالج GX 6605H FOREVER SE TO GX-FOREVER_V1_V1.59 🔥](https://masrysat.com/threads/61233/) — `2026-12-26`
-- [PANORAMA H2 MINI X1 MP1_AVL1506T_DSZ_V5.4](https://masrysat.com/threads/3466/) — `2026-12-26`
-- [فلاشه almagd 999 hd- mb3502a-v1.1 2018-12-21](https://masrysat.com/threads/43940/) — `2026-12-26`
-- [تحميل فلاشة QMAX H9 mini XR](https://masrysat.com/threads/41652/) — `2026-12-26`
-- [انا عايز فلاشه دي عايز اعرف السعر كام](https://masrysat.com/threads/62049/) — `2026-12-26`
-- [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2026-12-26`
-- [احدث ملف قنـــوات عــربــي لأجهزة الاستـرا G والعائلة بتاريخ 2026/11/15](https://masrysat.com/threads/61443/) — `2026-12-26`
-- [فلاشهstar max-mb3502ax_v2.4 2020_03_19](https://masrysat.com/threads/5508/) — `2026-12-26`
-- [نقدم لكم لودر شحن فلاشة المعالج ALI 3510A حل مشكلة اللمبة الحمراء و مشكلة NO و مشكلة boot](https://masrysat.com/threads/11303/) — `2026-12-26`
-- [فلاشة arabiata 10000-MB3502AX_V2.4 2020_03_19](https://masrysat.com/threads/16123/) — `2026-12-26`
+- [فلاشةMagic m888 hd ovt-ovt7100-shelsk-v1.02](https://masrysat.com/threads/3016/) — `2026-12-26`
+- [أحدث ملف قنوات عربي وإنجليزي أسترا القديم وإم تيك 27/12/2026](https://masrysat.com/threads/62058/) — `2026-12-26`
+- [متاح معاكم فى اى وقت لفك اجهزه ال DVR التابعه لزيروتك وهاى شارب ..والاجهزه التى تعمل بالديناميك](https://masrysat.com/threads/62059/) — `2026-12-26`
+- [ملف قنوات عربى انجليزى اسلامى مسيحى كيومكس USB V2 ّّّ V8 ّّّ V9 مربع2027/1/1](https://masrysat.com/threads/62061/) — `2026-12-26`
+- [( منقول للامانة ) احدث سوفتات سيناتور بتعديل اوف لاين كيو لكسر الشبكات مجانا](https://masrysat.com/threads/61863/) — `2026-12-26`
+- [فلاشة        TRUMAN_TM 222 MINI  HD     BS-GX6605-ZB-ID(20140220) بريموت تايمر و الريموت الأصلي](https://masrysat.com/threads/54610/) — `2026-12-26`
+- [فلاشة ELECTROSTAR 999-MP1_AVL1506T_DSZ_VI.1.PCP](https://masrysat.com/threads/50494/) — `2026-12-26`
+- [MAGIC 2018 SUPERHSD-S803 V3.0](https://masrysat.com/threads/2933/) — `2026-12-26`
+- [فلاشة Electrostar 888 -MP1_AVL1506T_DSZ_V5.0](https://masrysat.com/threads/50733/) — `2026-12-26`
+- [فلاشه sharp star h5 hd mini برقم بوردة Mp1-avl1506t-dsz-v5.5](https://masrysat.com/threads/58049/) — `2026-12-26`
+- [star sat sr-450 hd pro-main GX6605S-S21006-V1](https://masrysat.com/threads/61349/) — `2026-12-26`
+- [ملف قنوات عربي ONE SHOT G111 HD MINI يونية 2026/6/6 م](https://masrysat.com/threads/59300/) — `2026-12-26`
+- [احدث ملف قنوات انجليزى+ سوفت وير silversat nano بتاريخ 2025/5/8](https://masrysat.com/threads/52861/) — `2026-12-26`
+- [ELECTROSTAR 999-MP1_AVL1506T_DSZ_V1.1](https://masrysat.com/threads/48490/) — `2026-12-26`
+- [طلب تحويل ستارسات 4040 اكستريم الى كيوماكس](https://masrysat.com/threads/61247/) — `2026-12-26`
 <!-- MASRYSAT_RSS_END -->
 
 ---
