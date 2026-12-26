@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [ملف قنوات عربي لما يقارب من 60 جهاز من أجهزة معالج GX 6605S بتاريخ 2026/11/15](https://masrysat.com/threads/61445/) — `2026-12-26`
-- [ملف قنوات عربي وإنجليزي لجهاز PREMIUM X DSR 1100 hd بتاريخ 25/12/2026](https://masrysat.com/threads/62048/) — `2026-12-26`
-- [السلام عليكم أنا عايز السوفت الاصلي للرسيفر شحن فلاشه](https://masrysat.com/threads/62052/) — `2026-12-26`
-- [سوفت الوافد الجديد اجهزة Marvel Gx100 2027](https://masrysat.com/threads/60993/) — `2026-12-26`
-- [فلاشة kmax 999hd-MB3505U-V2.2 11-12-2023](https://masrysat.com/threads/50187/) — `2026-12-26`
-- [فلاشة   NOVA N400           MP1-AVL1506T-DSZ-V6.2](https://masrysat.com/threads/49790/) — `2026-12-26`
-- [اخر تحديث GX 6605S funcam TO Senator_B200_V2.82_14 12 2024](https://masrysat.com/threads/50549/) — `2026-12-25`
-- [SAMSAT HD 50 TITAN-dvb3601e(euxc)-a6](https://masrysat.com/threads/61159/) — `2026-12-25`
-- [ملف قنوات كيوماكس فرجن2 شبيه فرجن3 وH1 القديم 25/12/2026](https://masrysat.com/threads/62031/) — `2026-12-25`
-- [أحدث ملف قنوات عربي وإنجليزي لجهاز كيوماكس H1 القديم بتاريخ 25/12/2026](https://masrysat.com/threads/62032/) — `2026-12-25`
-- [ملف قنوات عربي وإنجليزي لجهاز كيوماكس الجوكر 999 v2 بتاريخ 25/12/2026](https://masrysat.com/threads/62033/) — `2026-12-25`
-- [ملف قنوات عربي وإنجليزي لجهاز كيوماكس الجوكر v2.2 بلص بتاريخ 25/12/2026](https://masrysat.com/threads/62034/) — `2026-12-25`
-- [ملف قنوات عربي وإنجليزي لجهاز ستارسات 2000acehd بتاريخ 25/12/2026](https://masrysat.com/threads/62035/) — `2026-12-25`
-- [ملف قنوات عربي وإنجليزي لجهاز daly star 1111 hd gold الكبير بتاريخ 25/12/2026](https://masrysat.com/threads/62046/) — `2026-12-25`
-- [ملف قنوات عربي وإنجليزي لجهاز dansat classic hd بتاريخ 25/12/2026](https://masrysat.com/threads/62047/) — `2026-12-25`
+- [السبت 26-12-2026 | نايل سات 7°W](https://masrysat.com/threads/62055/) — `2026-12-26`
+- [أحدث ملف قنوات نايل سات عربي لريسفر drake hd دريك 850 كلاسيك التركي  بتاريخ  5-5-2026](https://masrysat.com/threads/58901/) — `2026-12-26`
+- [أحدث ملفات قنوات عربى وانجليزى معالج مونتاج (HSB133) بتاريخ 2026/12/5](https://masrysat.com/threads/61744/) — `2026-12-26`
+- [اليكم فلاشه starsat sr-2100 HD HYPER](https://masrysat.com/threads/4198/) — `2026-12-26`
+- [سوفت تايجر x2 يدعم البطاقه الذكيه2026](https://masrysat.com/threads/60988/) — `2026-12-26`
+- [تحويل المعالج GX 6605H FOREVER SE TO GX-FOREVER_V1_V1.59 🔥](https://masrysat.com/threads/61233/) — `2026-12-26`
+- [PANORAMA H2 MINI X1 MP1_AVL1506T_DSZ_V5.4](https://masrysat.com/threads/3466/) — `2026-12-26`
+- [فلاشه almagd 999 hd- mb3502a-v1.1 2018-12-21](https://masrysat.com/threads/43940/) — `2026-12-26`
+- [تحميل فلاشة QMAX H9 mini XR](https://masrysat.com/threads/41652/) — `2026-12-26`
+- [انا عايز فلاشه دي عايز اعرف السعر كام](https://masrysat.com/threads/62049/) — `2026-12-26`
+- [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2026-12-26`
+- [احدث ملف قنـــوات عــربــي لأجهزة الاستـرا G والعائلة بتاريخ 2026/11/15](https://masrysat.com/threads/61443/) — `2026-12-26`
+- [فلاشهstar max-mb3502ax_v2.4 2020_03_19](https://masrysat.com/threads/5508/) — `2026-12-26`
+- [نقدم لكم لودر شحن فلاشة المعالج ALI 3510A حل مشكلة اللمبة الحمراء و مشكلة NO و مشكلة boot](https://masrysat.com/threads/11303/) — `2026-12-26`
+- [فلاشة arabiata 10000-MB3502AX_V2.4 2020_03_19](https://masrysat.com/threads/16123/) — `2026-12-26`
 <!-- MASRYSAT_RSS_END -->
 
 ---
