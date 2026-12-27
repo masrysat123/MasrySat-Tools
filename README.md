@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [Euro plus K52 HD - ABL7T01_T2_R836_DC1108X.A2](https://masrysat.com/threads/62080/) — `2026-12-27`
+- [ملف قنوات تكنوسات ts-3 hd mini الاسود معالج مونتاج ابريل 2026](https://masrysat.com/threads/58591/) — `2026-12-27`
+- [قناة Tanasuh Quran على القمر Eutelsat 8WB @ 8°W](https://masrysat.com/threads/62084/) — `2026-12-27`
+- [حديث «يؤتى بأنعم أهل الدنيا من أهل النار..»](https://masrysat.com/threads/62083/) — `2026-12-27`
+- [كيف ربى القرآن أمهات المؤمنين؟](https://masrysat.com/threads/62082/) — `2026-12-27`
+- [آية واحدة فقط.. فيها منهج حياة متكامل](https://masrysat.com/threads/62081/) — `2026-12-27`
 - [Lion sat L-03 Main: H148-3235S-608 v2.0](https://masrysat.com/threads/62079/) — `2026-12-27`
 - [TIGER T2 IPTV - GX3235S_R850_148 V1.7](https://masrysat.com/threads/62078/) — `2026-12-27`
 - [Lumax 3201HD, GX3235S_ATBM7820_R850_BOX-3#_V5.0](https://masrysat.com/threads/62077/) — `2026-12-27`
 - [Sky Vision 2201HD (HMST011T2-C)](https://masrysat.com/threads/62076/) — `2026-12-27`
 - [سوفت وير Tiger T2 IPTV](https://masrysat.com/threads/62075/) — `2026-12-27`
-- [فلاشة scop s mini-mp2_avl2507_dsz_v2.7](https://masrysat.com/threads/56585/) — `2026-12-27`
-- [ROYAL 5050-mp2-avl2507-dsz-v2.7](https://masrysat.com/threads/25162/) — `2026-12-27`
-- [رجاء تحويل لهذا الجهاز](https://masrysat.com/threads/62074/) — `2026-12-27`
-- [فلاشة BLUE STAR 111 MINI HD-NT78326SE- AV2018-S13119](https://masrysat.com/threads/12685/) — `2026-12-27`
-- [أحدث ملف قنوات نايل سات عربي لريسفر drake hd دريك 850 كلاسيك التركي بتاريخ 5-12-2025](https://masrysat.com/threads/56410/) — `2026-12-27`
-- [فلاشة ASTRA 10100 HD MAX GOLD -GX6605S-16S-S02-V105-20171115](https://masrysat.com/threads/17364/) — `2026-12-27`
-- [ملف قنوات عربي وإنجليزي هيرشيمان 8800 بتاريخ 25/12/2026](https://masrysat.com/threads/62042/) — `2026-12-27`
-- [ملف قنوات ترومان TM 9090 W PLUS عربي وإنجليزي نايل سات 2027](https://masrysat.com/threads/62063/) — `2026-12-27`
-- [ملف قنوات ترومان TM 9090 MINI HD عربي وإنجليزي محدث 2027](https://masrysat.com/threads/62064/) — `2026-12-27`
+- [احدث ملف قنوات ترومان TM 999 HD عربي وإنجليزي 2027](https://masrysat.com/threads/62073/) — `2026-12-27`
+- [احدث ملف قنوات ترومان TM 888 HD عربي وإنجليزي 2027](https://masrysat.com/threads/62072/) — `2026-12-27`
+- [احدث ملف قنوات ترومان TM 777 HD عربي وإنجليزي2027](https://masrysat.com/threads/62071/) — `2026-12-27`
+- [احدث ملف قنوات ترومان TM666 HD عربي وإنجليزي متحرك 2027](https://masrysat.com/threads/62070/) — `2026-12-27`
+- [احدث ملف قنوات ترومان TM 9090 عربي وإنجليزي متحرك 2027](https://masrysat.com/threads/62069/) — `2026-12-27`
 <!-- MASRYSAT_RSS_END -->
 
 ---
