@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [ملف قنوات تكنوسات ts-3 hd mini الاسود معالج مونتاج ابريل 2026](https://masrysat.com/threads/58591/) — `2026-12-27`
-- [قناة Tanasuh Quran على القمر Eutelsat 8WB @ 8°W](https://masrysat.com/threads/62084/) — `2026-12-27`
-- [حديث «يؤتى بأنعم أهل الدنيا من أهل النار..»](https://masrysat.com/threads/62083/) — `2026-12-27`
-- [كيف ربى القرآن أمهات المؤمنين؟](https://masrysat.com/threads/62082/) — `2026-12-27`
-- [آية واحدة فقط.. فيها منهج حياة متكامل](https://masrysat.com/threads/62081/) — `2026-12-27`
-- [Lion sat L-03 Main: H148-3235S-608 v2.0](https://masrysat.com/threads/62079/) — `2026-12-27`
-- [TIGER T2 IPTV - GX3235S_R850_148 V1.7](https://masrysat.com/threads/62078/) — `2026-12-27`
-- [Lumax 3201HD, GX3235S_ATBM7820_R850_BOX-3#_V5.0](https://masrysat.com/threads/62077/) — `2026-12-27`
-- [Sky Vision 2201HD (HMST011T2-C)](https://masrysat.com/threads/62076/) — `2026-12-27`
-- [سوفت وير Tiger T2 IPTV](https://masrysat.com/threads/62075/) — `2026-12-27`
-- [احدث ملف قنوات ترومان TM 999 HD عربي وإنجليزي 2027](https://masrysat.com/threads/62073/) — `2026-12-27`
-- [احدث ملف قنوات ترومان TM 888 HD عربي وإنجليزي 2027](https://masrysat.com/threads/62072/) — `2026-12-27`
-- [احدث ملف قنوات ترومان TM 777 HD عربي وإنجليزي2027](https://masrysat.com/threads/62071/) — `2026-12-27`
-- [احدث ملف قنوات ترومان TM666 HD عربي وإنجليزي متحرك 2027](https://masrysat.com/threads/62070/) — `2026-12-27`
-- [احدث ملف قنوات ترومان TM 9090 عربي وإنجليزي متحرك 2027](https://masrysat.com/threads/62069/) — `2026-12-27`
+- [ملفات قنوات بي أوت كيو 4K أندرويد متحرك عربي إنجليزي 2026/12](https://masrysat.com/threads/61879/) — `2026-12-27`
+- [اقدم لكم مكتبة تحويلات لاجهزة معالج صن بلص 1506T- 4M](https://masrysat.com/threads/4900/) — `2026-12-27`
+- [10 سوفتات مفكوك من عليها الحمايه تحمل بفلاشة لكل اجهزة 1506T-F ميجا 4](https://masrysat.com/threads/1012/) — `2026-12-27`
+- [(احدث سوفتوير2026-12-26= one_shot g8w (V1.50))](https://masrysat.com/threads/62091/) — `2026-12-27`
+- [افضل تحويل لكل اجهزة صن بلص داكى 1506Tو1506F التحويل يدعم خاصية اى كاست لتشغيل الموبيل على التلفزيون او الشاشة بواصتة الرسيفر التحويل بلفلاشة](https://masrysat.com/threads/554/) — `2026-12-27`
+- [فلاشة TOP LINE 999 MINI HD MP1_AVL1506T_DSZ_V1.10](https://masrysat.com/threads/6787/) — `2026-12-27`
+- [فلاشه رسيفر ASTRA 10100 T1HD MINI-MP1-AVL1506T-DSZ-V1.9](https://masrysat.com/threads/11866/) — `2026-12-27`
+- [ملف قنوات عربىIMAX 444-TRUMAN 111واحد ميجا معالج GX6101C بتاريخ 10-11-2026](https://masrysat.com/threads/61400/) — `2026-12-27`
+- [Star net 9000mp2-avl2507-dsz-v2.4](https://masrysat.com/threads/5345/) — `2026-12-27`
+- [فلاشه XO-4وXO-3وXO-2وxO-1 رقم البوردة mb7701b-v2.1 2018-10-08](https://masrysat.com/threads/50725/) — `2026-12-27`
+- [فلاشةNOVA 1000 PRO HD MINI بدون بلص بوردة MP2_AVL2507_DSZ_V2.4](https://masrysat.com/threads/55041/) — `2026-12-27`
+- [احدث ملف قنوات عربى 9000 G HD Mini بتاريخ 2026/11/15](https://masrysat.com/threads/61453/) — `2026-12-27`
+- [الحدث اليوم على القمر Nilesat 301 @ 7°W](https://masrysat.com/threads/62089/) — `2026-12-27`
+- [قناة Falestinona TV على القمر Eutelsat 8WB @ 8°W](https://masrysat.com/threads/62090/) — `2026-12-27`
+- [فلاشة ريسيفر NHE- 4LESS](https://masrysat.com/threads/41646/) — `2026-12-27`
 <!-- MASRYSAT_RSS_END -->
 
 ---
