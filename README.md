@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [فلاشةMagic m888 hd ovt-ovt7100-shelsk-v1.02](https://masrysat.com/threads/3016/) — `2026-12-26`
-- [أحدث ملف قنوات عربي وإنجليزي أسترا القديم وإم تيك 27/12/2026](https://masrysat.com/threads/62058/) — `2026-12-26`
-- [متاح معاكم فى اى وقت لفك اجهزه ال DVR التابعه لزيروتك وهاى شارب ..والاجهزه التى تعمل بالديناميك](https://masrysat.com/threads/62059/) — `2026-12-26`
-- [ملف قنوات عربى انجليزى اسلامى مسيحى كيومكس USB V2 ّّّ V8 ّّّ V9 مربع2027/1/1](https://masrysat.com/threads/62061/) — `2026-12-26`
-- [( منقول للامانة ) احدث سوفتات سيناتور بتعديل اوف لاين كيو لكسر الشبكات مجانا](https://masrysat.com/threads/61863/) — `2026-12-26`
-- [فلاشة        TRUMAN_TM 222 MINI  HD     BS-GX6605-ZB-ID(20140220) بريموت تايمر و الريموت الأصلي](https://masrysat.com/threads/54610/) — `2026-12-26`
-- [فلاشة ELECTROSTAR 999-MP1_AVL1506T_DSZ_VI.1.PCP](https://masrysat.com/threads/50494/) — `2026-12-26`
-- [MAGIC 2018 SUPERHSD-S803 V3.0](https://masrysat.com/threads/2933/) — `2026-12-26`
-- [فلاشة Electrostar 888 -MP1_AVL1506T_DSZ_V5.0](https://masrysat.com/threads/50733/) — `2026-12-26`
-- [فلاشه sharp star h5 hd mini برقم بوردة Mp1-avl1506t-dsz-v5.5](https://masrysat.com/threads/58049/) — `2026-12-26`
-- [star sat sr-450 hd pro-main GX6605S-S21006-V1](https://masrysat.com/threads/61349/) — `2026-12-26`
-- [ملف قنوات عربي ONE SHOT G111 HD MINI يونية 2026/6/6 م](https://masrysat.com/threads/59300/) — `2026-12-26`
-- [احدث ملف قنوات انجليزى+ سوفت وير silversat nano بتاريخ 2025/5/8](https://masrysat.com/threads/52861/) — `2026-12-26`
-- [ELECTROSTAR 999-MP1_AVL1506T_DSZ_V1.1](https://masrysat.com/threads/48490/) — `2026-12-26`
-- [طلب تحويل ستارسات 4040 اكستريم الى كيوماكس](https://masrysat.com/threads/61247/) — `2026-12-26`
+- [Euro plus K52 HD - ABL7T01_T2_R836_DC1108X.A2](https://masrysat.com/threads/62080/) — `2026-12-27`
+- [Lion sat L-03 Main: H148-3235S-608 v2.0](https://masrysat.com/threads/62079/) — `2026-12-27`
+- [TIGER T2 IPTV - GX3235S_R850_148 V1.7](https://masrysat.com/threads/62078/) — `2026-12-27`
+- [Lumax 3201HD, GX3235S_ATBM7820_R850_BOX-3#_V5.0](https://masrysat.com/threads/62077/) — `2026-12-27`
+- [Sky Vision 2201HD (HMST011T2-C)](https://masrysat.com/threads/62076/) — `2026-12-27`
+- [سوفت وير Tiger T2 IPTV](https://masrysat.com/threads/62075/) — `2026-12-27`
+- [فلاشة scop s mini-mp2_avl2507_dsz_v2.7](https://masrysat.com/threads/56585/) — `2026-12-27`
+- [ROYAL 5050-mp2-avl2507-dsz-v2.7](https://masrysat.com/threads/25162/) — `2026-12-27`
+- [رجاء تحويل لهذا الجهاز](https://masrysat.com/threads/62074/) — `2026-12-27`
+- [فلاشة BLUE STAR 111 MINI HD-NT78326SE- AV2018-S13119](https://masrysat.com/threads/12685/) — `2026-12-27`
+- [أحدث ملف قنوات نايل سات عربي لريسفر drake hd دريك 850 كلاسيك التركي بتاريخ 5-12-2025](https://masrysat.com/threads/56410/) — `2026-12-27`
+- [فلاشة ASTRA 10100 HD MAX GOLD -GX6605S-16S-S02-V105-20171115](https://masrysat.com/threads/17364/) — `2026-12-27`
+- [ملف قنوات عربي وإنجليزي هيرشيمان 8800 بتاريخ 25/12/2026](https://masrysat.com/threads/62042/) — `2026-12-27`
+- [ملف قنوات ترومان TM 9090 W PLUS عربي وإنجليزي نايل سات 2027](https://masrysat.com/threads/62063/) — `2026-12-27`
+- [ملف قنوات ترومان TM 9090 MINI HD عربي وإنجليزي محدث 2027](https://masrysat.com/threads/62064/) — `2026-12-27`
 <!-- MASRYSAT_RSS_END -->
 
 ---
