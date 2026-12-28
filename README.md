@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [Rony 1000 Mini HD  HSB133-8001-01(B)](https://masrysat.com/threads/55935/) — `2026-12-28`
+- [ملف قنوات عربى وانجليزى الفانيلا HSP_V1 محدث بتاريخ 2026/12/24](https://masrysat.com/threads/61995/) — `2026-12-28`
+- [احدث ملف قنوات عربى وانجليزى داكى(كومبو 4ميجا)بتاريخ2026/12/24](https://masrysat.com/threads/61999/) — `2026-12-28`
+- [(احدث سوفتوير2026-12-26= ONE_SHOT_G5W (V3.40))](https://masrysat.com/threads/62098/) — `2026-12-28`
+- [ملف قنوات: Astra 10300 Ace HD mini عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61849/) — `2026-12-28`
 - [فلاشه اصليه لاعاده الحياه لسيناتور a10 لحل مشكله فقدان السيريال نمبر](https://masrysat.com/threads/62093/) — `2026-12-28`
-- [وقفات من سورة البقرة](https://masrysat.com/threads/62092/) — `2026-12-28`
-- [اقدم لكم مكتبة تحويلات لاجهزة معالج صن بلص 1506T- 4M](https://masrysat.com/threads/4900/) — `2026-12-28`
+- [أحدث ملف قنوات كيوماكس H6 MINI متحرك عربي وإنجليزي 2026/12](https://masrysat.com/threads/61883/) — `2026-12-28`
+- [فلاشة Grouhy 1000 Mini HD HSB036-6001-01(C)](https://masrysat.com/threads/2216/) — `2026-12-28`
+- [احدث ملف قنوات عـربـي وإنجليزيAstra 10000 G HD Miniبتاريـخ 1-12-2026](https://masrysat.com/threads/61706/) — `2026-12-28`
+- [ملفات قنوات عربي وإنجليزي GX6101D/S YX1498 – 25/12/2026](https://masrysat.com/threads/62029/) — `2026-12-28`
+- [EVOLVE 9999 HD HSB036-6001-01(C)](https://masrysat.com/threads/1877/) — `2026-12-28`
+- [علاج رباني لأخطر مرض(1)](https://masrysat.com/threads/62100/) — `2026-12-28`
 - [ملف قنوات عربي لما يقارب من 60 جهاز من أجهزة معالج GX 6605S بتاريخ 2026/11/15](https://masrysat.com/threads/61445/) — `2026-12-28`
-- [Senior gs 999 hd mini mp2_avl2507_dsz_v1.1](https://masrysat.com/threads/5446/) — `2026-12-28`
-- [فلاشة STARSAT SR-4040 HD VEGA-GS21200GF](https://masrysat.com/threads/58156/) — `2026-12-28`
-- [اليكم فلاشه sharp LC-40LE2800x  تحل معظم مشاكل](https://masrysat.com/threads/35391/) — `2026-12-28`
-- [فلاشه شاشه شارب موديلLC-40LE2800X-QPWBNG706WJN1](https://masrysat.com/threads/11868/) — `2026-12-28`
-- [فلاشه tiger v5 plus رقم البوردة hsp06h1s2-a 20210104](https://masrysat.com/threads/51708/) — `2026-12-28`
-- [فلاشة astra 10100z hd miniاصدار البورده bs-gx6605s-zb-ib(20160419)](https://masrysat.com/threads/50525/) — `2026-12-28`
-- [فلاشه رسيفر Media_ X MX-111PLUS- MP1- avl1506hv DSZ V2 0](https://masrysat.com/threads/37124/) — `2026-12-27`
-- [QUMAX H1 gs21200dc - QMAX HD: QUMAX H1](https://masrysat.com/threads/3673/) — `2026-12-27`
-- [ملفات قنوات بي أوت كيو 4K أندرويد متحرك عربي إنجليزي 2026/12](https://masrysat.com/threads/61879/) — `2026-12-27`
-- [10 سوفتات مفكوك من عليها الحمايه تحمل بفلاشة لكل اجهزة 1506T-F ميجا 4](https://masrysat.com/threads/1012/) — `2026-12-27`
-- [(احدث سوفتوير2026-12-26= one_shot g8w (V1.50))](https://masrysat.com/threads/62091/) — `2026-12-27`
+- [علاج رباني لأخطر مرض(3)](https://masrysat.com/threads/62102/) — `2026-12-28`
+- [((وَإِذَا جَاءَهُمْ أَمْرٌ مِّنَ الْأَمْنِ أَوِ الْخَوْفِ أَذَاعُوا بِهِ)](https://masrysat.com/threads/62103/) — `2026-12-28`
 <!-- MASRYSAT_RSS_END -->
 
 ---
