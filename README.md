@@ -40,6 +40,15 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [حدث ملف قنوات ‎Prifix 7000 usb prefix 8000‎ الكبير الفضى بتاريخ 2026/11/15](https://masrysat.com/threads/61498/) — `2026-12-29`
+- [ملف قنوات متحرك عربي انجليزي 50 قمر GX6605 Database 2027/1/1](https://masrysat.com/threads/62129/) — `2026-12-29`
+- [فلاشة QMAX MST 999 H1 MINI PLUS سالك رقم البوردة
+MP1GX6605S-S-WJX_V1.1](https://masrysat.com/threads/51267/) — `2026-12-29`
+- [ملف قنوات معرب أجهزة VANELLA يونية 6 / 6 / 2026 م](https://masrysat.com/threads/59235/) — `2026-12-29`
+- [أحدث سوفت لسيناتور 9900 جولد LUK // V2](https://masrysat.com/threads/61128/) — `2026-12-29`
+- [(الي محترفي تعدىل وترتيب ملفات القنوات برامج مهمة لن تسئل بعد اليوم)](https://masrysat.com/threads/48925/) — `2026-12-29`
+- [حصرياً: أحدث ملف قنوات عربيTECNOSAT-TS 6معالج GX-6605s (وارد دولة الكويت) بتاريخ 21/11/2026](https://masrysat.com/threads/61582/) — `2026-12-29`
+- [فلاشة star net 999 minimb3502d_v1.1 الاسود](https://masrysat.com/threads/5396/) — `2026-12-29`
 - [رجاء تحويل لهذا الجهاز](https://masrysat.com/threads/62130/) — `2026-12-29`
 - [فلاشة PANORAMA. H2MINI-MBSP1506CM01-DSZ-V1.2.PCB](https://masrysat.com/threads/55649/) — `2026-12-29`
 - [فلاشة STAR GOLD SG-2010 HD     HMS050S0-B](https://masrysat.com/threads/56834/) — `2026-12-29`
@@ -47,14 +56,6 @@
 - [فلاشة truman hd x3 mini hd m3510a-s14057البنى وتحويله ستار سات](https://masrysat.com/threads/5882/) — `2026-12-29`
 - [KING STAR-999V5 HSP06T1SO-A 20170519V6](https://masrysat.com/threads/2817/) — `2026-12-29`
 - [ملف قنوات عربي Truman_ HD - 1_ MINI يونية 2026/6/6 م](https://masrysat.com/threads/59258/) — `2026-12-29`
-- [فلاشة kingstar999-v5-Vanilla](https://masrysat.com/threads/2825/) — `2026-12-29`
-- [فلاشة ريسيفر KING STAR-999V5](https://masrysat.com/threads/58097/) — `2026-12-29`
-- [ملف قنوات عربي TRUMAN_TM_HD1_MINI مايو 2026/5/1 م](https://masrysat.com/threads/58726/) — `2026-12-29`
-- [ملف قنوات عربي متحرك Star Track SRT 2019 Goldبتاريخ2026/11/1](https://masrysat.com/threads/61332/) — `2026-12-29`
-- [ملف قنوات ستار سات 5050 هايبر بتاريخ 16/6/2026](https://masrysat.com/threads/59561/) — `2026-12-29`
-- [STAR SAT SR-2080 HD PRIME_ ALI3510C-15069 160726](https://masrysat.com/threads/4361/) — `2026-12-29`
-- [فلاشه camex mini - ali3510c-s17060-\[181018\]الاسود](https://masrysat.com/threads/47623/) — `2026-12-29`
-- [ملف قنوات متحرك عربي انجليزي 50 قمر GX6605 Database 2027/1/1](https://masrysat.com/threads/62129/) — `2026-12-29`
 <!-- MASRYSAT_RSS_END -->
 
 ---
