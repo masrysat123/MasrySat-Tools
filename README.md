@@ -40,6 +40,12 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [تفسير قوله تعالى (ألم تر إلى ربك كيف مد الظل..)](https://masrysat.com/threads/62126/) — `2026-12-29`
+- [فلاشة تحويل  STARSAT_SR-6030_HD_MINI   GX6605S-S19029-V1 بشكل مختلف](https://masrysat.com/threads/57813/) — `2026-12-29`
+- [فلاشة drake 990 plus البنفسجى رقم البوردة mp2_avl_1506t_v1.0](https://masrysat.com/threads/52997/) — `2026-12-29`
+- [فلاشة STAR SAT SR-2070HD PRIME MINI -ALI3510C-S15069 160726 VERSION A/2](https://masrysat.com/threads/57101/) — `2026-12-29`
+- [STARSAT SR-7979HDMSD7816-S2 V3](https://masrysat.com/threads/4366/) — `2026-12-29`
+- [فلاشة qmax sun plus tv_1506 رقم البوردة mp1_smd06tv_dsz_v1.0](https://masrysat.com/threads/51673/) — `2026-12-29`
 - [لاَ يُسْأَلُ عَمَّا يَفْعَلُ وَهُمْ يُسْأَلُونَ](https://masrysat.com/threads/62125/) — `2026-12-29`
 - [احدث ملف قنوات انجليزي لريسفر ستارسات sr-x6400 usb بتاريخ 2-6-2022](https://masrysat.com/threads/11850/) — `2026-12-29`
 - [احدث ملف عربى انجليزى للاسترا الحديث والهايفـيون واى كلاس 2027](https://masrysat.com/threads/62123/) — `2026-12-29`
@@ -49,12 +55,6 @@
 - [رجاء تحويل لهذا الجهاز](https://masrysat.com/threads/62074/) — `2026-12-29`
 - [شرح بالفيديو كيفية تعديل قيم الريموت للمعالج    GX__HD](https://masrysat.com/threads/44118/) — `2026-12-29`
 - [فلاشة phantom 666 hd mini 2usb-OST-SP1506-P46B](https://masrysat.com/threads/44819/) — `2026-12-29`
-- [فلاشه protech p10w رقم البوردة mp2-smd06hv-dsz-v1.0 2022-09-28](https://masrysat.com/threads/54026/) — `2026-12-29`
-- [فلاشه media-x plus-mp1-avl1506t-dsz-v6.1 2020-01-03](https://masrysat.com/threads/43495/) — `2026-12-29`
-- [فلاشة ICOM C5  ST2HV3031202202](https://masrysat.com/threads/53427/) — `2026-12-29`
-- [7STAR 777 PLUS 4K H.265](https://masrysat.com/threads/7434/) — `2026-12-29`
-- [ممكن فلاشه لجهاز blue star 7070](https://masrysat.com/threads/8422/) — `2026-12-28`
-- [ملف قنوات: Astra 10300 Ace HD mini عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61849/) — `2026-12-28`
 <!-- MASRYSAT_RSS_END -->
 
 ---
