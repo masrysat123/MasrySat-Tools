@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [احدث ملف عربى انجليزى للاسترا الحديث والهايفـيون واى كلاس 2027](https://masrysat.com/threads/62123/) — `2026-12-29`
 - [فلاشه media-x plus-mp1-avl1506t-dsz-v6.1 2020-01-03](https://masrysat.com/threads/43495/) — `2026-12-29`
 - [فلاشة ICOM C5  ST2HV3031202202](https://masrysat.com/threads/53427/) — `2026-12-29`
 - [7STAR 777 PLUS 4K H.265](https://masrysat.com/threads/7434/) — `2026-12-29`
@@ -54,7 +55,6 @@
 - [ملف قنوات متحرك عربي وانجليزي TV MAX HSB133 2027](https://masrysat.com/threads/62113/) — `2026-12-28`
 - [ملف قنوات متحرك عربي وانجليزي matrix x3 البنفسجي 2027](https://masrysat.com/threads/62115/) — `2026-12-28`
 - [ملف قنوات متحرك عربي وانجليزي I VOOM 888 الأسمر 2027](https://masrysat.com/threads/62116/) — `2026-12-28`
-- [ملف قنوات متحرك عربي وانجليزي matrix s4 v7 الأزرق 2027](https://masrysat.com/threads/62117/) — `2026-12-28`
 <!-- MASRYSAT_RSS_END -->
 
 ---
