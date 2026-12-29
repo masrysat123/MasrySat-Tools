@@ -40,6 +40,8 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [تفسير قوله تعالى: اعلموا أن الله شديد العقاب وأن الله غفور رحيم](https://masrysat.com/threads/62128/) — `2026-12-29`
+- [star sat sr-450 hd pro-main GX6605S-S21006-V1](https://masrysat.com/threads/61349/) — `2026-12-29`
 - [تفسير قوله تعالى (..أو صديقكم..)](https://masrysat.com/threads/62127/) — `2026-12-29`
 - [فلاشة drake 990 plus البنفسجى رقم البوردة mp2_avl_1506t_v1.0](https://masrysat.com/threads/52997/) — `2026-12-29`
 - [فلاشة starsat sr-98hd prime-ALI3510C-S16008 (170110)](https://masrysat.com/threads/58595/) — `2026-12-29`
@@ -53,8 +55,6 @@
 - [فلاشة qmax sun plus tv_1506 رقم البوردة mp1_smd06tv_dsz_v1.0](https://masrysat.com/threads/51673/) — `2026-12-29`
 - [لاَ يُسْأَلُ عَمَّا يَفْعَلُ وَهُمْ يُسْأَلُونَ](https://masrysat.com/threads/62125/) — `2026-12-29`
 - [احدث ملف قنوات انجليزي لريسفر ستارسات sr-x6400 usb بتاريخ 2-6-2022](https://masrysat.com/threads/11850/) — `2026-12-29`
-- [احدث ملف عربى انجليزى للاسترا الحديث والهايفـيون واى كلاس 2027](https://masrysat.com/threads/62123/) — `2026-12-29`
-- [وقفات مع : (صِبْغَةَ اللَّهِ وَمَنْ أَحْسَنُ مِنَ اللَّهِ صِبْغَةً)1سورة البقرة الآية 138](https://masrysat.com/threads/62124/) — `2026-12-29`
 <!-- MASRYSAT_RSS_END -->
 
 ---
