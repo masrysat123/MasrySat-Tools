@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [Rony 1000 Mini HD  HSB133-8001-01(B)](https://masrysat.com/threads/55935/) — `2026-12-28`
-- [ملف قنوات عربى وانجليزى الفانيلا HSP_V1 محدث بتاريخ 2026/12/24](https://masrysat.com/threads/61995/) — `2026-12-28`
-- [احدث ملف قنوات عربى وانجليزى داكى(كومبو 4ميجا)بتاريخ2026/12/24](https://masrysat.com/threads/61999/) — `2026-12-28`
-- [(احدث سوفتوير2026-12-26= ONE_SHOT_G5W (V3.40))](https://masrysat.com/threads/62098/) — `2026-12-28`
+- [فلاشه media-x plus-mp1-avl1506t-dsz-v6.1 2020-01-03](https://masrysat.com/threads/43495/) — `2026-12-29`
+- [فلاشة ICOM C5  ST2HV3031202202](https://masrysat.com/threads/53427/) — `2026-12-29`
+- [7STAR 777 PLUS 4K H.265](https://masrysat.com/threads/7434/) — `2026-12-29`
+- [ممكن فلاشه لجهاز blue star 7070](https://masrysat.com/threads/8422/) — `2026-12-28`
 - [ملف قنوات: Astra 10300 Ace HD mini عربى - إنجليزى 2026/12/12](https://masrysat.com/threads/61849/) — `2026-12-28`
-- [فلاشه اصليه لاعاده الحياه لسيناتور a10 لحل مشكله فقدان السيريال نمبر](https://masrysat.com/threads/62093/) — `2026-12-28`
-- [أحدث ملف قنوات كيوماكس H6 MINI متحرك عربي وإنجليزي 2026/12](https://masrysat.com/threads/61883/) — `2026-12-28`
-- [فلاشة Grouhy 1000 Mini HD HSB036-6001-01(C)](https://masrysat.com/threads/2216/) — `2026-12-28`
-- [احدث ملف قنوات عـربـي وإنجليزيAstra 10000 G HD Miniبتاريـخ 1-12-2026](https://masrysat.com/threads/61706/) — `2026-12-28`
-- [ملفات قنوات عربي وإنجليزي GX6101D/S YX1498 – 25/12/2026](https://masrysat.com/threads/62029/) — `2026-12-28`
-- [EVOLVE 9999 HD HSB036-6001-01(C)](https://masrysat.com/threads/1877/) — `2026-12-28`
-- [علاج رباني لأخطر مرض(1)](https://masrysat.com/threads/62100/) — `2026-12-28`
-- [ملف قنوات عربي لما يقارب من 60 جهاز من أجهزة معالج GX 6605S بتاريخ 2026/11/15](https://masrysat.com/threads/61445/) — `2026-12-28`
-- [علاج رباني لأخطر مرض(3)](https://masrysat.com/threads/62102/) — `2026-12-28`
-- [((وَإِذَا جَاءَهُمْ أَمْرٌ مِّنَ الْأَمْنِ أَوِ الْخَوْفِ أَذَاعُوا بِهِ)](https://masrysat.com/threads/62103/) — `2026-12-28`
+- [فلاشه سينتور 9900 MAX | رقم البوردة MP1SU1506G-WJX-V1.1](https://masrysat.com/threads/62105/) — `2026-12-28`
+- [ملفات قنوات متحرك عربى وانجليزى معالج مونتاج(HSB133)بتاريخ2027/1/1](https://masrysat.com/threads/62106/) — `2026-12-28`
+- [ملف قنوات متحرك عربي وانجليزي ستار نت كلاسيكو HSB133 2027](https://masrysat.com/threads/62108/) — `2026-12-28`
+- [ملف قنوات متحرك عربي وانجليزي ستار نت تربو HSB133 2027](https://masrysat.com/threads/62110/) — `2026-12-28`
+- [ملف قنوات متحرك عربي وانجليزي Star net Q1 Q2 HSB133 2027](https://masrysat.com/threads/62111/) — `2026-12-28`
+- [ملف قنوات عربى متحرك ريتش مان X7 و paraccess x6 v7 2027](https://masrysat.com/threads/62112/) — `2026-12-28`
+- [ملف قنوات متحرك عربي وانجليزي TV MAX HSB133 2027](https://masrysat.com/threads/62113/) — `2026-12-28`
+- [ملف قنوات متحرك عربي وانجليزي matrix x3 البنفسجي 2027](https://masrysat.com/threads/62115/) — `2026-12-28`
+- [ملف قنوات متحرك عربي وانجليزي I VOOM 888 الأسمر 2027](https://masrysat.com/threads/62116/) — `2026-12-28`
+- [ملف قنوات متحرك عربي وانجليزي matrix s4 v7 الأزرق 2027](https://masrysat.com/threads/62117/) — `2026-12-28`
 <!-- MASRYSAT_RSS_END -->
 
 ---
