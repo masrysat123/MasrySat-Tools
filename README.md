@@ -40,6 +40,9 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [وقفات مع : (صِبْغَةَ اللَّهِ وَمَنْ أَحْسَنُ مِنَ اللَّهِ صِبْغَةً)1سورة البقرة الآية 138](https://masrysat.com/threads/62124/) — `2026-12-29`
+- [فلاشة phantom 666 hd mini 2usb-OST-SP1506-P46B](https://masrysat.com/threads/44819/) — `2026-12-29`
+- [فلاشه protech p10w رقم البوردة mp2-smd06hv-dsz-v1.0 2022-09-28](https://masrysat.com/threads/54026/) — `2026-12-29`
 - [احدث ملف عربى انجليزى للاسترا الحديث والهايفـيون واى كلاس 2027](https://masrysat.com/threads/62123/) — `2026-12-29`
 - [فلاشه media-x plus-mp1-avl1506t-dsz-v6.1 2020-01-03](https://masrysat.com/threads/43495/) — `2026-12-29`
 - [فلاشة ICOM C5  ST2HV3031202202](https://masrysat.com/threads/53427/) — `2026-12-29`
@@ -52,9 +55,6 @@
 - [ملف قنوات متحرك عربي وانجليزي ستار نت تربو HSB133 2027](https://masrysat.com/threads/62110/) — `2026-12-28`
 - [ملف قنوات متحرك عربي وانجليزي Star net Q1 Q2 HSB133 2027](https://masrysat.com/threads/62111/) — `2026-12-28`
 - [ملف قنوات عربى متحرك ريتش مان X7 و paraccess x6 v7 2027](https://masrysat.com/threads/62112/) — `2026-12-28`
-- [ملف قنوات متحرك عربي وانجليزي TV MAX HSB133 2027](https://masrysat.com/threads/62113/) — `2026-12-28`
-- [ملف قنوات متحرك عربي وانجليزي matrix x3 البنفسجي 2027](https://masrysat.com/threads/62115/) — `2026-12-28`
-- [ملف قنوات متحرك عربي وانجليزي I VOOM 888 الأسمر 2027](https://masrysat.com/threads/62116/) — `2026-12-28`
 <!-- MASRYSAT_RSS_END -->
 
 ---
