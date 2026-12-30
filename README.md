@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ملف قنوات ستارسات Starsat SR-250HD Lambo عربي انجليزي 2027](https://masrysat.com/threads/62169/) — `2026-12-30`
 - [ملف قنوات ستارسات Starsat SR-440HD عربي انجليزي لعام 2027](https://masrysat.com/threads/62168/) — `2026-12-30`
 - [ملف قنوات ستارسات Starsat SR-5070HD عربي انجليزي بتاريخ 2027](https://masrysat.com/threads/62167/) — `2026-12-30`
 - [ملف قنوات عربي انجليزي الغير موجود بها HW203- CH LIST بتاريخ 1-1-2027](https://masrysat.com/threads/62166/) — `2026-12-30`
@@ -54,7 +55,6 @@
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Blue Star 111 أحدث 2027](https://masrysat.com/threads/62140/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Star Magic 555 لعام 2027](https://masrysat.com/threads/62141/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Top Line 1000 أحدث 2027](https://masrysat.com/threads/62142/) — `2026-12-30`
-- [ملف قنوات متحرك عربي انجليزي لرسيفر Sony Star 999 XI 2027](https://masrysat.com/threads/62143/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
