@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [قراءة فى الفهم الخطأ](https://masrysat.com/threads/62136/) — `2026-12-30`
-- [ضرر التطفل .ضرر التطفل .](https://masrysat.com/threads/62135/) — `2026-12-30`
+- [وصل البرنامج الشامل لتحويل ملفات القنوات للصن بلص 2026 م](https://masrysat.com/threads/56651/) — `2026-12-30`
+- [اليكم فلاشة  faster 777 gx hd mini](https://masrysat.com/threads/43725/) — `2026-12-30`
+- [فلاشةSALIK_H1_MINI_ HD-GS21200DA](https://masrysat.com/threads/15548/) — `2026-12-30`
+- [فلاشهRoyalTech HSP07L1S2-C](https://masrysat.com/threads/58524/) — `2026-12-30`
+- [احدث ملف قنوات ترومان TM666 HD عربي وإنجليزي متحرك 2027](https://masrysat.com/threads/62070/) — `2026-12-30`
+- [666 GHOST-MP2_AVL1506TV_DSZ_V1.5](https://masrysat.com/threads/55622/) — `2026-12-30`
+- [DANASAT Q1 SPHE1506T-5815-V2.0](https://masrysat.com/threads/1344/) — `2026-12-30`
+- [( إصدار السنة الجدىدة*2027* 3.9.4.0 EasyJTAG CLASSIC V)](https://masrysat.com/threads/62133/) — `2026-12-30`
 - [لماذا لم نعد نفهم لغة أبنائنا؟](https://masrysat.com/threads/62134/) — `2026-12-30`
+- [ضرر التطفل .ضرر التطفل .](https://masrysat.com/threads/62135/) — `2026-12-30`
+- [قراءة فى الفهم الخطأ](https://masrysat.com/threads/62136/) — `2026-12-30`
 - [redbox 5050 hd mini 2usb ali3510d-s18013 (180211)](https://masrysat.com/threads/3904/) — `2026-12-30`
 - [ملف قنوات ترومان TM 9090 MINI HD عربي وإنجليزي محدث 2027](https://masrysat.com/threads/62064/) — `2026-12-30`
-- [( إصدار السنة الجدىدة*2027* 3.9.4.0 EasyJTAG CLASSIC V)](https://masrysat.com/threads/62133/) — `2026-12-30`
 - [جميع سوفتات البطاقـة الذكيـة – تجميعه كاملة ومحدثة 4M - 8M واي فاي خارجي وداخلى بتاريخ 20 / 12 / 2025](https://masrysat.com/threads/56773/) — `2026-12-30`
 - [eMTeCH em-150-m29w160et rev 5.1](https://masrysat.com/threads/678/) — `2026-12-30`
-- [احدث تحويل لكل اجهزة المعالج 1507G القديمة 8 ميجا](https://masrysat.com/threads/39191/) — `2026-12-30`
-- [تحويل رائع وجميل لأجهزة الصن بلص الداكي 1506- 1507 (8ميجا)لشكل الأندرويد](https://masrysat.com/threads/891/) — `2026-12-30`
-- [تحويل لأجهزة صن بلس معالج 1506tv 4Mواي فاي خارجي يدعم صوتيات مجاناا bein sport بدون تركيب فلاشه usb وسرعة فى تشغيل الصوتيات](https://masrysat.com/threads/56082/) — `2026-12-30`
-- [ملف قنـوات عربي متحركQmax H2 Miniبتاريخ 2026/11/1](https://masrysat.com/threads/61265/) — `2026-12-30`
-- [النوافل طريق المحبة .. النوافل طريق المحبة](https://masrysat.com/threads/62131/) — `2026-12-30`
-- [اتقوا الله وأصلحوا ذات بينكم](https://masrysat.com/threads/62132/) — `2026-12-30`
-- [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
