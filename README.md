@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ملف قنوات متحرك عربي انجليزي Micromax MM-2070 Mini HD 2027](https://masrysat.com/threads/62138/) — `2026-12-30`
 - [قناة AMMAN-TV على القمر Eutelsat 7WA @ 7°W](https://masrysat.com/threads/62137/) — `2026-12-30`
+- [فلاشه senator  9900 كومبو](https://masrysat.com/threads/5119/) — `2026-12-30`
+- [فلاشة مسحوبة سيناتور 9900 كومبو واى لاى داخلى](https://masrysat.com/threads/45247/) — `2026-12-30`
+- [اليكم فلاشه MATRIX 999 HD V4](https://masrysat.com/threads/2923/) — `2026-12-30`
+- [فلاشة   NOVA N400           MP1-AVL1506T-DSZ-V6.2](https://masrysat.com/threads/49790/) — `2026-12-30`
+- [أحدث ملف قنوات عربي لأجهزة الهيوماكس القديم بتاريخ 15 / 11 / 2026](https://masrysat.com/threads/61473/) — `2026-12-30`
+- [فلاشه STARSAT SR-250HD LAMBO-GX6605S-S17083](https://masrysat.com/threads/57880/) — `2026-12-30`
+- [Xvrداهوا بيشغل ٤كاميرات فقط](https://masrysat.com/threads/12423/) — `2026-12-30`
 - [ملف قنوات عربي معالج نوفاتيكGALAXY 777 HDلشهر نوفمبر](https://masrysat.com/threads/61465/) — `2026-12-30`
 - [ملف قنوات عربي لما يقارب من 60 جهاز من أجهزة معالج GX 6605S بتاريخ 2026/11/15](https://masrysat.com/threads/61445/) — `2026-12-30`
 - [ملف قنوات عربي معالج نوفاتيكCOMIX 777 HDلشهر نوفمبر](https://masrysat.com/threads/61464/) — `2026-12-30`
-- [فلاشه STARSAT SR-250HD LAMBO-GX6605S-S17083](https://masrysat.com/threads/57880/) — `2026-12-30`
 - [وصل البرنامج الشامل لتحويل ملفات القنوات للصن بلص 2026 م](https://masrysat.com/threads/56651/) — `2026-12-30`
 - [اليكم فلاشة  faster 777 gx hd mini](https://masrysat.com/threads/43725/) — `2026-12-30`
 - [فلاشةSALIK_H1_MINI_ HD-GS21200DA](https://masrysat.com/threads/15548/) — `2026-12-30`
-- [فلاشهRoyalTech HSP07L1S2-C](https://masrysat.com/threads/58524/) — `2026-12-30`
-- [احدث ملف قنوات ترومان TM666 HD عربي وإنجليزي متحرك 2027](https://masrysat.com/threads/62070/) — `2026-12-30`
-- [666 GHOST-MP2_AVL1506TV_DSZ_V1.5](https://masrysat.com/threads/55622/) — `2026-12-30`
-- [DANASAT Q1 SPHE1506T-5815-V2.0](https://masrysat.com/threads/1344/) — `2026-12-30`
-- [( إصدار السنة الجدىدة*2027* 3.9.4.0 EasyJTAG CLASSIC V)](https://masrysat.com/threads/62133/) — `2026-12-30`
-- [لماذا لم نعد نفهم لغة أبنائنا؟](https://masrysat.com/threads/62134/) — `2026-12-30`
-- [ضرر التطفل .ضرر التطفل .](https://masrysat.com/threads/62135/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
