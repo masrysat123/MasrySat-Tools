@@ -40,6 +40,8 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ملف قنوات عربي انجليزي الغير موجود بها HW203- CH LIST بتاريخ 1-1-2027](https://masrysat.com/threads/62166/) — `2026-12-30`
+- [ملف قنوات عربي لما يقارب من 60 جهاز من أجهزة معالج GX 6605S بتاريخ 2026/11/15](https://masrysat.com/threads/61445/) — `2026-12-30`
 - [ملف قنوات عربي انجليزي ستارسات HW203 CH LIST بتاريخ 1-1-2027](https://masrysat.com/threads/62165/) — `2026-12-30`
 - [لودر شحن فلاشات أجهزه 2507L داكي والشكر موصول لصديقي المحترم مدحت أبو حنين وأسيل](https://masrysat.com/threads/4696/) — `2026-12-30`
 - [فلاشة +SKY LINE MINI HD 222 i رقــــــــــم البــــــــــــوردة MP1-AVL1506T-DSZ-V1.1 PCB](https://masrysat.com/threads/52477/) — `2026-12-30`
@@ -53,8 +55,6 @@
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Sony Star 999 XI 2027](https://masrysat.com/threads/62143/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Sony Star 999 V1 2027](https://masrysat.com/threads/62144/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Stars HD Mini أحدث 2027](https://masrysat.com/threads/62145/) — `2026-12-30`
-- [ملف قنوات متحرك عربي انجليزي لرسيفر Openbox 555 تحديث 2027](https://masrysat.com/threads/62146/) — `2026-12-30`
-- [ملف قنوات متحرك عربي انجليزي Kumax 999 الأسود فى برتقالى](https://masrysat.com/threads/62147/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
