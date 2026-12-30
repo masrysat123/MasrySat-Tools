@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [قراءة فى الفهم الخطأ](https://masrysat.com/threads/62136/) — `2026-12-30`
 - [ضرر التطفل .ضرر التطفل .](https://masrysat.com/threads/62135/) — `2026-12-30`
 - [لماذا لم نعد نفهم لغة أبنائنا؟](https://masrysat.com/threads/62134/) — `2026-12-30`
 - [redbox 5050 hd mini 2usb ali3510d-s18013 (180211)](https://masrysat.com/threads/3904/) — `2026-12-30`
@@ -54,7 +55,6 @@
 - [النوافل طريق المحبة .. النوافل طريق المحبة](https://masrysat.com/threads/62131/) — `2026-12-30`
 - [اتقوا الله وأصلحوا ذات بينكم](https://masrysat.com/threads/62132/) — `2026-12-30`
 - [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2026-12-30`
-- [فلاشه goldstar elsokary-mp2_avl1506tv_dsz_v1.5](https://masrysat.com/threads/52071/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
