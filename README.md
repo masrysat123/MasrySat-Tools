@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [فلاشة GRAND 777 HD MINI-MB3502TX_V1.4](https://masrysat.com/threads/50070/) — `2026-12-30`
 - [اتقوا الله وأصلحوا ذات بينكم](https://masrysat.com/threads/62132/) — `2026-12-30`
 - [النوافل طريق المحبة .. النوافل طريق المحبة](https://masrysat.com/threads/62131/) — `2026-12-30`
 - [اليكم احدث ملف قنوات قنوات عربى انجليزى متحرك MediaStar 2727 بتاريخ2026/1/8](https://masrysat.com/threads/57141/) — `2026-12-30`
@@ -55,7 +56,6 @@ MP1GX6605S-S-WJX_V1.1](https://masrysat.com/threads/51267/) — `2026-12-29`
 - [ملف قنوات معرب أجهزة VANELLA يونية 6 / 6 / 2026 م](https://masrysat.com/threads/59235/) — `2026-12-29`
 - [أحدث سوفت لسيناتور 9900 جولد LUK // V2](https://masrysat.com/threads/61128/) — `2026-12-29`
 - [(الي محترفي تعدىل وترتيب ملفات القنوات برامج مهمة لن تسئل بعد اليوم)](https://masrysat.com/threads/48925/) — `2026-12-29`
-- [حصرياً: أحدث ملف قنوات عربيTECNOSAT-TS 6معالج GX-6605s (وارد دولة الكويت) بتاريخ 21/11/2026](https://masrysat.com/threads/61582/) — `2026-12-29`
 <!-- MASRYSAT_RSS_END -->
 
 ---
