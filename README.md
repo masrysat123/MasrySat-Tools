@@ -40,6 +40,11 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [قناة AMMAN-TV على القمر Eutelsat 7WA @ 7°W](https://masrysat.com/threads/62137/) — `2026-12-30`
+- [ملف قنوات عربي معالج نوفاتيكGALAXY 777 HDلشهر نوفمبر](https://masrysat.com/threads/61465/) — `2026-12-30`
+- [ملف قنوات عربي لما يقارب من 60 جهاز من أجهزة معالج GX 6605S بتاريخ 2026/11/15](https://masrysat.com/threads/61445/) — `2026-12-30`
+- [ملف قنوات عربي معالج نوفاتيكCOMIX 777 HDلشهر نوفمبر](https://masrysat.com/threads/61464/) — `2026-12-30`
+- [فلاشه STARSAT SR-250HD LAMBO-GX6605S-S17083](https://masrysat.com/threads/57880/) — `2026-12-30`
 - [وصل البرنامج الشامل لتحويل ملفات القنوات للصن بلص 2026 م](https://masrysat.com/threads/56651/) — `2026-12-30`
 - [اليكم فلاشة  faster 777 gx hd mini](https://masrysat.com/threads/43725/) — `2026-12-30`
 - [فلاشةSALIK_H1_MINI_ HD-GS21200DA](https://masrysat.com/threads/15548/) — `2026-12-30`
@@ -50,11 +55,6 @@
 - [( إصدار السنة الجدىدة*2027* 3.9.4.0 EasyJTAG CLASSIC V)](https://masrysat.com/threads/62133/) — `2026-12-30`
 - [لماذا لم نعد نفهم لغة أبنائنا؟](https://masrysat.com/threads/62134/) — `2026-12-30`
 - [ضرر التطفل .ضرر التطفل .](https://masrysat.com/threads/62135/) — `2026-12-30`
-- [قراءة فى الفهم الخطأ](https://masrysat.com/threads/62136/) — `2026-12-30`
-- [redbox 5050 hd mini 2usb ali3510d-s18013 (180211)](https://masrysat.com/threads/3904/) — `2026-12-30`
-- [ملف قنوات ترومان TM 9090 MINI HD عربي وإنجليزي محدث 2027](https://masrysat.com/threads/62064/) — `2026-12-30`
-- [جميع سوفتات البطاقـة الذكيـة – تجميعه كاملة ومحدثة 4M - 8M واي فاي خارجي وداخلى بتاريخ 20 / 12 / 2025](https://masrysat.com/threads/56773/) — `2026-12-30`
-- [eMTeCH em-150-m29w160et rev 5.1](https://masrysat.com/threads/678/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
