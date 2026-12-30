@@ -40,6 +40,9 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [لماذا لم نعد نفهم لغة أبنائنا؟](https://masrysat.com/threads/62134/) — `2026-12-30`
+- [redbox 5050 hd mini 2usb ali3510d-s18013 (180211)](https://masrysat.com/threads/3904/) — `2026-12-30`
+- [ملف قنوات ترومان TM 9090 MINI HD عربي وإنجليزي محدث 2027](https://masrysat.com/threads/62064/) — `2026-12-30`
 - [( إصدار السنة الجدىدة*2027* 3.9.4.0 EasyJTAG CLASSIC V)](https://masrysat.com/threads/62133/) — `2026-12-30`
 - [جميع سوفتات البطاقـة الذكيـة – تجميعه كاملة ومحدثة 4M - 8M واي فاي خارجي وداخلى بتاريخ 20 / 12 / 2025](https://masrysat.com/threads/56773/) — `2026-12-30`
 - [eMTeCH em-150-m29w160et rev 5.1](https://masrysat.com/threads/678/) — `2026-12-30`
@@ -52,9 +55,6 @@
 - [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2026-12-30`
 - [فلاشه goldstar elsokary-mp2_avl1506tv_dsz_v1.5](https://masrysat.com/threads/52071/) — `2026-12-30`
 - [فلاشة GRAND 777 HD MINI-MB3502TX_V1.4](https://masrysat.com/threads/50070/) — `2026-12-30`
-- [اليكم احدث ملف قنوات قنوات عربى انجليزى متحرك MediaStar 2727 بتاريخ2026/1/8](https://masrysat.com/threads/57141/) — `2026-12-30`
-- [أقدم لكم سوفت لعلاج اللمبه الحمراء لاكثر من 90 رسيفر صيني وأنواعهم كالآتى ستار ماجيك 777 القديم ستار ماجيك 999 القديم شبرال 999 جاجور 222](https://masrysat.com/threads/6156/) — `2026-12-30`
-- [سوفت  تحويل لاجهزة 1506tv - 1506hv لاجهزة 4 ميجــــــا  واي فاي خارجـــــــــــي بشكل جديد مميز](https://masrysat.com/threads/56232/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
