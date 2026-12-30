@@ -40,6 +40,13 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [النوافل طريق المحبة .. النوافل طريق المحبة](https://masrysat.com/threads/62131/) — `2026-12-30`
+- [اليكم احدث ملف قنوات قنوات عربى انجليزى متحرك MediaStar 2727 بتاريخ2026/1/8](https://masrysat.com/threads/57141/) — `2026-12-30`
+- [أقدم لكم سوفت لعلاج اللمبه الحمراء لاكثر من 90 رسيفر صيني وأنواعهم كالآتى ستار ماجيك 777 القديم ستار ماجيك 999 القديم شبرال 999 جاجور 222](https://masrysat.com/threads/6156/) — `2026-12-30`
+- [سوفت  تحويل لاجهزة 1506tv - 1506hv لاجهزة 4 ميجــــــا  واي فاي خارجـــــــــــي بشكل جديد مميز](https://masrysat.com/threads/56232/) — `2026-12-30`
+- [أحدث ملف قنوات هيوماكس C1 نايل سات مع سهيل سات لشهر أكتوبر 2026](https://masrysat.com/threads/61132/) — `2026-12-30`
+- [أحدث ملفات قنوات عربي متحرك HERSHmAN 8888 بتاريخ 2026/11/20](https://masrysat.com/threads/61555/) — `2026-12-30`
+- [احدث ملفات قنوات عربي اسلامي prefix 8000 الكبير الفضى المزودة بفلاشة امامية بحجم 448 بتاريخ 6/10/2025](https://masrysat.com/threads/55446/) — `2026-12-29`
 - [حدث ملف قنوات ‎Prifix 7000 usb prefix 8000‎ الكبير الفضى بتاريخ 2026/11/15](https://masrysat.com/threads/61498/) — `2026-12-29`
 - [ملف قنوات متحرك عربي انجليزي 50 قمر GX6605 Database 2027/1/1](https://masrysat.com/threads/62129/) — `2026-12-29`
 - [فلاشة QMAX MST 999 H1 MINI PLUS سالك رقم البوردة
@@ -49,13 +56,6 @@ MP1GX6605S-S-WJX_V1.1](https://masrysat.com/threads/51267/) — `2026-12-29`
 - [(الي محترفي تعدىل وترتيب ملفات القنوات برامج مهمة لن تسئل بعد اليوم)](https://masrysat.com/threads/48925/) — `2026-12-29`
 - [حصرياً: أحدث ملف قنوات عربيTECNOSAT-TS 6معالج GX-6605s (وارد دولة الكويت) بتاريخ 21/11/2026](https://masrysat.com/threads/61582/) — `2026-12-29`
 - [فلاشة star net 999 minimb3502d_v1.1 الاسود](https://masrysat.com/threads/5396/) — `2026-12-29`
-- [رجاء تحويل لهذا الجهاز](https://masrysat.com/threads/62130/) — `2026-12-29`
-- [فلاشة PANORAMA. H2MINI-MBSP1506CM01-DSZ-V1.2.PCB](https://masrysat.com/threads/55649/) — `2026-12-29`
-- [فلاشة STAR GOLD SG-2010 HD     HMS050S0-B](https://masrysat.com/threads/56834/) — `2026-12-29`
-- [7stars 8888 combo mini hd](https://masrysat.com/threads/7435/) — `2026-12-29`
-- [فلاشة truman hd x3 mini hd m3510a-s14057البنى وتحويله ستار سات](https://masrysat.com/threads/5882/) — `2026-12-29`
-- [KING STAR-999V5 HSP06T1SO-A 20170519V6](https://masrysat.com/threads/2817/) — `2026-12-29`
-- [ملف قنوات عربي Truman_ HD - 1_ MINI يونية 2026/6/6 م](https://masrysat.com/threads/59258/) — `2026-12-29`
 <!-- MASRYSAT_RSS_END -->
 
 ---
