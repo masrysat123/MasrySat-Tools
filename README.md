@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ملف قنوات متحرك عربي انجليزي Kumax 999 الأسود فى برتقالى](https://masrysat.com/threads/62147/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Openbox 555 تحديث 2027](https://masrysat.com/threads/62146/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Stars HD Mini أحدث 2027](https://masrysat.com/threads/62145/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Sony Star 999 V1 2027](https://masrysat.com/threads/62144/) — `2026-12-30`
@@ -54,7 +55,6 @@
 - [فلاشة مسحوبة سيناتور 9900 كومبو واى لاى داخلى](https://masrysat.com/threads/45247/) — `2026-12-30`
 - [اليكم فلاشه MATRIX 999 HD V4](https://masrysat.com/threads/2923/) — `2026-12-30`
 - [فلاشة   NOVA N400           MP1-AVL1506T-DSZ-V6.2](https://masrysat.com/threads/49790/) — `2026-12-30`
-- [أحدث ملف قنوات عربي لأجهزة الهيوماكس القديم بتاريخ 15 / 11 / 2026](https://masrysat.com/threads/61473/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
