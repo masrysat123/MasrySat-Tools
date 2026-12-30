@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ملف قنوات متحرك عربي انجليزي لرسيفر Blue Star 9900 أحدث 2027](https://masrysat.com/threads/62139/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي Micromax MM-2070 Mini HD 2027](https://masrysat.com/threads/62138/) — `2026-12-30`
 - [قناة AMMAN-TV على القمر Eutelsat 7WA @ 7°W](https://masrysat.com/threads/62137/) — `2026-12-30`
 - [فلاشه senator  9900 كومبو](https://masrysat.com/threads/5119/) — `2026-12-30`
@@ -54,7 +55,6 @@
 - [ملف قنوات عربي معالج نوفاتيكCOMIX 777 HDلشهر نوفمبر](https://masrysat.com/threads/61464/) — `2026-12-30`
 - [وصل البرنامج الشامل لتحويل ملفات القنوات للصن بلص 2026 م](https://masrysat.com/threads/56651/) — `2026-12-30`
 - [اليكم فلاشة  faster 777 gx hd mini](https://masrysat.com/threads/43725/) — `2026-12-30`
-- [فلاشةSALIK_H1_MINI_ HD-GS21200DA](https://masrysat.com/threads/15548/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
