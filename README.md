@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ملف قنوات متحرك عربي انجليزي باور ستار 111 الأحمر تحديث 2027](https://masrysat.com/threads/62151/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Star 1 S550 تحديث 2027](https://masrysat.com/threads/62150/) — `2026-12-30`
 - [ملف قنوات متحرك SkyLine Mini HD-111 محول ستار سات 2060](https://masrysat.com/threads/62149/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر SkyLine 111 تحديث 2027](https://masrysat.com/threads/62148/) — `2026-12-30`
@@ -54,7 +55,6 @@
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Blue Star 9900 أحدث 2027](https://masrysat.com/threads/62139/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي Micromax MM-2070 Mini HD 2027](https://masrysat.com/threads/62138/) — `2026-12-30`
 - [قناة AMMAN-TV على القمر Eutelsat 7WA @ 7°W](https://masrysat.com/threads/62137/) — `2026-12-30`
-- [فلاشه senator  9900 كومبو](https://masrysat.com/threads/5119/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
