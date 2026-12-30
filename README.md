@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ملف قنوات متحرك عربي انجليزي لرسيفر Star Magic 555 لعام 2027](https://masrysat.com/threads/62141/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Blue Star 111 أحدث 2027](https://masrysat.com/threads/62140/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Blue Star 9900 أحدث 2027](https://masrysat.com/threads/62139/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي Micromax MM-2070 Mini HD 2027](https://masrysat.com/threads/62138/) — `2026-12-30`
@@ -54,7 +55,6 @@
 - [ملف قنوات عربي معالج نوفاتيكGALAXY 777 HDلشهر نوفمبر](https://masrysat.com/threads/61465/) — `2026-12-30`
 - [ملف قنوات عربي لما يقارب من 60 جهاز من أجهزة معالج GX 6605S بتاريخ 2026/11/15](https://masrysat.com/threads/61445/) — `2026-12-30`
 - [ملف قنوات عربي معالج نوفاتيكCOMIX 777 HDلشهر نوفمبر](https://masrysat.com/threads/61464/) — `2026-12-30`
-- [وصل البرنامج الشامل لتحويل ملفات القنوات للصن بلص 2026 م](https://masrysat.com/threads/56651/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
