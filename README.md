@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ملف قنوات ستارسات Starsat SR-400HD Pro عربي انجليزي 2027](https://masrysat.com/threads/62173/) — `2026-12-30`
 - [ملف قنوات ستارسات Starsat SR-300HD Pro عربي انجليزي 2027](https://masrysat.com/threads/62172/) — `2026-12-30`
 - [ملف قنوات ستارسات Starsat SR-2090HD Pro عربي انجليزي 2027](https://masrysat.com/threads/62171/) — `2026-12-30`
 - [ملف قنوات ستارسات Starsat SR-5050HD عربي انجليزي بتاريخ 2027](https://masrysat.com/threads/62170/) — `2026-12-30`
@@ -54,7 +55,6 @@
 - [نقدم لكم فلاشه ROYAL TECH X5--ZB-SPEH1512-1-V2.2](https://masrysat.com/threads/3856/) — `2026-12-30`
 - [قناة AMMAN-TV على القمر Eutelsat 7WA @ 7°W](https://masrysat.com/threads/62137/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي Micromax MM-2070 Mini HD 2027](https://masrysat.com/threads/62138/) — `2026-12-30`
-- [ملف قنوات متحرك عربي انجليزي لرسيفر Blue Star 9900 أحدث 2027](https://masrysat.com/threads/62139/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
