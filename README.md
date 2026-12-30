@@ -40,6 +40,8 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ملف قنوات متحرك عربي انجليزي Star Net 777 الأسود الكبير2027](https://masrysat.com/threads/62157/) — `2026-12-30`
+- [فلاشة BLUE TECH 9900-MP1-AVL1506T-DSZ-V6.4](https://masrysat.com/threads/47598/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي 7Star HD Mini 2015 تحديث 2027](https://masrysat.com/threads/62156/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي Redbox RX 20 البرتقالى 2027](https://masrysat.com/threads/62155/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي Redbox RX HD 6000 الأحمر 2027](https://masrysat.com/threads/62154/) — `2026-12-30`
@@ -53,8 +55,6 @@
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Openbox 555 تحديث 2027](https://masrysat.com/threads/62146/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Stars HD Mini أحدث 2027](https://masrysat.com/threads/62145/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Sony Star 999 V1 2027](https://masrysat.com/threads/62144/) — `2026-12-30`
-- [ملف قنوات متحرك عربي انجليزي لرسيفر Sony Star 999 XI 2027](https://masrysat.com/threads/62143/) — `2026-12-30`
-- [ملف قنوات متحرك عربي انجليزي لرسيفر Top Line 1000 أحدث 2027](https://masrysat.com/threads/62142/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
