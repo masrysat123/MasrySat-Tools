@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ملف قنوات متحرك عربي انجليزي Starsat SR-2080 HD Hyper 2027](https://masrysat.com/threads/62163/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي Starsat SR-2060 HD تحديث 2027](https://masrysat.com/threads/62162/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي Starsat SR-A100 HD تحديث 2027](https://masrysat.com/threads/62161/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر بريفكس 7500 HD 2027](https://masrysat.com/threads/62160/) — `2026-12-30`
@@ -54,7 +55,6 @@
 - [ملف قنوات متحرك عربي انجليزي باور ستار 7700 الأسود الكبير](https://masrysat.com/threads/62152/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي باور ستار 111 الأحمر تحديث 2027](https://masrysat.com/threads/62151/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Star 1 S550 تحديث 2027](https://masrysat.com/threads/62150/) — `2026-12-30`
-- [ملف قنوات متحرك SkyLine Mini HD-111 محول ستار سات 2060](https://masrysat.com/threads/62149/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
