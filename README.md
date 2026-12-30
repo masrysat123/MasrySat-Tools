@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ملف قنوات متحرك عربي انجليزي لرسيفر Sony Star 999 XI 2027](https://masrysat.com/threads/62143/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Top Line 1000 أحدث 2027](https://masrysat.com/threads/62142/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Star Magic 555 لعام 2027](https://masrysat.com/threads/62141/) — `2026-12-30`
 - [ملف قنوات متحرك عربي انجليزي لرسيفر Blue Star 111 أحدث 2027](https://masrysat.com/threads/62140/) — `2026-12-30`
@@ -54,7 +55,6 @@
 - [فلاشه STARSAT SR-250HD LAMBO-GX6605S-S17083](https://masrysat.com/threads/57880/) — `2026-12-30`
 - [Xvrداهوا بيشغل ٤كاميرات فقط](https://masrysat.com/threads/12423/) — `2026-12-30`
 - [ملف قنوات عربي معالج نوفاتيكGALAXY 777 HDلشهر نوفمبر](https://masrysat.com/threads/61465/) — `2026-12-30`
-- [ملف قنوات عربي لما يقارب من 60 جهاز من أجهزة معالج GX 6605S بتاريخ 2026/11/15](https://masrysat.com/threads/61445/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
