@@ -40,10 +40,13 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [برنامج MONTAGE STUDIO PRO لتعريب وترتيب وتصنيف ملفات قنوات معالجات مونتاج (Montage) تطوير وبرمجة: م/ مصطفى جمال](https://masrysat.com/threads/62184/) — `2026-12-31`
+- [ملف قنوات عربي انجليزي ستارسات HW203 CH LIST بتاريخ 1-1-2027](https://masrysat.com/threads/62165/) — `2026-12-31`
+- [أحدث ملف قنوات جهاز ترومان micro بكل التحديثات الجديده بتاريخ 1-1-2027](https://masrysat.com/threads/62181/) — `2026-12-31`
+- [ملف قنوات برفيكس وكامكس اوبشن مربعاتGx6605_Gx6605s 1-1-2027](https://masrysat.com/threads/62182/) — `2026-12-31`
 - [أحدث ملف قنوات عربي لترومان (333 / 666 / 777 / 888 / 999) معالج C بتاريخ 2027/1/1](https://masrysat.com/threads/62183/) — `2026-12-31`
 - [+EUROSTAR ES9300 GOLD PCB-3328+AV2026i](https://masrysat.com/threads/1802/) — `2026-12-31`
 - [ASTRA.2021U MINI HD-MB3502KX_V1.2](https://masrysat.com/threads/14178/) — `2026-12-31`
-- [ملف قنوات برفيكس وكامكس اوبشن مربعاتGx6605_Gx6605s 1-1-2027](https://masrysat.com/threads/62182/) — `2026-12-31`
 - [فلاشة4MAX.111 HD MINI-MP1_AVL1506HVDSZ_V2.0 الاصفر](https://masrysat.com/threads/15759/) — `2026-12-31`
 - [فلاشة TURBO 888-MP1-AVL1506T-DSZ-V5.0](https://masrysat.com/threads/46652/) — `2026-12-31`
 - [فلاشه 4MAN999 premium-MP2-AVL2507-DSZ-V2.4](https://masrysat.com/threads/49045/) — `2026-12-31`
@@ -52,9 +55,6 @@
 - [أحدث ملف قنوات عربى متحرك PANORAMA H2 MINIصن بلص بتاريخ2026/10/2](https://masrysat.com/threads/60865/) — `2026-12-31`
 - [فلاشة black star b1 رقم البوردة hsp06h1s2_d](https://masrysat.com/threads/52077/) — `2026-12-31`
 - [احدث ملف قنوات عـربـي وإنجليزيAstra 10300 G HD Miniبتاريـخ 1-12-2026](https://masrysat.com/threads/61705/) — `2026-12-31`
-- [فلاشةNOVA 1000 PRO HD MINI بدون بلص بوردة MP2_AVL2507_DSZ_V2.4](https://masrysat.com/threads/55041/) — `2026-12-31`
-- [أحدث ملفات قنوات عربي متحرك HERSHmAN 9999 بتاريخ 2026/11/20](https://masrysat.com/threads/61556/) — `2026-12-31`
-- [فلاشه oscar x4 رقم البوردة yxt-1506-5815m-mini2-v1.2](https://masrysat.com/threads/53780/) — `2026-12-31`
 <!-- MASRYSAT_RSS_END -->
 
 ---
