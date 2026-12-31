@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [احدث ملف قنوات عربي فيجا وفانتوم بلص 2027/1/1](https://masrysat.com/threads/62185/) — `2026-12-31`
 - [برنامج MONTAGE STUDIO PRO لتعريب وترتيب وتصنيف ملفات قنوات معالجات مونتاج (Montage) تطوير وبرمجة: م/ مصطفى جمال](https://masrysat.com/threads/62184/) — `2026-12-31`
 - [ملف قنوات عربي انجليزي ستارسات HW203 CH LIST بتاريخ 1-1-2027](https://masrysat.com/threads/62165/) — `2026-12-31`
 - [أحدث ملف قنوات جهاز ترومان micro بكل التحديثات الجديده بتاريخ 1-1-2027](https://masrysat.com/threads/62181/) — `2026-12-31`
@@ -54,7 +55,6 @@
 - [SKY LINE HD-555GX6605_S02_V1.50_20160111](https://masrysat.com/threads/4928/) — `2026-12-31`
 - [أحدث ملف قنوات عربى متحرك PANORAMA H2 MINIصن بلص بتاريخ2026/10/2](https://masrysat.com/threads/60865/) — `2026-12-31`
 - [فلاشة black star b1 رقم البوردة hsp06h1s2_d](https://masrysat.com/threads/52077/) — `2026-12-31`
-- [احدث ملف قنوات عـربـي وإنجليزيAstra 10300 G HD Miniبتاريـخ 1-12-2026](https://masrysat.com/threads/61705/) — `2026-12-31`
 <!-- MASRYSAT_RSS_END -->
 
 ---
