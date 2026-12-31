@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ظهرت قناة Mix Bel Araby على القمر Nilesat 201 @ 7°W](https://masrysat.com/threads/62187/) — `2026-12-31`
+- [حصريا عند iNiTVsat تحويل معظم اجهزة مونتاج والشهيره ب k0s و k5s إكوصونيك و سامفيزيون و ماتريكس v5 وستارلايف واسترا 8900 وغيرهم الى سوفت 2026](https://masrysat.com/threads/58123/) — `2026-12-31`
+- [PROMAX FITNESS X19 معالج صن بلص](https://masrysat.com/threads/3506/) — `2026-12-31`
+- [فلاشة STAR SATSR 300HD PRO-GX6605S-S17022181126](https://masrysat.com/threads/58074/) — `2026-12-31`
+- [فلاشه spider new mp1-avl1506t-dsz-v1.1.pcb](https://masrysat.com/threads/5167/) — `2026-12-31`
+- [فلاشه spider new -mp6_avl1506t_dsz_v1.2 الأحمر](https://masrysat.com/threads/5149/) — `2026-12-31`
+- [ملف قنوات برفيكس وكامكس اوبشن مربعاتGx6605_Gx6605s 1-1-2027](https://masrysat.com/threads/62182/) — `2026-12-31`
+- [أحدث ملف قنوات عربي لترومان (333 / 666 / 777 / 888 / 999) معالج C بتاريخ 2027/1/1](https://masrysat.com/threads/62183/) — `2026-12-31`
+- [احدث ملف قنوات عربي فيجا وفانتوم بلص 2027/1/1](https://masrysat.com/threads/62185/) — `2026-12-31`
+- [تحويل المعالج  GX 6605H FOREVER SE TO ICONE_DUO-V1.33 🔥](https://masrysat.com/threads/61215/) — `2026-12-31`
+- [فلاشة star net classico q1رقم البورده mb9601h-v1.6](https://masrysat.com/threads/50644/) — `2026-12-31`
 - [فلاشة MATRIX ASH Y11 Bluetooth-MP1-AVL1506T-DSZ-V6.4](https://masrysat.com/threads/41163/) — `2026-12-31`
 - [أقم الصلاة — تطبيق إسلامي مجاني بدون إنترنت: مواقيت وأذان وقرآن كامل (أندرويد)](https://masrysat.com/threads/62186/) — `2026-12-31`
 - [أحدث ملف قنوات عربى متحرك TAMER 888 4Gصن بلص بتاريخ2026/10/2](https://masrysat.com/threads/60864/) — `2026-12-31`
-- [أحدث ملف قنوات عربي لترومان (333 / 666 / 777 / 888 / 999) معالج C بتاريخ 2027/1/1](https://masrysat.com/threads/62183/) — `2026-12-31`
-- [احدث ملف قنوات عربي فيجا وفانتوم بلص 2027/1/1](https://masrysat.com/threads/62185/) — `2026-12-31`
 - [برنامج MONTAGE STUDIO PRO لتعريب وترتيب وتصنيف ملفات قنوات معالجات مونتاج (Montage) تطوير وبرمجة: م/ مصطفى جمال](https://masrysat.com/threads/62184/) — `2026-12-31`
-- [فلاشه CEMEX 2025-MP1-1506TV-DSZ-V3.2](https://masrysat.com/threads/9734/) — `2026-12-31`
-- [ملف قنوات عربي انجليزي ستارسات HW203 CH LIST بتاريخ 1-1-2027](https://masrysat.com/threads/62165/) — `2026-12-31`
-- [أحدث ملف قنوات جهاز ترومان micro بكل التحديثات الجديده بتاريخ 1-1-2027](https://masrysat.com/threads/62181/) — `2026-12-31`
-- [ملف قنوات برفيكس وكامكس اوبشن مربعاتGx6605_Gx6605s 1-1-2027](https://masrysat.com/threads/62182/) — `2026-12-31`
-- [+EUROSTAR ES9300 GOLD PCB-3328+AV2026i](https://masrysat.com/threads/1802/) — `2026-12-31`
-- [ASTRA.2021U MINI HD-MB3502KX_V1.2](https://masrysat.com/threads/14178/) — `2026-12-31`
-- [فلاشة4MAX.111 HD MINI-MP1_AVL1506HVDSZ_V2.0 الاصفر](https://masrysat.com/threads/15759/) — `2026-12-31`
-- [فلاشة TURBO 888-MP1-AVL1506T-DSZ-V5.0](https://masrysat.com/threads/46652/) — `2026-12-31`
-- [فلاشه 4MAN999 premium-MP2-AVL2507-DSZ-V2.4](https://masrysat.com/threads/49045/) — `2026-12-31`
 <!-- MASRYSAT_RSS_END -->
 
 ---
