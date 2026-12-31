@@ -40,6 +40,8 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ظهرت قناة 5World على القمر Nilesat 201@ 7°W](https://masrysat.com/threads/62188/) — `2026-12-31`
+- [فلاشه TRAIN 777 MP2-AVL1506TV-DSZ-V2.2](https://masrysat.com/threads/6805/) — `2026-12-31`
 - [ظهرت قناة Mix Bel Araby على القمر Nilesat 201 @ 7°W](https://masrysat.com/threads/62187/) — `2026-12-31`
 - [حصريا عند iNiTVsat تحويل معظم اجهزة مونتاج والشهيره ب k0s و k5s إكوصونيك و سامفيزيون و ماتريكس v5 وستارلايف واسترا 8900 وغيرهم الى سوفت 2026](https://masrysat.com/threads/58123/) — `2026-12-31`
 - [PROMAX FITNESS X19 معالج صن بلص](https://masrysat.com/threads/3506/) — `2026-12-31`
@@ -53,8 +55,6 @@
 - [فلاشة star net classico q1رقم البورده mb9601h-v1.6](https://masrysat.com/threads/50644/) — `2026-12-31`
 - [فلاشة MATRIX ASH Y11 Bluetooth-MP1-AVL1506T-DSZ-V6.4](https://masrysat.com/threads/41163/) — `2026-12-31`
 - [أقم الصلاة — تطبيق إسلامي مجاني بدون إنترنت: مواقيت وأذان وقرآن كامل (أندرويد)](https://masrysat.com/threads/62186/) — `2026-12-31`
-- [أحدث ملف قنوات عربى متحرك TAMER 888 4Gصن بلص بتاريخ2026/10/2](https://masrysat.com/threads/60864/) — `2026-12-31`
-- [برنامج MONTAGE STUDIO PRO لتعريب وترتيب وتصنيف ملفات قنوات معالجات مونتاج (Montage) تطوير وبرمجة: م/ مصطفى جمال](https://masrysat.com/threads/62184/) — `2026-12-31`
 <!-- MASRYSAT_RSS_END -->
 
 ---
