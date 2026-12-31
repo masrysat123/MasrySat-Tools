@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [أحدث ملف قنوات جهاز ترومان micro بكل التحديثات الجديده بتاريخ 1-1-2027](https://masrysat.com/threads/62181/) — `2026-12-31`
+- [فلاشة ASTRA 10400G HD MINI  GX6605S_HDMIBOX_V1.4_20160520 بريموت تايمر](https://masrysat.com/threads/57253/) — `2026-12-31`
+- [FUJISTAR MINI HD-888 MB3505L-V1.1](https://masrysat.com/threads/59743/) — `2026-12-31`
+- [برامج GX6605H-Erazer & GX6605H-USB DOWNLOADER](https://masrysat.com/threads/49413/) — `2026-12-31`
+- [ظهرت قناة AL24 NEWS HD على القمر Hotbird 13G @ 13°E](https://masrysat.com/threads/62175/) — `2026-12-31`
+- [فَصْلٌ هَلْ قَوْلُهُ عَلَيْكُمْ أَنْفُسَكُمْ يَقْتَضِي تَرْكَ الْأَمْرِ بِالْمَعْرُوفِ](https://masrysat.com/threads/62176/) — `2026-12-31`
+- [شرح حديث: من جهز غازيا في سبيل الله فقد غزا](https://masrysat.com/threads/62177/) — `2026-12-31`
+- [شرح حديث ابن عباس: أن امرأة رفعت صبيا لرسول الله صلى الله عليه وسلم فقالت: ألهذا حج؟](https://masrysat.com/threads/62178/) — `2026-12-31`
+- [حديث: لينتهين أقوام عن ودعهم الجمعات](https://masrysat.com/threads/62179/) — `2026-12-31`
+- [ظهور قنوات «صبحة دراما» و«صبحة أفلام» على النايل سات](https://masrysat.com/threads/62180/) — `2026-12-31`
+- [تحديث جديد لجهازSTARNET GOLD شهر يوليو2026](https://masrysat.com/threads/59952/) — `2026-12-31`
+- [فلاشه GAZAL2021 -MP2-AVL1506TV-DSZ-V1.5](https://masrysat.com/threads/49222/) — `2026-12-31`
+- [فلاشة icom12رقــــــــــم البــــــــــــوردة mp1-avl1506t-dsz-v1.1 pcb](https://masrysat.com/threads/50884/) — `2026-12-31`
 - [اليكم احلى تحويل لجهاز STAR TRACK SRT 5500HD SUPER-HSP06F1S0-BV5 وارد الخارج](https://masrysat.com/threads/12655/) — `2026-12-31`
 - [برنامج لتعديل وتعريب ملف القنوات لريسيفر بى اوت كيو](https://masrysat.com/threads/52038/) — `2026-12-31`
-- [KINGSTAR KS2 SMART+ 3usb-sunplus 1512](https://masrysat.com/threads/53673/) — `2026-12-31`
-- [ملف قنوات عربي سبيدر StarSat SR-200HD Extreme 4K-10-12-2026](https://masrysat.com/threads/61804/) — `2026-12-31`
-- [فلاشة رسيفر ONE SHOT S6 PLUS MP1_SMD06HV_DSZ_V1.1](https://masrysat.com/threads/61673/) — `2026-12-31`
-- [ملف قنوات يدوى للرسيفر العنيد RONY 1000 MINI HD معالج HSB036-6001-01(C)](https://masrysat.com/threads/62174/) — `2026-12-31`
-- [TIGER AG 888 Q3 MINI MP1_AVL1506T_DSZ_V1.1.PCB](https://masrysat.com/threads/6650/) — `2026-12-31`
-- [فلاشه 4MAN 999 MP2-AVL1506TV-DSZ-V2.2](https://masrysat.com/threads/2042/) — `2026-12-31`
-- [STARGOLD SG-6999- MINI-SN018CA](https://masrysat.com/threads/52574/) — `2026-12-31`
-- [اليكم فلاشه MRX555 MP2-AVL1506TV-DSZ-V2.2](https://masrysat.com/threads/2961/) — `2026-12-31`
-- [ملف قنوات صن بلص داكي عربي وإنجليزي 22/12/2026 ل](https://masrysat.com/threads/61982/) — `2026-12-31`
-- [سوفت تورمان TRUMAN TM-K لمعالج 1506HV فلاشة 4 ميجا واي فاي](https://masrysat.com/threads/61635/) — `2026-12-31`
-- [ظهور قنوات «صبحة دراما» و«صبحة أفلام» على النايل سات](https://masrysat.com/threads/62180/) — `2026-12-31`
-- [سوفت وير روتر ZTE - قسم الراوترات: موديل ZXHN H168N لشركة](https://masrysat.com/threads/49097/) — `2026-12-31`
-- [حديث: لينتهين أقوام عن ودعهم الجمعات](https://masrysat.com/threads/62179/) — `2026-12-31`
 <!-- MASRYSAT_RSS_END -->
 
 ---
