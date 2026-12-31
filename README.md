@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [شرح حديث: من جهز غازيا في سبيل الله فقد غزا](https://masrysat.com/threads/62177/) — `2026-12-31`
 - [فَصْلٌ هَلْ قَوْلُهُ عَلَيْكُمْ أَنْفُسَكُمْ يَقْتَضِي تَرْكَ الْأَمْرِ بِالْمَعْرُوفِ](https://masrysat.com/threads/62176/) — `2026-12-31`
 - [تحويلات أجهزة معالج مونتاج MONTAG لأجهزة الغوسات GOSAT](https://masrysat.com/threads/58925/) — `2026-12-31`
 - [احدث ملف قنوات عربى 10000 G Ace HD Mini بتاريخ 2026/11/15](https://masrysat.com/threads/61454/) — `2026-12-31`
@@ -54,7 +55,6 @@
 - [ملف قنوات ستارسات Starsat SR-2090HD Pro عربي انجليزي 2027](https://masrysat.com/threads/62171/) — `2026-12-31`
 - [فلاشة تحويل MP1_AVL1506T_DSZ_V5.5 لحل مشكلة your device is invalid](https://masrysat.com/threads/49533/) — `2026-12-31`
 - [تحويل ريسيفر SAMSON_S-II HD_premium بوردة رقم  HCS80010S0-B-V1   إلي MEDIA-X ليقبل ملف 90 % مونتاج بريموت تايمر](https://masrysat.com/threads/49702/) — `2026-12-30`
-- [لودر لتحويل و شحن الفلاشة للمعالج مونتاج](https://masrysat.com/threads/42170/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
