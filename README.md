@@ -40,6 +40,8 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ظهور قنوات «صبحة دراما» و«صبحة أفلام» على النايل سات](https://masrysat.com/threads/62180/) — `2026-12-31`
+- [سوفت وير روتر ZTE - قسم الراوترات: موديل ZXHN H168N لشركة](https://masrysat.com/threads/49097/) — `2026-12-31`
 - [حديث: لينتهين أقوام عن ودعهم الجمعات](https://masrysat.com/threads/62179/) — `2026-12-31`
 - [شرح حديث ابن عباس: أن امرأة رفعت صبيا لرسول الله صلى الله عليه وسلم فقالت: ألهذا حج؟](https://masrysat.com/threads/62178/) — `2026-12-31`
 - [شرح حديث: من جهز غازيا في سبيل الله فقد غزا](https://masrysat.com/threads/62177/) — `2026-12-31`
@@ -53,8 +55,6 @@
 - [اقدم لكم مكتبة تحويلات لاجهزة معالج صن بلص 1506T- 4M](https://masrysat.com/threads/4900/) — `2026-12-31`
 - [FREE MAX MINI HD 2USB MB3502AX-V2.4-2020-03-19](https://masrysat.com/threads/2041/) — `2026-12-31`
 - [ملفات قنوات Qmax H2 XRD PLUS ثابت ومتحرك 2027 عربي وإنجليزي](https://masrysat.com/threads/62086/) — `2026-12-31`
-- [ملف قنوات يدوى للرسيفر العنيد RONY 1000 MINI HD معالج HSB036-6001-01(C)](https://masrysat.com/threads/62174/) — `2026-12-31`
-- [ملف قنوات ستارسات Starsat SR-2090HD Pro عربي انجليزي 2027](https://masrysat.com/threads/62171/) — `2026-12-31`
 <!-- MASRYSAT_RSS_END -->
 
 ---
