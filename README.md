@@ -40,6 +40,8 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ظهرت قناة AL24 NEWS HD على القمر Hotbird 13G @ 13°E](https://masrysat.com/threads/62175/) — `2026-12-31`
+- [ملف قنوات ستارسات Starsat SR-2090HD Pro عربي انجليزي 2027](https://masrysat.com/threads/62171/) — `2026-12-30`
 - [تحويل ريسيفر SAMSON_S-II HD_premium بوردة رقم  HCS80010S0-B-V1   إلي MEDIA-X ليقبل ملف 90 % مونتاج بريموت تايمر](https://masrysat.com/threads/49702/) — `2026-12-30`
 - [لودر لتحويل و شحن الفلاشة للمعالج مونتاج](https://masrysat.com/threads/42170/) — `2026-12-30`
 - [تحويل POWERPASS_PP-4010_MINI_HD ( معالج مونتاج ) الي MEDIA-X يعمل بريموت تايمر و ملفات قنوات صن بلص داكي](https://masrysat.com/threads/43102/) — `2026-12-30`
@@ -53,8 +55,6 @@
 - [ملف قنوات عربي انجليزي الغير موجود بها HW203- CH LIST بتاريخ 1-1-2027](https://masrysat.com/threads/62166/) — `2026-12-30`
 - [ملف قنوات ستارسات Starsat SR-5070HD عربي انجليزي بتاريخ 2027](https://masrysat.com/threads/62167/) — `2026-12-30`
 - [ملف قنوات ستارسات Starsat SR-440HD عربي انجليزي لعام 2027](https://masrysat.com/threads/62168/) — `2026-12-30`
-- [ملف قنوات ستارسات Starsat SR-250HD Lambo عربي انجليزي 2027](https://masrysat.com/threads/62169/) — `2026-12-30`
-- [فلاشه TIGER AG V1-HSP06HiS2-D 20211126](https://masrysat.com/threads/17801/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
