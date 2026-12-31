@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [فَصْلٌ هَلْ قَوْلُهُ عَلَيْكُمْ أَنْفُسَكُمْ يَقْتَضِي تَرْكَ الْأَمْرِ بِالْمَعْرُوفِ](https://masrysat.com/threads/62176/) — `2026-12-31`
+- [تحويلات أجهزة معالج مونتاج MONTAG لأجهزة الغوسات GOSAT](https://masrysat.com/threads/58925/) — `2026-12-31`
+- [احدث ملف قنوات عربى 10000 G Ace HD Mini بتاريخ 2026/11/15](https://masrysat.com/threads/61454/) — `2026-12-31`
+- [(احدث سوفتوير2026-12-26= ONE_SHOT_G5W (V3.40))](https://masrysat.com/threads/62098/) — `2026-12-31`
+- [ظهرت قناة AL24 NEWS HD على القمر Hotbird 13G @ 13°E](https://masrysat.com/threads/62175/) — `2026-12-31`
+- [فلاشة رسيفر ONE SHOT S6 PLUS MP1_SMD06HV_DSZ_V1.1](https://masrysat.com/threads/61673/) — `2026-12-31`
 - [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2026-12-31`
+- [اقدم لكم مكتبة تحويلات لاجهزة معالج صن بلص 1506T- 4M](https://masrysat.com/threads/4900/) — `2026-12-31`
+- [FREE MAX MINI HD 2USB MB3502AX-V2.4-2020-03-19](https://masrysat.com/threads/2041/) — `2026-12-31`
 - [ملفات قنوات Qmax H2 XRD PLUS ثابت ومتحرك 2027 عربي وإنجليزي](https://masrysat.com/threads/62086/) — `2026-12-31`
 - [ملف قنوات يدوى للرسيفر العنيد RONY 1000 MINI HD معالج HSB036-6001-01(C)](https://masrysat.com/threads/62174/) — `2026-12-31`
 - [ملف قنوات ستارسات Starsat SR-2090HD Pro عربي انجليزي 2027](https://masrysat.com/threads/62171/) — `2026-12-31`
-- [ظهرت قناة AL24 NEWS HD على القمر Hotbird 13G @ 13°E](https://masrysat.com/threads/62175/) — `2026-12-31`
 - [فلاشة تحويل MP1_AVL1506T_DSZ_V5.5 لحل مشكلة your device is invalid](https://masrysat.com/threads/49533/) — `2026-12-31`
 - [تحويل ريسيفر SAMSON_S-II HD_premium بوردة رقم  HCS80010S0-B-V1   إلي MEDIA-X ليقبل ملف 90 % مونتاج بريموت تايمر](https://masrysat.com/threads/49702/) — `2026-12-30`
 - [لودر لتحويل و شحن الفلاشة للمعالج مونتاج](https://masrysat.com/threads/42170/) — `2026-12-30`
-- [تحويل POWERPASS_PP-4010_MINI_HD ( معالج مونتاج ) الي MEDIA-X يعمل بريموت تايمر و ملفات قنوات صن بلص داكي](https://masrysat.com/threads/43102/) — `2026-12-30`
-- [فلاشة 7star 777 pro MP1_1506TV_DSZ_V3.2](https://masrysat.com/threads/9748/) — `2026-12-30`
-- [حل مشكلة ريسيفر TOKYOSAT TS-2130 HD MINI        MB3505H_V2.1 و تحويله إلي جهاز آخر مع بعض التعديلات](https://masrysat.com/threads/34171/) — `2026-12-30`
-- [ملف قنوات عربى متحرك ريتش مان X7 و paraccess x6 v7 2027](https://masrysat.com/threads/62112/) — `2026-12-30`
-- [أحدث ملفات قنوات عربى وانجليزى معالج مونتاج (HSB133) بتاريخ 2026/12/5](https://masrysat.com/threads/61744/) — `2026-12-30`
-- [ملف قنوات عربي انجليزي ستارسات HW203 CH LIST بتاريخ 1-1-2027](https://masrysat.com/threads/62165/) — `2026-12-30`
-- [ملف قنوات عربي انجليزي الغير موجود بها HW203- CH LIST بتاريخ 1-1-2027](https://masrysat.com/threads/62166/) — `2026-12-30`
 <!-- MASRYSAT_RSS_END -->
 
 ---
