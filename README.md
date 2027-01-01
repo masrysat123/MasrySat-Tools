@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ملف قنوات ترومان TM195 و TM150 USB خلفي معالج 3329C عربي انجليزى 2027](https://masrysat.com/threads/62202/) — `2027-01-01`
 - [أحدث ملف قنوات ترومان 1000 اوبشن USP عربي وانجليزي 2027](https://masrysat.com/threads/62201/) — `2027-01-01`
 - [احدث ملف قنوات عربى انجليزى ترومان1000 بلان بتاريخ2027](https://masrysat.com/threads/62200/) — `2027-01-01`
 - [احدث ملف قنوات النايل سات انجليزى لهليوتك H-5500 USB 2.0 تحميل بافلاشة بتريخ اليوم 5-77-2021](https://masrysat.com/threads/160/) — `2027-01-01`
@@ -54,7 +55,6 @@
 - [Uskey RT-8390 Plus hd dump](https://masrysat.com/threads/62193/) — `2027-01-01`
 - [برنامج التعديل على الأجهزة الحاملة للمعالجات GX6605-S](https://masrysat.com/threads/2028/) — `2027-01-01`
 - [ملف قنوات عربي انجليزي ستارسات HW203 CH LIST بتاريخ 1-1-2027](https://masrysat.com/threads/62165/) — `2027-01-01`
-- [ملف قنوات Astra 9000 gold ++ 0800A12D-116 عربي 2027](https://masrysat.com/threads/62190/) — `2027-01-01`
 <!-- MASRYSAT_RSS_END -->
 
 ---
