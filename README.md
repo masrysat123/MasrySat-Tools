@@ -40,9 +40,14 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ظهور قناة جديدة ضمن عائلة قنوات 5 على النايل سات](https://masrysat.com/threads/62191/) — `2027-01-01`
+- [احدث ملف قنوات عربى 7000 G HD Mini بتاريخ 2026/11/15](https://masrysat.com/threads/61451/) — `2027-01-01`
+- [أقم الصلاة — تطبيق إسلامي مجاني بدون إنترنت: مواقيت وأذان وقرآن كامل (أندرويد)](https://masrysat.com/threads/62186/) — `2027-01-01`
+- [احدث سوفتLEVEL  للإصدرين    V1 و V2](https://masrysat.com/threads/50641/) — `2027-01-01`
+- [New Max NM-771 Magic Express P . ممكن سوفت تحديث او سوف مطابق لهذا الجهاز اني شاكرا للمشرفين](https://masrysat.com/threads/59997/) — `2027-01-01`
+- [NEWMAX NM-771 HD USB PVR MAGIC EXPRESS HMS030S1-B](https://masrysat.com/threads/3157/) — `2027-01-01`
 - [ملف قنوات Astra 9000 gold ++ 0800A12D-116 عربي 2027](https://masrysat.com/threads/62190/) — `2027-01-01`
 - [ملف قنوات Astra 7000 Gold 2027 عربي وإنجليزي - أحدث الترددات](https://masrysat.com/threads/62189/) — `2027-01-01`
-- [أقم الصلاة — تطبيق إسلامي مجاني بدون إنترنت: مواقيت وأذان وقرآن كامل (أندرويد)](https://masrysat.com/threads/62186/) — `2027-01-01`
 - [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2027-01-01`
 - [فلاشة ASTRA 10100U-mb3502kx-v1.2](https://masrysat.com/threads/12669/) — `2027-01-01`
 - [فلاشة Online Turbo 777-MB3502AX_V2.4 2020_03_19](https://masrysat.com/threads/60701/) — `2027-01-01`
@@ -50,11 +55,6 @@
 - [ملف قنوات عربي انجليزي ستارسات HW203 CH LIST بتاريخ 1-1-2027](https://masrysat.com/threads/62165/) — `2027-01-01`
 - [أقدم لكم سوفت لعلاج اللمبه الحمراء لاكثر من 90 رسيفر صيني وأنواعهم كالآتى ستار ماجيك 777 القديم ستار ماجيك 999 القديم شبرال 999 جاجور 222](https://masrysat.com/threads/6156/) — `2027-01-01`
 - [اليكم احلى تحويل لجهاز STAR TRACK SRT 5500HD SUPER-HSP06F1S0-BV5 وارد الخارج](https://masrysat.com/threads/12655/) — `2026-12-31`
-- [انجليزى star track srt-5500 new hd plus بتاريخ 22/5/2025](https://masrysat.com/threads/53435/) — `2026-12-31`
-- [الفلاشة الأصلية ريسيفر سيناتور 111 معالج صن بلص 4 ميجا](https://masrysat.com/threads/4351/) — `2026-12-31`
-- [احدث ملف قنوات عربي فيجا وفانتوم بلص 2027/1/1](https://masrysat.com/threads/62185/) — `2026-12-31`
-- [ظهرت قناة Mix Bel Araby على القمر Nilesat 201 @ 7°W](https://masrysat.com/threads/62187/) — `2026-12-31`
-- [ظهرت قناة 5World على القمر Nilesat 201@ 7°W](https://masrysat.com/threads/62188/) — `2026-12-31`
 <!-- MASRYSAT_RSS_END -->
 
 ---
