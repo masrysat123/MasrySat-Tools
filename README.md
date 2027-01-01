@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [احدث ملف قنوات ترومان 150 و 160 القديم - انجليزي 2027](https://masrysat.com/threads/62194/) — `2027-01-01`
 - [Uskey RT-8390 Plus hd dump](https://masrysat.com/threads/62193/) — `2027-01-01`
 - [برنامج التعديل على الأجهزة الحاملة للمعالجات GX6605-S](https://masrysat.com/threads/2028/) — `2027-01-01`
 - [ملف قنوات عربي انجليزي ستارسات HW203 CH LIST بتاريخ 1-1-2027](https://masrysat.com/threads/62165/) — `2027-01-01`
@@ -54,7 +55,6 @@
 - [ملف قنوات عربي وإنجليزي لجهاز PREMIUM X DSR 1100 hd بتاريخ 25/12/2026](https://masrysat.com/threads/62048/) — `2027-01-01`
 - [فلاشه hyper x9 plus hd -q7sw-2517-cr-v2.1](https://masrysat.com/threads/14711/) — `2027-01-01`
 - [فلاشه HYPER X9 plus رقم البوردة q7sw-a17-cr-v1.1 2021-11-18](https://masrysat.com/threads/60403/) — `2027-01-01`
-- [احدث ملف قنوات عربى 7000 G HD Mini بتاريخ 2026/11/15](https://masrysat.com/threads/61451/) — `2027-01-01`
 <!-- MASRYSAT_RSS_END -->
 
 ---
