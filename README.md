@@ -40,21 +40,21 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
-- [ملف قنوات تايجر T22 و T5+ 2027 عربي وإنجليزي2027](https://masrysat.com/threads/62192/) — `2027-01-01`
-- [ظهور قناة جديدة ضمن عائلة قنوات 5 على النايل سات](https://masrysat.com/threads/62191/) — `2027-01-01`
-- [احدث ملف قنوات عربى 7000 G HD Mini بتاريخ 2026/11/15](https://masrysat.com/threads/61451/) — `2027-01-01`
-- [أقم الصلاة — تطبيق إسلامي مجاني بدون إنترنت: مواقيت وأذان وقرآن كامل (أندرويد)](https://masrysat.com/threads/62186/) — `2027-01-01`
-- [احدث سوفتLEVEL  للإصدرين    V1 و V2](https://masrysat.com/threads/50641/) — `2027-01-01`
-- [New Max NM-771 Magic Express P . ممكن سوفت تحديث او سوف مطابق لهذا الجهاز اني شاكرا للمشرفين](https://masrysat.com/threads/59997/) — `2027-01-01`
-- [NEWMAX NM-771 HD USB PVR MAGIC EXPRESS HMS030S1-B](https://masrysat.com/threads/3157/) — `2027-01-01`
-- [ملف قنوات Astra 9000 gold ++ 0800A12D-116 عربي 2027](https://masrysat.com/threads/62190/) — `2027-01-01`
-- [ملف قنوات Astra 7000 Gold 2027 عربي وإنجليزي - أحدث الترددات](https://masrysat.com/threads/62189/) — `2027-01-01`
-- [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2027-01-01`
-- [فلاشة ASTRA 10100U-mb3502kx-v1.2](https://masrysat.com/threads/12669/) — `2027-01-01`
-- [فلاشة Online Turbo 777-MB3502AX_V2.4 2020_03_19](https://masrysat.com/threads/60701/) — `2027-01-01`
-- [فلاشة HUMMER A999رقم البوردة mb3502tx-v1.4 2020-07-09](https://masrysat.com/threads/50752/) — `2027-01-01`
+- [Uskey RT-8390 Plus hd dump](https://masrysat.com/threads/62193/) — `2027-01-01`
+- [برنامج التعديل على الأجهزة الحاملة للمعالجات GX6605-S](https://masrysat.com/threads/2028/) — `2027-01-01`
 - [ملف قنوات عربي انجليزي ستارسات HW203 CH LIST بتاريخ 1-1-2027](https://masrysat.com/threads/62165/) — `2027-01-01`
-- [أقدم لكم سوفت لعلاج اللمبه الحمراء لاكثر من 90 رسيفر صيني وأنواعهم كالآتى ستار ماجيك 777 القديم ستار ماجيك 999 القديم شبرال 999 جاجور 222](https://masrysat.com/threads/6156/) — `2027-01-01`
+- [ملف قنوات Astra 9000 gold ++ 0800A12D-116 عربي 2027](https://masrysat.com/threads/62190/) — `2027-01-01`
+- [ظهرت قناة 5World على القمر Nilesat 201@ 7°W](https://masrysat.com/threads/62188/) — `2027-01-01`
+- [ملف قنوات Astra 7000 Gold 2027 عربي وإنجليزي - أحدث الترددات](https://masrysat.com/threads/62189/) — `2027-01-01`
+- [ظهور قناة جديدة ضمن عائلة قنوات 5 على النايل سات](https://masrysat.com/threads/62191/) — `2027-01-01`
+- [ملف قنوات تايجر T22 و T5+ 2027 عربي وإنجليزي2027](https://masrysat.com/threads/62192/) — `2027-01-01`
+- [أقم الصلاة — تطبيق إسلامي مجاني بدون إنترنت: مواقيت وأذان وقرآن كامل (أندرويد)](https://masrysat.com/threads/62186/) — `2027-01-01`
+- [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2027-01-01`
+- [ملف قنوات عربي وإنجليزي لجهاز جلاكسى 10000 بتاريخ 25/12/2026](https://masrysat.com/threads/62043/) — `2027-01-01`
+- [ملف قنوات عربي وإنجليزي لجهاز PREMIUM X DSR 1100 hd بتاريخ 25/12/2026](https://masrysat.com/threads/62048/) — `2027-01-01`
+- [فلاشه hyper x9 plus hd -q7sw-2517-cr-v2.1](https://masrysat.com/threads/14711/) — `2027-01-01`
+- [فلاشه HYPER X9 plus رقم البوردة q7sw-a17-cr-v1.1 2021-11-18](https://masrysat.com/threads/60403/) — `2027-01-01`
+- [احدث ملف قنوات عربى 7000 G HD Mini بتاريخ 2026/11/15](https://masrysat.com/threads/61451/) — `2027-01-01`
 <!-- MASRYSAT_RSS_END -->
 
 ---
