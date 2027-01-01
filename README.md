@@ -40,6 +40,12 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [قناة الفجر تي في القناة غادرت نهائى البث الفضائى لأسباب ماليه](https://masrysat.com/threads/62204/) — `2027-01-01`
+- [ملف قنوات(انجليزي إسلامي)لجهاز Nate 2024 mini الأحمرمعالج gx بتاريخ25-10-2026](https://masrysat.com/threads/61142/) — `2027-01-01`
+- [فلاشه sharp star h5 hd mini برقم بوردة Mp1-avl1506t-dsz-v5.5](https://masrysat.com/threads/58049/) — `2027-01-01`
+- [فلاشة z sat zs-8070-MB3502A_V2.1](https://masrysat.com/threads/49399/) — `2027-01-01`
+- [فلاشه Z SAT ZS-8070 HD MINI MB3502A-V2.1 201909-11](https://masrysat.com/threads/17036/) — `2027-01-01`
+- [احدث ملف قنوات عربى انجليزى ترومان1000 بلان بتاريخ2027](https://masrysat.com/threads/62200/) — `2027-01-01`
 - [احدث ملف قنوات فى مصر والوطن العربى نايل سات عربى خط عريض يدوى حصرى على مصرى سات فقط شاهد الابداع بنفسك بتاريخ 7-1-2027 صن بلص داكى](https://masrysat.com/threads/62203/) — `2027-01-01`
 - [فلاشة بانوراما رقم البوردة MP1-AVL 1506T-DSZ-V6.4](https://masrysat.com/threads/43379/) — `2027-01-01`
 - [فلاشه JOKER 2020SN101BC](https://masrysat.com/threads/2736/) — `2027-01-01`
@@ -49,12 +55,6 @@
 - [شحن فلاشه المعالج Ali 3510-C بلودر gx نتيجة سوفت او ملف خطأ وعلاج اللمبه الحمرا و on](https://masrysat.com/threads/16467/) — `2027-01-01`
 - [ملف قنوات عربى starmagic 4Gمعالج Ali HDبتاريخ2026/10/18](https://masrysat.com/threads/61068/) — `2027-01-01`
 - [ملف قنوات عربى Star track 5200 Mega Hd miniمعالجALI3510بتاريخ 2026/10/18](https://masrysat.com/threads/61066/) — `2027-01-01`
-- [عربي/إنجليزي ودامب ASTRA 10000S HD MINI وأشباهه 22-12-2026](https://masrysat.com/threads/61966/) — `2027-01-01`
-- [ملف قنوات صن بلص داكي عربي وإنجليزي 22/12/2026 ل](https://masrysat.com/threads/61982/) — `2027-01-01`
-- [ملف قنوات ستارسات Starsat SR-250HD Lambo عربي انجليزي 2027](https://masrysat.com/threads/62169/) — `2027-01-01`
-- [ملف قنوات عربي ONE SHOT G111 HD MINI يونية 2026/6/6 م](https://masrysat.com/threads/59300/) — `2027-01-01`
-- [ملف قنوات متحرك صن بلص داكي 1506-1507-2507 بتاريخ 2026/12/10](https://masrysat.com/threads/61818/) — `2027-01-01`
-- [(احدث سوفتوير2026-12-26= ONE_SHOT_G5W (V3.40))](https://masrysat.com/threads/62098/) — `2027-01-01`
 <!-- MASRYSAT_RSS_END -->
 
 ---
