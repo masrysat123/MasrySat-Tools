@@ -40,6 +40,9 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ملف قنوات Astra 7000 Gold 2027 عربي وإنجليزي - أحدث الترددات](https://masrysat.com/threads/62189/) — `2027-01-01`
+- [أقم الصلاة — تطبيق إسلامي مجاني بدون إنترنت: مواقيت وأذان وقرآن كامل (أندرويد)](https://masrysat.com/threads/62186/) — `2027-01-01`
+- [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2027-01-01`
 - [فلاشة ASTRA 10100U-mb3502kx-v1.2](https://masrysat.com/threads/12669/) — `2027-01-01`
 - [فلاشة Online Turbo 777-MB3502AX_V2.4 2020_03_19](https://masrysat.com/threads/60701/) — `2027-01-01`
 - [فلاشة HUMMER A999رقم البوردة mb3502tx-v1.4 2020-07-09](https://masrysat.com/threads/50752/) — `2027-01-01`
@@ -49,12 +52,9 @@
 - [انجليزى star track srt-5500 new hd plus بتاريخ 22/5/2025](https://masrysat.com/threads/53435/) — `2026-12-31`
 - [الفلاشة الأصلية ريسيفر سيناتور 111 معالج صن بلص 4 ميجا](https://masrysat.com/threads/4351/) — `2026-12-31`
 - [احدث ملف قنوات عربي فيجا وفانتوم بلص 2027/1/1](https://masrysat.com/threads/62185/) — `2026-12-31`
-- [أقم الصلاة — تطبيق إسلامي مجاني بدون إنترنت: مواقيت وأذان وقرآن كامل (أندرويد)](https://masrysat.com/threads/62186/) — `2026-12-31`
 - [ظهرت قناة Mix Bel Araby على القمر Nilesat 201 @ 7°W](https://masrysat.com/threads/62187/) — `2026-12-31`
 - [ظهرت قناة 5World على القمر Nilesat 201@ 7°W](https://masrysat.com/threads/62188/) — `2026-12-31`
 - [فلاشه TRAIN 777 MP2-AVL1506TV-DSZ-V2.2](https://masrysat.com/threads/6805/) — `2026-12-31`
-- [حصريا عند iNiTVsat تحويل معظم اجهزة مونتاج والشهيره ب k0s و k5s إكوصونيك و سامفيزيون و ماتريكس v5 وستارلايف واسترا 8900 وغيرهم الى سوفت 2026](https://masrysat.com/threads/58123/) — `2026-12-31`
-- [PROMAX FITNESS X19 معالج صن بلص](https://masrysat.com/threads/3506/) — `2026-12-31`
 <!-- MASRYSAT_RSS_END -->
 
 ---
