@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [ملف قنوات Astra 9000 gold ++ 0800A12D-116 عربي 2027](https://masrysat.com/threads/62190/) — `2027-01-01`
 - [ملف قنوات Astra 7000 Gold 2027 عربي وإنجليزي - أحدث الترددات](https://masrysat.com/threads/62189/) — `2027-01-01`
 - [أقم الصلاة — تطبيق إسلامي مجاني بدون إنترنت: مواقيت وأذان وقرآن كامل (أندرويد)](https://masrysat.com/threads/62186/) — `2027-01-01`
 - [إبـدأ دخولك المنتدى بالصلاة والسلام علـــى رسول الله سيدنا محمـــــد صلى الله عليه وسلم](https://masrysat.com/threads/38203/) — `2027-01-01`
@@ -54,7 +55,6 @@
 - [احدث ملف قنوات عربي فيجا وفانتوم بلص 2027/1/1](https://masrysat.com/threads/62185/) — `2026-12-31`
 - [ظهرت قناة Mix Bel Araby على القمر Nilesat 201 @ 7°W](https://masrysat.com/threads/62187/) — `2026-12-31`
 - [ظهرت قناة 5World على القمر Nilesat 201@ 7°W](https://masrysat.com/threads/62188/) — `2026-12-31`
-- [فلاشه TRAIN 777 MP2-AVL1506TV-DSZ-V2.2](https://masrysat.com/threads/6805/) — `2026-12-31`
 <!-- MASRYSAT_RSS_END -->
 
 ---
