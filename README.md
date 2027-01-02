@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [50 قصة من قصص إخلاص السلف](https://masrysat.com/threads/62206/) — `2027-01-02`
 - [أقوال السلف في الغيبة](https://masrysat.com/threads/62205/) — `2027-01-02`
 - [تجميعة ملفات دامب أصلية  STARSAT HD](https://masrysat.com/threads/17025/) — `2027-01-02`
 - [احدث ملف قنوات ترومان TM 888 HD عربي وإنجليزي 2027](https://masrysat.com/threads/62072/) — `2027-01-02`
@@ -54,7 +55,6 @@
 - [فلاشة   NOVA N400           MP1-AVL1506T-DSZ-V6.2](https://masrysat.com/threads/49790/) — `2027-01-02`
 - [فلاشةELectro star Q7-MP2_AVL1506HV_LYL_V1.2](https://masrysat.com/threads/50495/) — `2027-01-02`
 - [طلب بسيط - قسم الإستفسارات العامة و طلبات واسئلة الشيرنج](https://masrysat.com/threads/53794/) — `2027-01-02`
-- [ملف قنوات Daly Star 777 Ace HD MINI عربي إنجليزي 22-12-2026](https://masrysat.com/threads/61970/) — `2027-01-02`
 <!-- MASRYSAT_RSS_END -->
 
 ---
