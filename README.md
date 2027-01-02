@@ -40,6 +40,7 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [لفظ (وراء) في القرآن الكريم](https://masrysat.com/threads/62210/) — `2027-01-02`
 - [وَلَا يَغْتَبْ بَعْضُكُمْ بَعْضًا](https://masrysat.com/threads/62209/) — `2027-01-02`
 - [الدعوة فرض عين على كل مسلم، ولكن!](https://masrysat.com/threads/62208/) — `2027-01-02`
 - [طلب دامب لجهاز starsat sr-x1 pro](https://masrysat.com/threads/62207/) — `2027-01-02`
@@ -54,7 +55,6 @@
 - [فلاشه tiger v5 plus رقم البوردة hsp06h1s2-a 20210104](https://masrysat.com/threads/51708/) — `2027-01-02`
 - [احدث سوفت وير Hyper X6 Pro واي فاي داخلي](https://masrysat.com/threads/60777/) — `2027-01-02`
 - [سوفت  تحويل لاجهزة 1506tv - 1506hv لاجهزة 4 ميجــــــا  واي فاي خارجـــــــــــي بشكل جديد مميز](https://masrysat.com/threads/56232/) — `2027-01-02`
-- [تحويل لأجهزة صن بلس معالج 1506tv 4Mواي فاي خارجي يدعم صوتيات مجاناا bein sport بدون تركيب فلاشه usb وسرعة فى تشغيل الصوتيات](https://masrysat.com/threads/56082/) — `2027-01-02`
 <!-- MASRYSAT_RSS_END -->
 
 ---
