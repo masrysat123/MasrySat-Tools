@@ -40,6 +40,9 @@
 ## أحدث المواضيع والملفات على مصري سات | Latest Forum Threads
 
 <!-- MASRYSAT_RSS_START -->
+- [الدعوة فرض عين على كل مسلم، ولكن!](https://masrysat.com/threads/62208/) — `2027-01-02`
+- [طلب دامب لجهاز starsat sr-x1 pro](https://masrysat.com/threads/62207/) — `2027-01-02`
+- [QmaxMST-999 H2 MINI 4(new)-GS3901BD 20140319](https://masrysat.com/threads/17191/) — `2027-01-02`
 - [50 قصة من قصص إخلاص السلف](https://masrysat.com/threads/62206/) — `2027-01-02`
 - [أقوال السلف في الغيبة](https://masrysat.com/threads/62205/) — `2027-01-02`
 - [تجميعة ملفات دامب أصلية  STARSAT HD](https://masrysat.com/threads/17025/) — `2027-01-02`
@@ -52,9 +55,6 @@
 - [سوفت  تحويل لاجهزة 1506tv - 1506hv لاجهزة 4 ميجــــــا  واي فاي خارجـــــــــــي بشكل جديد مميز](https://masrysat.com/threads/56232/) — `2027-01-02`
 - [تحويل لأجهزة صن بلس معالج 1506tv 4Mواي فاي خارجي يدعم صوتيات مجاناا bein sport بدون تركيب فلاشه usb وسرعة فى تشغيل الصوتيات](https://masrysat.com/threads/56082/) — `2027-01-02`
 - [اليكم فلاشه sharp LC-40LE2800x  تحل معظم مشاكل](https://masrysat.com/threads/35391/) — `2027-01-02`
-- [فلاشة   NOVA N400           MP1-AVL1506T-DSZ-V6.2](https://masrysat.com/threads/49790/) — `2027-01-02`
-- [فلاشةELectro star Q7-MP2_AVL1506HV_LYL_V1.2](https://masrysat.com/threads/50495/) — `2027-01-02`
-- [طلب بسيط - قسم الإستفسارات العامة و طلبات واسئلة الشيرنج](https://masrysat.com/threads/53794/) — `2027-01-02`
 <!-- MASRYSAT_RSS_END -->
 
 ---
